@@ -1,12 +1,13 @@
 window.VOCAB_DATA = {
   "stats": {
-    "total_words": 82,
+    "total_words": 91,
     "total_phrases": 0,
-    "with_pron": 82,
+    "with_pron": 91,
+    "ruby_words": 41,
     "levels": {
       "KEY": 14,
-      "PN": 16,
-      "L1": 43,
+      "PN": 18,
+      "L1": 50,
       "L2": 9
     }
   },
@@ -27,7 +28,8 @@ window.VOCAB_DATA = {
         9,
         10,
         11
-      ]
+      ],
+      "ruby": false
     },
     "brave": {
       "w": "brave",
@@ -44,7 +46,8 @@ window.VOCAB_DATA = {
         8,
         9,
         11
-      ]
+      ],
+      "ruby": false
     },
     "lie": {
       "w": "lie",
@@ -57,7 +60,8 @@ window.VOCAB_DATA = {
       "en": "Something someone says that is not true.",
       "pages": [
         2
-      ]
+      ],
+      "ruby": false
     },
     "secret": {
       "w": "secret",
@@ -70,7 +74,8 @@ window.VOCAB_DATA = {
       "en": "Something that other people do not know.",
       "pages": [
         3
-      ]
+      ],
+      "ruby": false
     },
     "monster": {
       "w": "monster",
@@ -85,7 +90,8 @@ window.VOCAB_DATA = {
         4,
         7,
         11
-      ]
+      ],
+      "ruby": false
     },
     "wing": {
       "w": "wing",
@@ -98,7 +104,8 @@ window.VOCAB_DATA = {
       "en": "A body part that helps an animal fly.",
       "pages": [
         11
-      ]
+      ],
+      "ruby": false
     },
     "wings": {
       "w": "wings",
@@ -115,7 +122,8 @@ window.VOCAB_DATA = {
         9,
         10,
         11
-      ]
+      ],
+      "ruby": false
     },
     "bridle": {
       "w": "bridle",
@@ -129,7 +137,8 @@ window.VOCAB_DATA = {
       "pages": [
         6,
         11
-      ]
+      ],
+      "ruby": true
     },
     "spear": {
       "w": "spear",
@@ -142,7 +151,8 @@ window.VOCAB_DATA = {
       "en": "A long stick with a sharp end.",
       "pages": [
         7
-      ]
+      ],
+      "ruby": false
     },
     "proud": {
       "w": "proud",
@@ -156,7 +166,8 @@ window.VOCAB_DATA = {
       "pages": [
         10,
         11
-      ]
+      ],
+      "ruby": false
     },
     "thankful": {
       "w": "thankful",
@@ -170,7 +181,8 @@ window.VOCAB_DATA = {
       "pages": [
         8,
         11
-      ]
+      ],
+      "ruby": false
     },
     "humble": {
       "w": "humble",
@@ -183,7 +195,8 @@ window.VOCAB_DATA = {
       "en": "Not thinking you are better than others.",
       "pages": [
         11
-      ]
+      ],
+      "ruby": false
     },
     "adventure": {
       "w": "adventure",
@@ -196,7 +209,8 @@ window.VOCAB_DATA = {
       "en": "An exciting trip or experience.",
       "pages": [
         11
-      ]
+      ],
+      "ruby": true
     },
     "adventures": {
       "w": "adventures",
@@ -210,7 +224,8 @@ window.VOCAB_DATA = {
       "pages": [
         8,
         10
-      ]
+      ],
+      "ruby": true
     },
     "bellerophon": {
       "w": "bellerophon",
@@ -233,7 +248,8 @@ window.VOCAB_DATA = {
         9,
         10,
         11
-      ]
+      ],
+      "ruby": true
     },
     "pegasus": {
       "w": "pegasus",
@@ -252,7 +268,8 @@ window.VOCAB_DATA = {
         9,
         10,
         11
-      ]
+      ],
+      "ruby": true
     },
     "chimera": {
       "w": "chimera",
@@ -267,7 +284,8 @@ window.VOCAB_DATA = {
         4,
         7,
         11
-      ]
+      ],
+      "ruby": true
     },
     "athena": {
       "w": "athena",
@@ -282,7 +300,8 @@ window.VOCAB_DATA = {
         6,
         9,
         11
-      ]
+      ],
+      "ruby": true
     },
     "zeus": {
       "w": "zeus",
@@ -290,13 +309,14 @@ window.VOCAB_DATA = {
       "lemma": "",
       "pos": "n.",
       "level": "PN",
-      "pron": "zoos",
+      "pron": "ZOOS",
       "ko": "제우스",
       "en": "The king of the Greek gods on Mount Olympus.",
       "pages": [
         9,
         10
-      ]
+      ],
+      "ruby": true
     },
     "corinth": {
       "w": "corinth",
@@ -309,7 +329,8 @@ window.VOCAB_DATA = {
       "en": "A beautiful ancient Greek city near the sea.",
       "pages": [
         1
-      ]
+      ],
+      "ruby": true
     },
     "proetus": {
       "w": "proetus",
@@ -323,7 +344,8 @@ window.VOCAB_DATA = {
       "pages": [
         2,
         3
-      ]
+      ],
+      "ruby": true
     },
     "iobates": {
       "w": "iobates",
@@ -338,7 +360,8 @@ window.VOCAB_DATA = {
         3,
         4,
         8
-      ]
+      ],
+      "ruby": true
     },
     "lycia": {
       "w": "lycia",
@@ -351,7 +374,8 @@ window.VOCAB_DATA = {
       "en": "The land ruled by King Iobates.",
       "pages": [
         3
-      ]
+      ],
+      "ruby": true
     },
     "peirene": {
       "w": "peirene",
@@ -364,7 +388,8 @@ window.VOCAB_DATA = {
       "en": "The cool spring where Bellerophon found Pegasus.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": true
     },
     "olympus": {
       "w": "olympus",
@@ -378,7 +403,8 @@ window.VOCAB_DATA = {
       "pages": [
         9,
         10
-      ]
+      ],
+      "ruby": true
     },
     "poseidon": {
       "w": "poseidon",
@@ -391,7 +417,8 @@ window.VOCAB_DATA = {
       "en": "The Greek god of the sea.",
       "pages": [
         1
-      ]
+      ],
+      "ruby": true
     },
     "perseus": {
       "w": "perseus",
@@ -404,7 +431,8 @@ window.VOCAB_DATA = {
       "en": "A famous Greek hero who defeated Medusa.",
       "pages": [
         5
-      ]
+      ],
+      "ruby": true
     },
     "medusa": {
       "w": "medusa",
@@ -417,7 +445,8 @@ window.VOCAB_DATA = {
       "en": "A mythical monster defeated by Perseus.",
       "pages": [
         5
-      ]
+      ],
+      "ruby": true
     },
     "amazons": {
       "w": "amazons",
@@ -430,7 +459,8 @@ window.VOCAB_DATA = {
       "en": "Brave women warriors from Greek myth.",
       "pages": [
         8
-      ]
+      ],
+      "ruby": true
     },
     "solymi": {
       "w": "solymi",
@@ -443,7 +473,8 @@ window.VOCAB_DATA = {
       "en": "A group of strong warriors Bellerophon had to fight.",
       "pages": [
         8
-      ]
+      ],
+      "ruby": true
     },
     "beautiful": {
       "w": "beautiful",
@@ -457,7 +488,8 @@ window.VOCAB_DATA = {
       "pages": [
         1,
         5
-      ]
+      ],
+      "ruby": true
     },
     "strong": {
       "w": "strong",
@@ -474,7 +506,8 @@ window.VOCAB_DATA = {
         8,
         9,
         11
-      ]
+      ],
+      "ruby": false
     },
     "safe": {
       "w": "safe",
@@ -488,7 +521,8 @@ window.VOCAB_DATA = {
       "pages": [
         1,
         7
-      ]
+      ],
+      "ruby": false
     },
     "problems": {
       "w": "problems",
@@ -501,7 +535,8 @@ window.VOCAB_DATA = {
       "en": "Hard things that need to be solved.",
       "pages": [
         1
-      ]
+      ],
+      "ruby": false
     },
     "welcomed": {
       "w": "welcomed",
@@ -515,7 +550,8 @@ window.VOCAB_DATA = {
       "pages": [
         2,
         3
-      ]
+      ],
+      "ruby": false
     },
     "trouble": {
       "w": "trouble",
@@ -528,7 +564,8 @@ window.VOCAB_DATA = {
       "en": "A difficult or bad situation.",
       "pages": [
         2
-      ]
+      ],
+      "ruby": false
     },
     "believed": {
       "w": "believed",
@@ -541,7 +578,8 @@ window.VOCAB_DATA = {
       "en": "Thought that something was true.",
       "pages": [
         2
-      ]
+      ],
+      "ruby": true
     },
     "angry": {
       "w": "angry",
@@ -554,7 +592,8 @@ window.VOCAB_DATA = {
       "en": "Feeling very mad or upset.",
       "pages": [
         2
-      ]
+      ],
+      "ruby": false
     },
     "fair": {
       "w": "fair",
@@ -567,7 +606,8 @@ window.VOCAB_DATA = {
       "en": "Right and equal for everyone.",
       "pages": [
         2
-      ]
+      ],
+      "ruby": false
     },
     "plan": {
       "w": "plan",
@@ -580,7 +620,8 @@ window.VOCAB_DATA = {
       "en": "An idea for how to do something.",
       "pages": [
         3
-      ]
+      ],
+      "ruby": false
     },
     "letter": {
       "w": "letter",
@@ -593,7 +634,8 @@ window.VOCAB_DATA = {
       "en": "A written message sent to someone.",
       "pages": [
         3
-      ]
+      ],
+      "ruby": false
     },
     "trip": {
       "w": "trip",
@@ -606,7 +648,8 @@ window.VOCAB_DATA = {
       "en": "A journey from one place to another.",
       "pages": [
         3
-      ]
+      ],
+      "ruby": false
     },
     "terrible": {
       "w": "terrible",
@@ -621,7 +664,8 @@ window.VOCAB_DATA = {
         3,
         4,
         11
-      ]
+      ],
+      "ruby": true
     },
     "message": {
       "w": "message",
@@ -634,7 +678,8 @@ window.VOCAB_DATA = {
       "en": "Words sent to tell someone something.",
       "pages": [
         3
-      ]
+      ],
+      "ruby": false
     },
     "danger": {
       "w": "danger",
@@ -647,7 +692,8 @@ window.VOCAB_DATA = {
       "en": "The chance of getting hurt.",
       "pages": [
         3
-      ]
+      ],
+      "ruby": false
     },
     "special": {
       "w": "special",
@@ -661,7 +707,8 @@ window.VOCAB_DATA = {
       "pages": [
         4,
         5
-      ]
+      ],
+      "ruby": true
     },
     "fight": {
       "w": "fight",
@@ -677,7 +724,8 @@ window.VOCAB_DATA = {
         8,
         9,
         11
-      ]
+      ],
+      "ruby": false
     },
     "sharp": {
       "w": "sharp",
@@ -691,7 +739,8 @@ window.VOCAB_DATA = {
       "pages": [
         4,
         10
-      ]
+      ],
+      "ruby": false
     },
     "burned": {
       "w": "burned",
@@ -704,7 +753,8 @@ window.VOCAB_DATA = {
       "en": "Hurt or destroyed with fire.",
       "pages": [
         4
-      ]
+      ],
+      "ruby": false
     },
     "afraid": {
       "w": "afraid",
@@ -718,7 +768,8 @@ window.VOCAB_DATA = {
       "pages": [
         4,
         6
-      ]
+      ],
+      "ruby": true
     },
     "worried": {
       "w": "worried",
@@ -731,7 +782,8 @@ window.VOCAB_DATA = {
       "en": "Thinking about bad things that might happen.",
       "pages": [
         4
-      ]
+      ],
+      "ruby": true
     },
     "alone": {
       "w": "alone",
@@ -746,7 +798,8 @@ window.VOCAB_DATA = {
         4,
         10,
         11
-      ]
+      ],
+      "ruby": false
     },
     "defeated": {
       "w": "defeated",
@@ -760,7 +813,8 @@ window.VOCAB_DATA = {
       "pages": [
         5,
         7
-      ]
+      ],
+      "ruby": true
     },
     "catch": {
       "w": "catch",
@@ -773,7 +827,8 @@ window.VOCAB_DATA = {
       "en": "To grab or hold something moving.",
       "pages": [
         5
-      ]
+      ],
+      "ruby": false
     },
     "goddess": {
       "w": "goddess",
@@ -786,7 +841,8 @@ window.VOCAB_DATA = {
       "en": "A female god in old stories.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": true
     },
     "wisdom": {
       "w": "wisdom",
@@ -799,7 +855,8 @@ window.VOCAB_DATA = {
       "en": "Knowing what is smart and right to do.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": true
     },
     "wise": {
       "w": "wise",
@@ -812,7 +869,8 @@ window.VOCAB_DATA = {
       "en": "Smart and able to make good choices.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": false
     },
     "dream": {
       "w": "dream",
@@ -825,7 +883,8 @@ window.VOCAB_DATA = {
       "en": "Pictures and stories in your mind while you sleep.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": false
     },
     "golden": {
       "w": "golden",
@@ -839,7 +898,8 @@ window.VOCAB_DATA = {
       "pages": [
         6,
         11
-      ]
+      ],
+      "ruby": false
     },
     "guide": {
       "w": "guide",
@@ -852,7 +912,8 @@ window.VOCAB_DATA = {
       "en": "To show the way or steer.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": false
     },
     "spring": {
       "w": "spring",
@@ -865,7 +926,8 @@ window.VOCAB_DATA = {
       "en": "A place where cool water comes up from the ground.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": false
     },
     "climbed": {
       "w": "climbed",
@@ -873,13 +935,14 @@ window.VOCAB_DATA = {
       "lemma": "climb",
       "pos": "v.",
       "level": "L1",
-      "pron": "klymd",
+      "pron": "KLYMD",
       "ko": "올라탔다",
       "en": "Moved up onto something.",
       "pages": [
         6,
         9
-      ]
+      ],
+      "ruby": true
     },
     "below": {
       "w": "below",
@@ -892,7 +955,8 @@ window.VOCAB_DATA = {
       "en": "Lower down than something else.",
       "pages": [
         6
-      ]
+      ],
+      "ruby": false
     },
     "wonderful": {
       "w": "wonderful",
@@ -907,7 +971,8 @@ window.VOCAB_DATA = {
         6,
         8,
         10
-      ]
+      ],
+      "ruby": true
     },
     "scary": {
       "w": "scary",
@@ -920,7 +985,8 @@ window.VOCAB_DATA = {
       "en": "Making you feel afraid.",
       "pages": [
         7
-      ]
+      ],
+      "ruby": false
     },
     "attacked": {
       "w": "attacked",
@@ -933,7 +999,8 @@ window.VOCAB_DATA = {
       "en": "Tried to hurt or fight against something.",
       "pages": [
         7
-      ]
+      ],
+      "ruby": false
     },
     "tired": {
       "w": "tired",
@@ -946,7 +1013,8 @@ window.VOCAB_DATA = {
       "en": "Needing to rest after working hard.",
       "pages": [
         7
-      ]
+      ],
+      "ruby": false
     },
     "patted": {
       "w": "patted",
@@ -959,7 +1027,8 @@ window.VOCAB_DATA = {
       "en": "Tapped gently with an open hand to show kindness.",
       "pages": [
         7
-      ]
+      ],
+      "ruby": false
     },
     "alive": {
       "w": "alive",
@@ -973,7 +1042,8 @@ window.VOCAB_DATA = {
       "pages": [
         8,
         10
-      ]
+      ],
+      "ruby": false
     },
     "dangerous": {
       "w": "dangerous",
@@ -986,7 +1056,8 @@ window.VOCAB_DATA = {
       "en": "Able to cause harm or get you hurt.",
       "pages": [
         8
-      ]
+      ],
+      "ruby": true
     },
     "marry": {
       "w": "marry",
@@ -999,7 +1070,8 @@ window.VOCAB_DATA = {
       "en": "To become someone's husband or wife.",
       "pages": [
         8
-      ]
+      ],
+      "ruby": false
     },
     "famous": {
       "w": "famous",
@@ -1013,7 +1085,8 @@ window.VOCAB_DATA = {
       "pages": [
         9,
         10
-      ]
+      ],
+      "ruby": true
     },
     "forgot": {
       "w": "forgot",
@@ -1027,7 +1100,8 @@ window.VOCAB_DATA = {
       "pages": [
         9,
         11
-      ]
+      ],
+      "ruby": false
     },
     "clouds": {
       "w": "clouds",
@@ -1041,7 +1115,8 @@ window.VOCAB_DATA = {
       "pages": [
         9,
         10
-      ]
+      ],
+      "ruby": false
     },
     "bite": {
       "w": "bite",
@@ -1054,7 +1129,8 @@ window.VOCAB_DATA = {
       "en": "To use teeth or a sharp mouth to pinch skin.",
       "pages": [
         10
-      ]
+      ],
+      "ruby": false
     },
     "pain": {
       "w": "pain",
@@ -1067,7 +1143,8 @@ window.VOCAB_DATA = {
       "en": "A hurting feeling in your body.",
       "pages": [
         10
-      ]
+      ],
+      "ruby": false
     },
     "ground": {
       "w": "ground",
@@ -1080,7 +1157,8 @@ window.VOCAB_DATA = {
       "en": "The solid earth under your feet.",
       "pages": [
         10
-      ]
+      ],
+      "ruby": false
     },
     "mistake": {
       "w": "mistake",
@@ -1093,7 +1171,8 @@ window.VOCAB_DATA = {
       "en": "Something you do wrong by accident.",
       "pages": [
         11
-      ]
+      ],
+      "ruby": false
     },
     "grade": {
       "w": "grade",
@@ -1106,7 +1185,8 @@ window.VOCAB_DATA = {
       "en": "A score or mark you get for school work.",
       "pages": [
         11
-      ]
+      ],
+      "ruby": false
     },
     "kind": {
       "w": "kind",
@@ -1120,7 +1200,8 @@ window.VOCAB_DATA = {
       "pages": [
         9,
         11
-      ]
+      ],
+      "ruby": false
     },
     "winner": {
       "w": "winner",
@@ -1133,7 +1214,8 @@ window.VOCAB_DATA = {
       "en": "The person who comes in first place.",
       "pages": [
         11
-      ]
+      ],
+      "ruby": false
     },
     "heart": {
       "w": "heart",
@@ -1146,7 +1228,144 @@ window.VOCAB_DATA = {
       "en": "The part inside you linked to love and feelings.",
       "pages": [
         11
-      ]
+      ],
+      "ruby": false
+    },
+    "glaucus": {
+      "w": "glaucus",
+      "display": "Glaucus",
+      "lemma": "",
+      "pos": "n.",
+      "level": "PN",
+      "pron": "GLAW-kus",
+      "ko": "글라우코스",
+      "en": "Bellerophon's father, a king of Corinth.",
+      "pages": [
+        1
+      ],
+      "ruby": true
+    },
+    "sisyphus": {
+      "w": "sisyphus",
+      "display": "Sisyphus",
+      "lemma": "",
+      "pos": "n.",
+      "level": "PN",
+      "pron": "SIS-ih-fus",
+      "ko": "시시포스",
+      "en": "Bellerophon's grandfather, a famous king of Corinth.",
+      "pages": [
+        1
+      ],
+      "ruby": true
+    },
+    "daughter": {
+      "w": "daughter",
+      "display": "daughter",
+      "lemma": "",
+      "pos": "n.",
+      "level": "L1",
+      "pron": "DAW-ter",
+      "ko": "딸",
+      "en": "A female child of parents.",
+      "pages": [
+        8
+      ],
+      "ruby": true
+    },
+    "fought": {
+      "w": "fought",
+      "display": "fought",
+      "lemma": "fight",
+      "pos": "v.",
+      "level": "L1",
+      "pron": "FAWT",
+      "ko": "싸웠다",
+      "en": "Past tense of fight; battled against something.",
+      "pages": [
+        11
+      ],
+      "ruby": true
+    },
+    "thought": {
+      "w": "thought",
+      "display": "thought",
+      "lemma": "think",
+      "pos": "v.",
+      "level": "L1",
+      "pron": "THAWT",
+      "ko": "생각했다",
+      "en": "Past tense of think; had an idea in your mind.",
+      "pages": [
+        3,
+        4
+      ],
+      "ruby": true
+    },
+    "through": {
+      "w": "through",
+      "display": "through",
+      "lemma": "",
+      "pos": "prep.",
+      "level": "L1",
+      "pron": "THROO",
+      "ko": "~을 통과하여",
+      "en": "In one side and out the other side.",
+      "pages": [
+        9
+      ],
+      "ruby": true
+    },
+    "knew": {
+      "w": "knew",
+      "display": "knew",
+      "lemma": "know",
+      "pos": "v.",
+      "level": "L1",
+      "pron": "NOO",
+      "ko": "알았다",
+      "en": "Past tense of know; understood or was sure of.",
+      "pages": [
+        4,
+        8
+      ],
+      "ruby": true
+    },
+    "mountains": {
+      "w": "mountains",
+      "display": "mountains",
+      "lemma": "mountain",
+      "pos": "n.",
+      "level": "L1",
+      "pron": "MOWN-tinz",
+      "ko": "산들",
+      "en": "Very high rocky hills rising into the sky.",
+      "pages": [
+        9,
+        10
+      ],
+      "ruby": true
+    },
+    "people": {
+      "w": "people",
+      "display": "people",
+      "lemma": "",
+      "pos": "n.",
+      "level": "L1",
+      "pron": "PEE-pul",
+      "ko": "사람들",
+      "en": "Men, women, and children.",
+      "pages": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "ruby": true
     }
   }
 };

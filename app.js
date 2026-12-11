@@ -46,6 +46,7 @@
     comparing: false,
     showIllustrations: true,
     showVocab: true,
+    showPron: true,
     pageVocabOpen: true,
     theme: 'paper',
     fontSize: 16,
@@ -67,6 +68,7 @@
     if (saved.lineHeight >= 1.35 && saved.lineHeight <= 2.1) state.lineHeight = saved.lineHeight;
     if (saved.vocabScale >= 0.8 && saved.vocabScale <= 8.0) state.vocabScale = saved.vocabScale;
     if (typeof saved.showScanBadge === 'boolean') state.showScanBadge = saved.showScanBadge;
+    if (typeof saved.showPron === 'boolean') state.showPron = saved.showPron;
     if (Array.isArray(saved.bookmarks)) state.bookmarks = saved.bookmarks;
   } catch (_) {}
 
@@ -88,6 +90,7 @@
         lineHeight: state.lineHeight,
         vocabScale: state.vocabScale,
         showScanBadge: state.showScanBadge,
+        showPron: state.showPron,
         bookmarks: state.bookmarks
       }));
     } catch (_) {}
@@ -100,6 +103,7 @@
     btnToc: document.getElementById('btnToc'),
     btnSearch: document.getElementById('btnSearch'),
     btnIllust: document.getElementById('btnIllust'),
+    btnPron: document.getElementById('btnPron'),
     btnVocab: document.getElementById('btnVocab'),
     btnCompare: document.getElementById('btnCompare'),
     vocabPopover: document.getElementById('vocabPopover'),
@@ -216,6 +220,9 @@
         }
         const entry = VOCAB_DICT[norm];
         if (!entry) return raw;
+        if (entry.ruby && entry.pron) {
+          return `<span class="vocab-word has-ruby" data-v="${norm}" data-lvl="${entry.level}"><ruby class="pron-ruby">${raw}<rt class="pron-rt">${escapeHtml(entry.pron)}</rt></ruby></span>`;
+        }
         return `<span class="vocab-word" data-v="${norm}" data-lvl="${entry.level}">${raw}</span>`;
       });
     }).join('');
@@ -1120,7 +1127,15 @@
   }
 
   if (el.btnVocab) {
-    el.btnVocab.addEventListener('click', () => {
+    if (el.btnPron) el.btnPron.addEventListener('click', () => {
+    state.showPron = !state.showPron;
+    document.body.classList.toggle('hide-pron', !state.showPron);
+    el.btnPron.classList.toggle('active', state.showPron);
+    saveState();
+    showToast(state.showPron ? '독음(루비) 표시 켜짐' : '독음(루비) 표시 꺼짐');
+  });
+
+  el.btnVocab.addEventListener('click', () => {
       state.showVocab = !state.showVocab;
       applyVocabMode();
       showToast(state.showVocab ? '단어 도움(클릭 뜻풀이·발음)을 켰습니다.' : '단어 도움을 껐습니다.');

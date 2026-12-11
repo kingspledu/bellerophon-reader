@@ -1725,3 +1725,35 @@ body.is-fullscreen.fs-menu-open .spread-nav {
   color: var(--text-muted);
   margin-left: 8px;
 }
+
+
+/* === Ruby Phonetic Pronunciation Guides (Uppercase Stress + Hyphens) === */
+.pron-ruby {
+  ruby-position: over;
+  ruby-align: center;
+  display: inline-ruby;
+}
+.pron-rt {
+  font-family: var(--font-ui);
+  font-size: 0.40em;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  color: var(--accent);
+  line-height: 1.1;
+  padding: 0 2px;
+  user-select: none;
+  -webkit-user-select: none;
+  white-space: nowrap;
+}
+[data-theme="night"] .pron-rt {
+  color: #F0C95A;
+}
+body.hide-pron .pron-rt {
+  display: none !important;
+}
+.verse-line:has(.pron-rt) {
+  line-height: calc(var(--reader-line-height) + 0.32);
+}
+body.hide-pron .verse-line:has(.pron-rt) {
+  line-height: var(--reader-line-height);
+}

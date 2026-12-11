@@ -1,0 +1,2034 @@
+{
+  "edition": "storyteller",
+  "voice": "Sadachbia",
+  "chapter": 10,
+  "duration": 108.597,
+  "timing_coverage": 0.9206,
+  "gain_db": -2.838,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0000_C10_S186_STORYTELLER_af3af4a196e6.mp3",
+      "order": 0,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s186",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Zeus sent a little fly to bite Pegasus.",
+      "original_duration": 4.649,
+      "trim_start": 0.0,
+      "trim_end": 4.649,
+      "duration": 4.649,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 0,
+          "text": "Zeus",
+          "start": 0.0,
+          "end": 0.78
+        },
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 1,
+          "text": "sent",
+          "start": 0.78,
+          "end": 1.32
+        },
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 3,
+          "text": "little",
+          "start": 1.64,
+          "end": 1.88
+        },
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 4,
+          "text": "fly",
+          "start": 1.88,
+          "end": 2.32
+        },
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 5,
+          "text": "to",
+          "start": 2.32,
+          "end": 2.84
+        },
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 6,
+          "text": "bite",
+          "start": 2.84,
+          "end": 3.32
+        },
+        {
+          "scene": "s186",
+          "sentence": "",
+          "word": 7,
+          "text": "Pegasus",
+          "start": 3.32,
+          "end": 4.18
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0001_C10_S187_STORYTELLER_e82de3f19f4d.mp3",
+      "order": 1,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s187",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The little fly found Pegasus high in the sky.",
+      "original_duration": 4.728,
+      "trim_start": 0.0,
+      "trim_end": 4.728,
+      "duration": 4.728,
+      "offset": 4.649,
+      "words": [
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 1,
+          "text": "little",
+          "start": 0.26,
+          "end": 0.54
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 2,
+          "text": "fly",
+          "start": 0.54,
+          "end": 1.02
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 3,
+          "text": "found",
+          "start": 1.02,
+          "end": 1.72
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 4,
+          "text": "Pegasus",
+          "start": 1.72,
+          "end": 2.56
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 5,
+          "text": "high",
+          "start": 2.56,
+          "end": 3.06
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 6,
+          "text": "in",
+          "start": 3.06,
+          "end": 3.46
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": 3.46,
+          "end": 3.6
+        },
+        {
+          "scene": "s187",
+          "sentence": "",
+          "word": 8,
+          "text": "sky",
+          "start": 3.6,
+          "end": 3.98
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0002_C10_S188_STORYTELLER_f7008f293ba8.mp3",
+      "order": 2,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s188",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "BITE!",
+      "original_duration": 1.541,
+      "trim_start": 0.0,
+      "trim_end": 1.541,
+      "duration": 1.541,
+      "offset": 9.377,
+      "words": [
+        {
+          "scene": "s188",
+          "sentence": "",
+          "word": 0,
+          "text": "BITE",
+          "start": 0.0,
+          "end": 0.54
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0003_C10_S189_STORYTELLER_ab0961456253.mp3",
+      "order": 3,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s189",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus felt a sharp pain.",
+      "original_duration": 2.821,
+      "trim_start": 0.0,
+      "trim_end": 2.821,
+      "duration": 2.821,
+      "offset": 10.917,
+      "words": [
+        {
+          "scene": "s189",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "scene": "s189",
+          "sentence": "",
+          "word": 1,
+          "text": "felt",
+          "start": 0.72,
+          "end": 0.98
+        },
+        {
+          "scene": "s189",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.98,
+          "end": 1.2
+        },
+        {
+          "scene": "s189",
+          "sentence": "",
+          "word": 3,
+          "text": "sharp",
+          "start": 1.2,
+          "end": 1.6
+        },
+        {
+          "scene": "s189",
+          "sentence": "",
+          "word": 4,
+          "text": "pain",
+          "start": 1.6,
+          "end": 2.14
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0004_C10_S190_STORYTELLER_5f0b9d39b5d8.mp3",
+      "order": 4,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s190",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He jumped and moved his wings.",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 13.738,
+      "words": [
+        {
+          "scene": "s190",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "scene": "s190",
+          "sentence": "",
+          "word": 1,
+          "text": "jumped",
+          "start": 0.32,
+          "end": 0.86
+        },
+        {
+          "scene": "s190",
+          "sentence": "",
+          "word": 2,
+          "text": "and",
+          "start": 0.86,
+          "end": 1.4
+        },
+        {
+          "scene": "s190",
+          "sentence": "",
+          "word": 3,
+          "text": "moved",
+          "start": 1.4,
+          "end": 1.82
+        },
+        {
+          "scene": "s190",
+          "sentence": "",
+          "word": 4,
+          "text": "his",
+          "start": 1.82,
+          "end": 2.24
+        },
+        {
+          "scene": "s190",
+          "sentence": "",
+          "word": 5,
+          "text": "wings",
+          "start": 2.24,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0005_C10_S191_STORYTELLER_ed2070976a12.mp3",
+      "order": 5,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s191",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon tried to hold on.",
+      "original_duration": 3.447,
+      "trim_start": 0.0,
+      "trim_end": 3.447,
+      "duration": 3.447,
+      "offset": 17.29,
+      "words": [
+        {
+          "scene": "s191",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.22
+        },
+        {
+          "scene": "s191",
+          "sentence": "",
+          "word": 1,
+          "text": "tried",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s191",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s191",
+          "sentence": "",
+          "word": 3,
+          "text": "hold",
+          "start": 2.12,
+          "end": 2.34
+        },
+        {
+          "scene": "s191",
+          "sentence": "",
+          "word": 4,
+          "text": "on",
+          "start": 2.34,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0006_C10_S192_STORYTELLER_1a444d35df5c.mp3",
+      "order": 6,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s192",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But it was too late.",
+      "original_duration": 2.063,
+      "trim_start": 0.0,
+      "trim_end": 2.063,
+      "duration": 2.063,
+      "offset": 20.737,
+      "words": [
+        {
+          "scene": "s192",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s192",
+          "sentence": "",
+          "word": 1,
+          "text": "it",
+          "start": 0.4,
+          "end": 0.82
+        },
+        {
+          "scene": "s192",
+          "sentence": "",
+          "word": 2,
+          "text": "was",
+          "start": 0.82,
+          "end": 1.02
+        },
+        {
+          "scene": "s192",
+          "sentence": "",
+          "word": 3,
+          "text": "too",
+          "start": 1.02,
+          "end": 1.16
+        },
+        {
+          "scene": "s192",
+          "sentence": "",
+          "word": 4,
+          "text": "late",
+          "start": 1.16,
+          "end": 1.38
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0007_C10_S193_STORYTELLER_9938d1819c70.mp3",
+      "order": 7,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s193",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Oh, no!”",
+      "original_duration": 1.645,
+      "trim_start": 0.0,
+      "trim_end": 1.645,
+      "duration": 1.645,
+      "offset": 22.8,
+      "words": [
+        {
+          "scene": "s193",
+          "sentence": "",
+          "word": 0,
+          "text": "Oh",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "s193",
+          "sentence": "",
+          "word": 1,
+          "text": "no",
+          "start": 0.48,
+          "end": 0.82
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0008_C10_S193_STORYTELLER_9714bec3e17f.mp3",
+      "order": 8,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s193",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he cried.",
+      "original_duration": 2.507,
+      "trim_start": 0.0,
+      "trim_end": 2.507,
+      "duration": 2.507,
+      "offset": 24.445,
+      "words": [
+        {
+          "scene": "s193",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s193",
+          "sentence": "",
+          "word": 1,
+          "text": "cried",
+          "start": 0.46,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0009_C10_S194_STORYTELLER_044814bdc2b7.mp3",
+      "order": 9,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s194",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Down, down, down he fell.",
+      "original_duration": 5.25,
+      "trim_start": 0.0,
+      "trim_end": 5.25,
+      "duration": 5.25,
+      "offset": 26.952,
+      "words": [
+        {
+          "scene": "s194",
+          "sentence": "",
+          "word": 0,
+          "text": "Down",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "scene": "s194",
+          "sentence": "",
+          "word": 1,
+          "text": "down",
+          "start": 1.48,
+          "end": 2.08
+        },
+        {
+          "scene": "s194",
+          "sentence": "",
+          "word": 2,
+          "text": "down",
+          "start": 2.72,
+          "end": 3.22
+        },
+        {
+          "scene": "s194",
+          "sentence": "",
+          "word": 3,
+          "text": "he",
+          "start": 3.22,
+          "end": 3.84
+        },
+        {
+          "scene": "s194",
+          "sentence": "",
+          "word": 4,
+          "text": "fell",
+          "start": 3.84,
+          "end": 4.36
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0010_C10_S195_STORYTELLER_654b06517fd8.mp3",
+      "order": 10,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s195",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He fell past the clouds and the mountains.",
+      "original_duration": 4.623,
+      "trim_start": 0.0,
+      "trim_end": 4.623,
+      "duration": 4.623,
+      "offset": 32.202,
+      "words": [
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 1,
+          "text": "fell",
+          "start": 0.38,
+          "end": 0.9
+        },
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 2,
+          "text": "past",
+          "start": 0.9,
+          "end": 1.34
+        },
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 4,
+          "text": "clouds",
+          "start": 1.68,
+          "end": 2.26
+        },
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 2.26,
+          "end": 2.92
+        },
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 2.92,
+          "end": 3.08
+        },
+        {
+          "scene": "s195",
+          "sentence": "",
+          "word": 7,
+          "text": "mountains",
+          "start": 3.08,
+          "end": 3.52
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0011_C10_S196_STORYTELLER_7de24c2b0407.mp3",
+      "order": 11,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s196",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "At last, he hit the ground.",
+      "original_duration": 4.257,
+      "trim_start": 0.0,
+      "trim_end": 4.257,
+      "duration": 4.257,
+      "offset": 36.825,
+      "words": [
+        {
+          "scene": "s196",
+          "sentence": "",
+          "word": 0,
+          "text": "At",
+          "start": 0.0,
+          "end": 0.96
+        },
+        {
+          "scene": "s196",
+          "sentence": "",
+          "word": 1,
+          "text": "last",
+          "start": 0.96,
+          "end": 1.6
+        },
+        {
+          "scene": "s196",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 1.9,
+          "end": 2.32
+        },
+        {
+          "scene": "s196",
+          "sentence": "",
+          "word": 3,
+          "text": "hit",
+          "start": 2.32,
+          "end": 2.6
+        },
+        {
+          "scene": "s196",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": 2.6,
+          "end": 2.84
+        },
+        {
+          "scene": "s196",
+          "sentence": "",
+          "word": 5,
+          "text": "ground",
+          "start": 2.84,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0012_C10_S197_STORYTELLER_38f4f8806f13.mp3",
+      "order": 12,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s197",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon was badly hurt, but he was still alive.",
+      "original_duration": 5.851,
+      "trim_start": 0.0,
+      "trim_end": 5.851,
+      "duration": 5.851,
+      "offset": 41.082,
+      "words": [
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.06
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.06,
+          "end": 1.26
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 2,
+          "text": "badly",
+          "start": 1.26,
+          "end": 1.74
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 3,
+          "text": "hurt",
+          "start": 1.74,
+          "end": 2.08
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 4,
+          "text": "but",
+          "start": 2.66,
+          "end": 3.12
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 5,
+          "text": "he",
+          "start": 3.12,
+          "end": 4.2
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 6,
+          "text": "was",
+          "start": 4.2,
+          "end": 4.32
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 7,
+          "text": "still",
+          "start": 4.32,
+          "end": 4.54
+        },
+        {
+          "scene": "s197",
+          "sentence": "",
+          "word": 8,
+          "text": "alive",
+          "start": 4.54,
+          "end": 5.0
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0013_C10_S198_STORYTELLER_1968c3d94e4d.mp3",
+      "order": 13,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s198",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Pegasus!",
+      "original_duration": 1.567,
+      "trim_start": 0.0,
+      "trim_end": 1.567,
+      "duration": 1.567,
+      "offset": 46.933,
+      "words": [
+        {
+          "scene": "s198",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 1.0
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0014_C10_S199_STORYTELLER_18bc16160fb8.mp3",
+      "order": 14,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s199",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus!”",
+      "original_duration": 1.671,
+      "trim_start": 0.0,
+      "trim_end": 1.671,
+      "duration": 1.671,
+      "offset": 48.5,
+      "words": [
+        {
+          "scene": "s199",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 1.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0015_C10_S199_STORYTELLER_e3b4905d42ef.mp3",
+      "order": 15,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s199",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he called.",
+      "original_duration": 1.906,
+      "trim_start": 0.0,
+      "trim_end": 1.906,
+      "duration": 1.906,
+      "offset": 50.171,
+      "words": [
+        {
+          "scene": "s199",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s199",
+          "sentence": "",
+          "word": 1,
+          "text": "called",
+          "start": 0.4,
+          "end": 0.8
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0016_C10_S200_STORYTELLER_2a21f0cdc365.mp3",
+      "order": 16,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s200",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But his flying horse was gone.",
+      "original_duration": 3.134,
+      "trim_start": 0.0,
+      "trim_end": 3.134,
+      "duration": 3.134,
+      "offset": 52.077,
+      "words": [
+        {
+          "scene": "s200",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "s200",
+          "sentence": "",
+          "word": 1,
+          "text": "his",
+          "start": 0.48,
+          "end": 0.7
+        },
+        {
+          "scene": "s200",
+          "sentence": "",
+          "word": 2,
+          "text": "flying",
+          "start": 0.7,
+          "end": 1.14
+        },
+        {
+          "scene": "s200",
+          "sentence": "",
+          "word": 3,
+          "text": "horse",
+          "start": 1.14,
+          "end": 1.64
+        },
+        {
+          "scene": "s200",
+          "sentence": "",
+          "word": 4,
+          "text": "was",
+          "start": 1.64,
+          "end": 1.98
+        },
+        {
+          "scene": "s200",
+          "sentence": "",
+          "word": 5,
+          "text": "gone",
+          "start": 1.98,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0017_C10_S201_STORYTELLER_62e753feab5c.mp3",
+      "order": 17,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s201",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus flew on to Mount Olympus.",
+      "original_duration": 4.231,
+      "trim_start": 0.0,
+      "trim_end": 4.231,
+      "duration": 4.231,
+      "offset": 55.211,
+      "words": [
+        {
+          "scene": "s201",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 1.06
+        },
+        {
+          "scene": "s201",
+          "sentence": "",
+          "word": 1,
+          "text": "flew",
+          "start": 1.06,
+          "end": 1.6
+        },
+        {
+          "scene": "s201",
+          "sentence": "",
+          "word": 2,
+          "text": "on",
+          "start": 1.6,
+          "end": 2.14
+        },
+        {
+          "scene": "s201",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "scene": "s201",
+          "sentence": "",
+          "word": 4,
+          "text": "Mount",
+          "start": 2.36,
+          "end": 2.74
+        },
+        {
+          "scene": "s201",
+          "sentence": "",
+          "word": 5,
+          "text": "Olympus",
+          "start": 2.74,
+          "end": 3.5
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0018_C10_S202_STORYTELLER_eed52e2389af.mp3",
+      "order": 18,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s202",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He stayed there with the gods.",
+      "original_duration": 3.421,
+      "trim_start": 0.0,
+      "trim_end": 3.421,
+      "duration": 3.421,
+      "offset": 59.442,
+      "words": [
+        {
+          "scene": "s202",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s202",
+          "sentence": "",
+          "word": 1,
+          "text": "stayed",
+          "start": 0.4,
+          "end": 0.76
+        },
+        {
+          "scene": "s202",
+          "sentence": "",
+          "word": 2,
+          "text": "there",
+          "start": 0.76,
+          "end": 1.22
+        },
+        {
+          "scene": "s202",
+          "sentence": "",
+          "word": 3,
+          "text": "with",
+          "start": 1.22,
+          "end": 1.82
+        },
+        {
+          "scene": "s202",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s202",
+          "sentence": "",
+          "word": 5,
+          "text": "gods",
+          "start": 2.02,
+          "end": 2.4
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0019_C10_S203_STORYTELLER_ec1803268f14.mp3",
+      "order": 19,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s203",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon could not ride his wonderful horse again.",
+      "original_duration": 3.212,
+      "trim_start": 0.0,
+      "trim_end": 3.212,
+      "duration": 3.212,
+      "offset": 62.864,
+      "words": [
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 0.78
+        },
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 1,
+          "text": "could",
+          "start": 0.78,
+          "end": 0.96
+        },
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 3,
+          "text": "ride",
+          "start": 1.14,
+          "end": 1.4
+        },
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 4,
+          "text": "his",
+          "start": 1.4,
+          "end": 1.62
+        },
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 5,
+          "text": "wonderful",
+          "start": 1.62,
+          "end": 2.04
+        },
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 6,
+          "text": "horse",
+          "start": 2.04,
+          "end": 2.4
+        },
+        {
+          "scene": "s203",
+          "sentence": "",
+          "word": 7,
+          "text": "again",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0020_C10_S204_STORYTELLER_ed15bb772ec1.mp3",
+      "order": 20,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s204",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He could not go on great adventures as he did before.",
+      "original_duration": 3.709,
+      "trim_start": 0.0,
+      "trim_end": 3.709,
+      "duration": 3.709,
+      "offset": 66.076,
+      "words": [
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 1,
+          "text": "could",
+          "start": 0.38,
+          "end": 0.62
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 0.62,
+          "end": 0.9
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 3,
+          "text": "go",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 4,
+          "text": "on",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 5,
+          "text": "great",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 6,
+          "text": "adventures",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 7,
+          "text": "as",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 8,
+          "text": "he",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 9,
+          "text": "did",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s204",
+          "sentence": "",
+          "word": 10,
+          "text": "before",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0021_C10_S205_STORYTELLER_dadc1891f543.mp3",
+      "order": 21,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s205",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He spent the rest of his life walking from place to place.",
+      "original_duration": 5.59,
+      "trim_start": 0.0,
+      "trim_end": 5.59,
+      "duration": 5.59,
+      "offset": 69.785,
+      "words": [
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 1,
+          "text": "spent",
+          "start": 0.44,
+          "end": 0.82
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 3,
+          "text": "rest",
+          "start": 1.1,
+          "end": 1.4
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 4,
+          "text": "of",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 5,
+          "text": "his",
+          "start": 1.64,
+          "end": 1.82
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 6,
+          "text": "life",
+          "start": 1.82,
+          "end": 2.3
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 7,
+          "text": "walking",
+          "start": 2.3,
+          "end": 3.02
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 8,
+          "text": "from",
+          "start": 3.02,
+          "end": 3.44
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 9,
+          "text": "place",
+          "start": 3.44,
+          "end": 3.86
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 10,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s205",
+          "sentence": "",
+          "word": 11,
+          "text": "place",
+          "start": 4.26,
+          "end": 4.74
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0022_C10_S206_STORYTELLER_4943a7daff42.mp3",
+      "order": 22,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s206",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He was sad and alone.",
+      "original_duration": 2.768,
+      "trim_start": 0.0,
+      "trim_end": 2.768,
+      "duration": 2.768,
+      "offset": 75.374,
+      "words": [
+        {
+          "scene": "s206",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "s206",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.36,
+          "end": 0.5
+        },
+        {
+          "scene": "s206",
+          "sentence": "",
+          "word": 2,
+          "text": "sad",
+          "start": 0.5,
+          "end": 1.02
+        },
+        {
+          "scene": "s206",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.02,
+          "end": 1.44
+        },
+        {
+          "scene": "s206",
+          "sentence": "",
+          "word": 4,
+          "text": "alone",
+          "start": 1.44,
+          "end": 1.86
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0023_C10_S207_STORYTELLER_33fa9c4a7885.mp3",
+      "order": 23,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s207",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He had once been a great hero.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 78.143,
+      "words": [
+        {
+          "scene": "s207",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "s207",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.58,
+          "end": 0.8
+        },
+        {
+          "scene": "s207",
+          "sentence": "",
+          "word": 2,
+          "text": "once",
+          "start": 0.8,
+          "end": 1.22
+        },
+        {
+          "scene": "s207",
+          "sentence": "",
+          "word": 3,
+          "text": "been",
+          "start": 1.22,
+          "end": 1.52
+        },
+        {
+          "scene": "s207",
+          "sentence": "",
+          "word": 4,
+          "text": "a",
+          "start": 1.52,
+          "end": 1.8
+        },
+        {
+          "scene": "s207",
+          "sentence": "",
+          "word": 5,
+          "text": "great",
+          "start": 1.8,
+          "end": 2.38
+        },
+        {
+          "scene": "s207",
+          "sentence": "",
+          "word": 6,
+          "text": "hero",
+          "start": 2.38,
+          "end": 2.94
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0024_C10_S208_STORYTELLER_867c8252d0fd.mp3",
+      "order": 24,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s208",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But he had lost so much because he was too proud.",
+      "original_duration": 6.19,
+      "trim_start": 0.0,
+      "trim_end": 6.19,
+      "duration": 6.19,
+      "offset": 81.878,
+      "words": [
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.36,
+          "end": 0.62
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 0.62,
+          "end": 0.8
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 3,
+          "text": "lost",
+          "start": 0.8,
+          "end": 1.14
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 4,
+          "text": "so",
+          "start": 1.14,
+          "end": 1.78
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 5,
+          "text": "much",
+          "start": 1.78,
+          "end": 2.26
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 6,
+          "text": "because",
+          "start": 2.26,
+          "end": 3.34
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 7,
+          "text": "he",
+          "start": 3.34,
+          "end": 4.16
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 8,
+          "text": "was",
+          "start": 4.16,
+          "end": 4.34
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 9,
+          "text": "too",
+          "start": 4.34,
+          "end": 4.62
+        },
+        {
+          "scene": "s208",
+          "sentence": "",
+          "word": 10,
+          "text": "proud",
+          "start": 4.62,
+          "end": 5.08
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0025_C10_S209_STORYTELLER_50308f65bd62.mp3",
+      "order": 25,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s209",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Today, we can still see Pegasus in the night sky.",
+      "original_duration": 5.067,
+      "trim_start": 0.0,
+      "trim_end": 5.067,
+      "duration": 5.067,
+      "offset": 88.068,
+      "words": [
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 0,
+          "text": "Today",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 1,
+          "text": "we",
+          "start": 1.1,
+          "end": 1.38
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 2,
+          "text": "can",
+          "start": 1.38,
+          "end": 1.54
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 3,
+          "text": "still",
+          "start": 1.54,
+          "end": 1.9
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 4,
+          "text": "see",
+          "start": 1.9,
+          "end": 2.44
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 5,
+          "text": "Pegasus",
+          "start": 2.44,
+          "end": 3.22
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 6,
+          "text": "in",
+          "start": 3.22,
+          "end": 3.4
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": 3.4,
+          "end": 3.52
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 8,
+          "text": "night",
+          "start": 3.52,
+          "end": 3.74
+        },
+        {
+          "scene": "s209",
+          "sentence": "",
+          "word": 9,
+          "text": "sky",
+          "start": 3.74,
+          "end": 4.14
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0026_C10_S210_STORYTELLER_a1c0ffbaed88.mp3",
+      "order": 26,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s210",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "A group of stars is named after the famous flying horse.",
+      "original_duration": 5.224,
+      "trim_start": 0.0,
+      "trim_end": 5.224,
+      "duration": 5.224,
+      "offset": 93.135,
+      "words": [
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 1,
+          "text": "group",
+          "start": 0.36,
+          "end": 0.64
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 2,
+          "text": "of",
+          "start": 0.64,
+          "end": 0.84
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 3,
+          "text": "stars",
+          "start": 0.84,
+          "end": 1.36
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 4,
+          "text": "is",
+          "start": 1.36,
+          "end": 1.9
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 5,
+          "text": "named",
+          "start": 1.9,
+          "end": 2.28
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 6,
+          "text": "after",
+          "start": 2.28,
+          "end": 2.66
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": 2.66,
+          "end": 2.82
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 8,
+          "text": "famous",
+          "start": 2.82,
+          "end": 3.3
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 9,
+          "text": "flying",
+          "start": 3.3,
+          "end": 3.76
+        },
+        {
+          "scene": "s210",
+          "sentence": "",
+          "word": 10,
+          "text": "horse",
+          "start": 3.76,
+          "end": 4.18
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0027_C10_S211_STORYTELLER_7c99aa01e484.mp3",
+      "order": 27,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s211",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "On a clear night, look up at the stars.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 98.359,
+      "words": [
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 0,
+          "text": "On",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 1,
+          "text": "a",
+          "start": 0.44,
+          "end": 0.54
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 2,
+          "text": "clear",
+          "start": 0.54,
+          "end": 0.92
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 3,
+          "text": "night",
+          "start": 0.92,
+          "end": 1.38
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 4,
+          "text": "look",
+          "start": 1.92,
+          "end": 2.14
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 5,
+          "text": "up",
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 6,
+          "text": "at",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": 2.52,
+          "end": 2.66
+        },
+        {
+          "scene": "s211",
+          "sentence": "",
+          "word": 8,
+          "text": "stars",
+          "start": 2.66,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0028_C10_S212_STORYTELLER_01104f3a4a8b.mp3",
+      "order": 28,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s212",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Can you find Pegasus?",
+      "original_duration": 2.664,
+      "trim_start": 0.0,
+      "trim_end": 2.664,
+      "duration": 2.664,
+      "offset": 102.381,
+      "words": [
+        {
+          "scene": "s212",
+          "sentence": "",
+          "word": 0,
+          "text": "Can",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s212",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.42,
+          "end": 0.58
+        },
+        {
+          "scene": "s212",
+          "sentence": "",
+          "word": 2,
+          "text": "find",
+          "start": 0.58,
+          "end": 1.1
+        },
+        {
+          "scene": "s212",
+          "sentence": "",
+          "word": 3,
+          "text": "Pegasus",
+          "start": 1.1,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch10/clips/BEL_STORY_C10_V01_0029_C10_S213_STORYTELLER_17ceaad4da1e.mp3",
+      "order": 29,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s213",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Can you see him flying across the sky?",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 105.045,
+      "words": [
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 0,
+          "text": "Can",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.5,
+          "end": 0.66
+        },
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 2,
+          "text": "see",
+          "start": 0.66,
+          "end": 0.94
+        },
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 3,
+          "text": "him",
+          "start": 0.94,
+          "end": 1.2
+        },
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 4,
+          "text": "flying",
+          "start": 1.2,
+          "end": 1.64
+        },
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 5,
+          "text": "across",
+          "start": 1.64,
+          "end": 2.14
+        },
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 2.14,
+          "end": 2.42
+        },
+        {
+          "scene": "s213",
+          "sentence": "",
+          "word": 7,
+          "text": "sky",
+          "start": 2.42,
+          "end": 2.7
+        }
+      ]
+    }
+  ]
+}

@@ -38,10 +38,16 @@
       "clips": 19,
       "duration": 68.35,
       "word_timing_coverage": 0.9316
+    },
+    "6": {
+      "chapter": 6,
+      "timing_url": "audio/storyteller/ch06/timing.json",
+      "clips": 32,
+      "duration": 106.061,
+      "word_timing_coverage": 0.9568
     }
   },
   "missing_chapters": [
-    6,
     7,
     8,
     9,

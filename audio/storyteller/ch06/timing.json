@@ -1,0 +1,1852 @@
+{
+  "edition": "storyteller",
+  "voice": "Sadachbia",
+  "chapter": 6,
+  "duration": 106.061,
+  "timing_coverage": 0.9568,
+  "gain_db": -2.838,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0000_C06_S084_STORYTELLER_0033269c8adf.mp3",
+      "order": 0,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s084",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon asked Athena for help.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "s084",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "scene": "s084",
+          "sentence": "",
+          "word": 1,
+          "text": "asked",
+          "start": 1.16,
+          "end": 1.78
+        },
+        {
+          "scene": "s084",
+          "sentence": "",
+          "word": 2,
+          "text": "Athena",
+          "start": 1.78,
+          "end": 2.34
+        },
+        {
+          "scene": "s084",
+          "sentence": "",
+          "word": 3,
+          "text": "for",
+          "start": 2.34,
+          "end": 2.66
+        },
+        {
+          "scene": "s084",
+          "sentence": "",
+          "word": 4,
+          "text": "help",
+          "start": 2.66,
+          "end": 3.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0001_C06_S085_STORYTELLER_f778625bda53.mp3",
+      "order": 1,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s085",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Athena was the goddess of wisdom.",
+      "original_duration": 3.5,
+      "trim_start": 0.0,
+      "trim_end": 3.5,
+      "duration": 3.5,
+      "offset": 3.735,
+      "words": [
+        {
+          "scene": "s085",
+          "sentence": "",
+          "word": 0,
+          "text": "Athena",
+          "start": 0.0,
+          "end": 0.86
+        },
+        {
+          "scene": "s085",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.86,
+          "end": 1.28
+        },
+        {
+          "scene": "s085",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 1.28,
+          "end": 1.5
+        },
+        {
+          "scene": "s085",
+          "sentence": "",
+          "word": 3,
+          "text": "goddess",
+          "start": 1.5,
+          "end": 1.9
+        },
+        {
+          "scene": "s085",
+          "sentence": "",
+          "word": 4,
+          "text": "of",
+          "start": 1.9,
+          "end": 2.28
+        },
+        {
+          "scene": "s085",
+          "sentence": "",
+          "word": 5,
+          "text": "wisdom",
+          "start": 2.28,
+          "end": 2.74
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0002_C06_S086_STORYTELLER_d75952de3056.mp3",
+      "order": 2,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s086",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "She was very wise.",
+      "original_duration": 3.03,
+      "trim_start": 0.0,
+      "trim_end": 3.03,
+      "duration": 3.03,
+      "offset": 7.235,
+      "words": [
+        {
+          "scene": "s086",
+          "sentence": "",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "s086",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.6,
+          "end": 1.02
+        },
+        {
+          "scene": "s086",
+          "sentence": "",
+          "word": 2,
+          "text": "very",
+          "start": 1.02,
+          "end": 1.56
+        },
+        {
+          "scene": "s086",
+          "sentence": "",
+          "word": 3,
+          "text": "wise",
+          "start": 1.56,
+          "end": 2.16
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0003_C06_S087_STORYTELLER_b10ac456a1cf.mp3",
+      "order": 3,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s087",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "That night, Bellerophon fell asleep.",
+      "original_duration": 4.545,
+      "trim_start": 0.0,
+      "trim_end": 4.545,
+      "duration": 4.545,
+      "offset": 10.264,
+      "words": [
+        {
+          "scene": "s087",
+          "sentence": "",
+          "word": 0,
+          "text": "That",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "s087",
+          "sentence": "",
+          "word": 1,
+          "text": "night",
+          "start": 0.6,
+          "end": 1.06
+        },
+        {
+          "scene": "s087",
+          "sentence": "",
+          "word": 2,
+          "text": "Bellerophon",
+          "start": 1.66,
+          "end": 2.76
+        },
+        {
+          "scene": "s087",
+          "sentence": "",
+          "word": 3,
+          "text": "fell",
+          "start": 2.76,
+          "end": 3.08
+        },
+        {
+          "scene": "s087",
+          "sentence": "",
+          "word": 4,
+          "text": "asleep",
+          "start": 3.08,
+          "end": 3.52
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0004_C06_S088_STORYTELLER_e328f2a92324.mp3",
+      "order": 4,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s088",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Athena came to him in a dream.",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 14.809,
+      "words": [
+        {
+          "scene": "s088",
+          "sentence": "",
+          "word": 0,
+          "text": "Athena",
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "scene": "s088",
+          "sentence": "",
+          "word": 1,
+          "text": "came",
+          "start": 0.84,
+          "end": 1.46
+        },
+        {
+          "scene": "s088",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": 1.46,
+          "end": 1.72
+        },
+        {
+          "scene": "s088",
+          "sentence": "",
+          "word": 3,
+          "text": "him",
+          "start": 1.72,
+          "end": 1.94
+        },
+        {
+          "scene": "s088",
+          "sentence": "",
+          "word": 4,
+          "text": "in",
+          "start": 1.94,
+          "end": 2.2
+        },
+        {
+          "scene": "s088",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 2.2,
+          "end": 2.32
+        },
+        {
+          "scene": "s088",
+          "sentence": "",
+          "word": 6,
+          "text": "dream",
+          "start": 2.32,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0005_C06_S089_STORYTELLER_4e33577f5b4d.mp3",
+      "order": 5,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s089",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "She gave him a golden bridle.",
+      "original_duration": 3.447,
+      "trim_start": 0.0,
+      "trim_end": 3.447,
+      "duration": 3.447,
+      "offset": 18.361,
+      "words": [
+        {
+          "scene": "s089",
+          "sentence": "",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "scene": "s089",
+          "sentence": "",
+          "word": 1,
+          "text": "gave",
+          "start": 0.28,
+          "end": 0.56
+        },
+        {
+          "scene": "s089",
+          "sentence": "",
+          "word": 2,
+          "text": "him",
+          "start": 0.56,
+          "end": 0.96
+        },
+        {
+          "scene": "s089",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 0.96,
+          "end": 1.24
+        },
+        {
+          "scene": "s089",
+          "sentence": "",
+          "word": 4,
+          "text": "golden",
+          "start": 1.24,
+          "end": 1.96
+        },
+        {
+          "scene": "s089",
+          "sentence": "",
+          "word": 5,
+          "text": "bridle",
+          "start": 1.96,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0006_C06_S090_STORYTELLER_d15b962bd406.mp3",
+      "order": 6,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s090",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "A bridle helps a rider guide a horse.",
+      "original_duration": 3.813,
+      "trim_start": 0.0,
+      "trim_end": 3.813,
+      "duration": 3.813,
+      "offset": 21.808,
+      "words": [
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 1,
+          "text": "bridle",
+          "start": 0.34,
+          "end": 0.98
+        },
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 2,
+          "text": "helps",
+          "start": 0.98,
+          "end": 1.56
+        },
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.56,
+          "end": 1.8
+        },
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 4,
+          "text": "rider",
+          "start": 1.8,
+          "end": 2.1
+        },
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 5,
+          "text": "guide",
+          "start": 2.1,
+          "end": 2.42
+        },
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 2.42,
+          "end": 2.62
+        },
+        {
+          "scene": "s090",
+          "sentence": "",
+          "word": 7,
+          "text": "horse",
+          "start": 2.62,
+          "end": 2.9
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0007_C06_S091_STORYTELLER_8a7eeccd1907.mp3",
+      "order": 7,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s091",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Use this,” Athena said.",
+      "original_duration": 3.5,
+      "trim_start": 0.0,
+      "trim_end": 3.5,
+      "duration": 3.5,
+      "offset": 25.621,
+      "words": [
+        {
+          "scene": "s091",
+          "sentence": "",
+          "word": 0,
+          "text": "Use",
+          "start": 0.0,
+          "end": 0.9
+        },
+        {
+          "scene": "s091",
+          "sentence": "",
+          "word": 1,
+          "text": "this",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s091",
+          "sentence": "",
+          "word": 2,
+          "text": "Athena",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s091",
+          "sentence": "",
+          "word": 3,
+          "text": "said",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0008_C06_S092_STORYTELLER_8225df16c760.mp3",
+      "order": 8,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s092",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“It will help you ride Pegasus.”",
+      "original_duration": 3.604,
+      "trim_start": 0.0,
+      "trim_end": 3.604,
+      "duration": 3.604,
+      "offset": 29.121,
+      "words": [
+        {
+          "scene": "s092",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s092",
+          "sentence": "",
+          "word": 1,
+          "text": "will",
+          "start": 0.42,
+          "end": 0.6
+        },
+        {
+          "scene": "s092",
+          "sentence": "",
+          "word": 2,
+          "text": "help",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "scene": "s092",
+          "sentence": "",
+          "word": 3,
+          "text": "you",
+          "start": 0.92,
+          "end": 1.32
+        },
+        {
+          "scene": "s092",
+          "sentence": "",
+          "word": 4,
+          "text": "ride",
+          "start": 1.32,
+          "end": 1.92
+        },
+        {
+          "scene": "s092",
+          "sentence": "",
+          "word": 5,
+          "text": "Pegasus",
+          "start": 1.92,
+          "end": 3.04
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0009_C06_S093_STORYTELLER_d31c031fd1f8.mp3",
+      "order": 9,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s093",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "When Bellerophon woke up, the golden bridle was there!",
+      "original_duration": 4.832,
+      "trim_start": 0.0,
+      "trim_end": 4.832,
+      "duration": 4.832,
+      "offset": 32.725,
+      "words": [
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 0,
+          "text": "When",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 1,
+          "text": "Bellerophon",
+          "start": 0.42,
+          "end": 1.36
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 2,
+          "text": "woke",
+          "start": 1.36,
+          "end": 1.68
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 3,
+          "text": "up",
+          "start": 1.68,
+          "end": 1.98
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": 2.34,
+          "end": 2.48
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 5,
+          "text": "golden",
+          "start": 2.48,
+          "end": 3.0
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 6,
+          "text": "bridle",
+          "start": 3.0,
+          "end": 3.62
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 7,
+          "text": "was",
+          "start": 3.62,
+          "end": 3.84
+        },
+        {
+          "scene": "s093",
+          "sentence": "",
+          "word": 8,
+          "text": "there",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0010_C06_S094_STORYTELLER_b6a88d787bd1.mp3",
+      "order": 10,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s094",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Thank you, Athena!”",
+      "original_duration": 1.88,
+      "trim_start": 0.0,
+      "trim_end": 1.88,
+      "duration": 1.88,
+      "offset": 37.557,
+      "words": [
+        {
+          "scene": "s094",
+          "sentence": "",
+          "word": 0,
+          "text": "Thank",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s094",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.42,
+          "end": 0.72
+        },
+        {
+          "scene": "s094",
+          "sentence": "",
+          "word": 2,
+          "text": "Athena",
+          "start": 0.78,
+          "end": 1.14
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0011_C06_S094_STORYTELLER_f46e2c537880.mp3",
+      "order": 11,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s094",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he cried.",
+      "original_duration": 1.75,
+      "trim_start": 0.0,
+      "trim_end": 1.75,
+      "duration": 1.75,
+      "offset": 39.437,
+      "words": [
+        {
+          "scene": "s094",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s094",
+          "sentence": "",
+          "word": 1,
+          "text": "cried",
+          "start": 0.4,
+          "end": 0.86
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0012_C06_S095_STORYTELLER_3ea914b9138e.mp3",
+      "order": 12,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s095",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He ran to find Pegasus.",
+      "original_duration": 3.134,
+      "trim_start": 0.0,
+      "trim_end": 3.134,
+      "duration": 3.134,
+      "offset": 41.187,
+      "words": [
+        {
+          "scene": "s095",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "scene": "s095",
+          "sentence": "",
+          "word": 1,
+          "text": "ran",
+          "start": 0.2,
+          "end": 0.74
+        },
+        {
+          "scene": "s095",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": 0.74,
+          "end": 1.04
+        },
+        {
+          "scene": "s095",
+          "sentence": "",
+          "word": 3,
+          "text": "find",
+          "start": 1.04,
+          "end": 1.54
+        },
+        {
+          "scene": "s095",
+          "sentence": "",
+          "word": 4,
+          "text": "Pegasus",
+          "start": 1.54,
+          "end": 2.54
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0013_C06_S096_STORYTELLER_61b757454bb6.mp3",
+      "order": 13,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s096",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He found the horse near a spring called Peirene.",
+      "original_duration": 4.649,
+      "trim_start": 0.0,
+      "trim_end": 4.649,
+      "duration": 4.649,
+      "offset": 44.321,
+      "words": [
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 1,
+          "text": "found",
+          "start": 0.28,
+          "end": 0.82
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 0.82,
+          "end": 1.08
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 3,
+          "text": "horse",
+          "start": 1.08,
+          "end": 1.42
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 4,
+          "text": "near",
+          "start": 1.42,
+          "end": 1.94
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 1.94,
+          "end": 2.22
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 6,
+          "text": "spring",
+          "start": 2.22,
+          "end": 2.58
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 7,
+          "text": "called",
+          "start": 2.58,
+          "end": 3.16
+        },
+        {
+          "scene": "s096",
+          "sentence": "",
+          "word": 8,
+          "text": "Peirene",
+          "start": 3.16,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0014_C06_S097_STORYTELLER_8d8527eb0efb.mp3",
+      "order": 14,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s097",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus was drinking cool water.",
+      "original_duration": 3.787,
+      "trim_start": 0.0,
+      "trim_end": 3.787,
+      "duration": 3.787,
+      "offset": 48.97,
+      "words": [
+        {
+          "scene": "s097",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 0.92
+        },
+        {
+          "scene": "s097",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.92,
+          "end": 1.18
+        },
+        {
+          "scene": "s097",
+          "sentence": "",
+          "word": 2,
+          "text": "drinking",
+          "start": 1.18,
+          "end": 1.7
+        },
+        {
+          "scene": "s097",
+          "sentence": "",
+          "word": 3,
+          "text": "cool",
+          "start": 1.7,
+          "end": 2.24
+        },
+        {
+          "scene": "s097",
+          "sentence": "",
+          "word": 4,
+          "text": "water",
+          "start": 2.24,
+          "end": 2.96
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0015_C06_S098_STORYTELLER_bc37bd28eb77.mp3",
+      "order": 15,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s098",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon walked up to him very slowly.",
+      "original_duration": 4.414,
+      "trim_start": 0.0,
+      "trim_end": 4.414,
+      "duration": 4.414,
+      "offset": 52.757,
+      "words": [
+        {
+          "scene": "s098",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.2
+        },
+        {
+          "scene": "s098",
+          "sentence": "",
+          "word": 1,
+          "text": "walked",
+          "start": 1.2,
+          "end": 1.64
+        },
+        {
+          "scene": "s098",
+          "sentence": "",
+          "word": 2,
+          "text": "up",
+          "start": 1.64,
+          "end": 1.82
+        },
+        {
+          "scene": "s098",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s098",
+          "sentence": "",
+          "word": 4,
+          "text": "him",
+          "start": 2.02,
+          "end": 2.2
+        },
+        {
+          "scene": "s098",
+          "sentence": "",
+          "word": 5,
+          "text": "very",
+          "start": 2.2,
+          "end": 2.86
+        },
+        {
+          "scene": "s098",
+          "sentence": "",
+          "word": 6,
+          "text": "slowly",
+          "start": 2.86,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0016_C06_S099_STORYTELLER_6a6fdfebdcbf.mp3",
+      "order": 16,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s099",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Don't be afraid,” he said in a soft voice.",
+      "original_duration": 4.257,
+      "trim_start": 0.0,
+      "trim_end": 4.257,
+      "duration": 4.257,
+      "offset": 57.171,
+      "words": [
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 0,
+          "text": "Don't",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 1,
+          "text": "be",
+          "start": 0.56,
+          "end": 0.68
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 2,
+          "text": "afraid",
+          "start": 0.68,
+          "end": 1.08
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 3,
+          "text": "he",
+          "start": 1.92,
+          "end": 2.04
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 4,
+          "text": "said",
+          "start": 2.04,
+          "end": 2.4
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 5,
+          "text": "in",
+          "start": 2.4,
+          "end": 2.68
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 2.68,
+          "end": 2.8
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 7,
+          "text": "soft",
+          "start": 2.8,
+          "end": 3.18
+        },
+        {
+          "scene": "s099",
+          "sentence": "",
+          "word": 8,
+          "text": "voice",
+          "start": 3.18,
+          "end": 3.5
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0017_C06_S100_STORYTELLER_55f0c52d8661.mp3",
+      "order": 17,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s100",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He put the golden bridle on Pegasus.",
+      "original_duration": 3.787,
+      "trim_start": 0.0,
+      "trim_end": 3.787,
+      "duration": 3.787,
+      "offset": 61.428,
+      "words": [
+        {
+          "scene": "s100",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s100",
+          "sentence": "",
+          "word": 1,
+          "text": "put",
+          "start": 0.38,
+          "end": 0.68
+        },
+        {
+          "scene": "s100",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 0.68,
+          "end": 0.88
+        },
+        {
+          "scene": "s100",
+          "sentence": "",
+          "word": 3,
+          "text": "golden",
+          "start": 0.88,
+          "end": 1.3
+        },
+        {
+          "scene": "s100",
+          "sentence": "",
+          "word": 4,
+          "text": "bridle",
+          "start": 1.3,
+          "end": 1.88
+        },
+        {
+          "scene": "s100",
+          "sentence": "",
+          "word": 5,
+          "text": "on",
+          "start": 1.88,
+          "end": 2.18
+        },
+        {
+          "scene": "s100",
+          "sentence": "",
+          "word": 6,
+          "text": "Pegasus",
+          "start": 2.18,
+          "end": 3.06
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0018_C06_S101_STORYTELLER_3e25f119a54d.mp3",
+      "order": 18,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s101",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "This time, Pegasus did not fly away.",
+      "original_duration": 4.101,
+      "trim_start": 0.0,
+      "trim_end": 4.101,
+      "duration": 4.101,
+      "offset": 65.215,
+      "words": [
+        {
+          "scene": "s101",
+          "sentence": "",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "s101",
+          "sentence": "",
+          "word": 1,
+          "text": "time",
+          "start": 0.58,
+          "end": 1.04
+        },
+        {
+          "scene": "s101",
+          "sentence": "",
+          "word": 2,
+          "text": "Pegasus",
+          "start": 1.5,
+          "end": 2.02
+        },
+        {
+          "scene": "s101",
+          "sentence": "",
+          "word": 3,
+          "text": "did",
+          "start": 2.02,
+          "end": 2.22
+        },
+        {
+          "scene": "s101",
+          "sentence": "",
+          "word": 4,
+          "text": "not",
+          "start": 2.22,
+          "end": 2.62
+        },
+        {
+          "scene": "s101",
+          "sentence": "",
+          "word": 5,
+          "text": "fly",
+          "start": 2.62,
+          "end": 3.0
+        },
+        {
+          "scene": "s101",
+          "sentence": "",
+          "word": 6,
+          "text": "away",
+          "start": 3.0,
+          "end": 3.36
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0019_C06_S102_STORYTELLER_7670e3cd2315.mp3",
+      "order": 19,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s102",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon climbed onto his back.",
+      "original_duration": 3.892,
+      "trim_start": 0.0,
+      "trim_end": 3.892,
+      "duration": 3.892,
+      "offset": 69.316,
+      "words": [
+        {
+          "scene": "s102",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "scene": "s102",
+          "sentence": "",
+          "word": 1,
+          "text": "climbed",
+          "start": 1.16,
+          "end": 1.92
+        },
+        {
+          "scene": "s102",
+          "sentence": "",
+          "word": 2,
+          "text": "onto",
+          "start": 1.92,
+          "end": 2.52
+        },
+        {
+          "scene": "s102",
+          "sentence": "",
+          "word": 3,
+          "text": "his",
+          "start": 2.52,
+          "end": 2.76
+        },
+        {
+          "scene": "s102",
+          "sentence": "",
+          "word": 4,
+          "text": "back",
+          "start": 2.76,
+          "end": 3.22
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0020_C06_S103_STORYTELLER_49ad2f18612f.mp3",
+      "order": 20,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s103",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus opened his big wings.",
+      "original_duration": 3.578,
+      "trim_start": 0.0,
+      "trim_end": 3.578,
+      "duration": 3.578,
+      "offset": 73.208,
+      "words": [
+        {
+          "scene": "s103",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 0.9
+        },
+        {
+          "scene": "s103",
+          "sentence": "",
+          "word": 1,
+          "text": "opened",
+          "start": 0.9,
+          "end": 1.36
+        },
+        {
+          "scene": "s103",
+          "sentence": "",
+          "word": 2,
+          "text": "his",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "scene": "s103",
+          "sentence": "",
+          "word": 3,
+          "text": "big",
+          "start": 1.7,
+          "end": 2.1
+        },
+        {
+          "scene": "s103",
+          "sentence": "",
+          "word": 4,
+          "text": "wings",
+          "start": 2.1,
+          "end": 2.78
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0021_C06_S104_STORYTELLER_a4d0f7501a09.mp3",
+      "order": 21,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s104",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Flap!",
+      "original_duration": 2.089,
+      "trim_start": 0.0,
+      "trim_end": 2.089,
+      "duration": 2.089,
+      "offset": 76.786,
+      "words": [
+        {
+          "scene": "s104",
+          "sentence": "",
+          "word": 0,
+          "text": "Flap",
+          "start": 0.0,
+          "end": 0.96
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0022_C06_S104_STORYTELLER_735aee1ec0e6.mp3",
+      "order": 22,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s104",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Flap!",
+      "original_duration": 1.567,
+      "trim_start": 0.0,
+      "trim_end": 1.567,
+      "duration": 1.567,
+      "offset": 78.875,
+      "words": [
+        {
+          "scene": "s104",
+          "sentence": "",
+          "word": 0,
+          "text": "Flap",
+          "start": 0.0,
+          "end": 0.66
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0023_C06_S104_STORYTELLER_098f73a537d1.mp3",
+      "order": 23,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s104",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Flap!",
+      "original_duration": 1.854,
+      "trim_start": 0.0,
+      "trim_end": 1.854,
+      "duration": 1.854,
+      "offset": 80.441,
+      "words": [
+        {
+          "scene": "s104",
+          "sentence": "",
+          "word": 0,
+          "text": "Flap",
+          "start": 0.0,
+          "end": 0.9
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0024_C06_S105_STORYTELLER_d807f569b1ce.mp3",
+      "order": 24,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s105",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Up, up, up they went!",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 82.295,
+      "words": [
+        {
+          "scene": "s105",
+          "sentence": "",
+          "word": 0,
+          "text": "Up",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "scene": "s105",
+          "sentence": "",
+          "word": 1,
+          "text": "up",
+          "start": 0.96,
+          "end": 1.26
+        },
+        {
+          "scene": "s105",
+          "sentence": "",
+          "word": 2,
+          "text": "up",
+          "start": 1.64,
+          "end": 1.84
+        },
+        {
+          "scene": "s105",
+          "sentence": "",
+          "word": 3,
+          "text": "they",
+          "start": 2.18,
+          "end": 2.22
+        },
+        {
+          "scene": "s105",
+          "sentence": "",
+          "word": 4,
+          "text": "went",
+          "start": 2.22,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0025_C06_S106_STORYTELLER_723ccd4683a5.mp3",
+      "order": 25,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s106",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The trees and houses looked very small below them.",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.571,
+      "duration": 4.571,
+      "offset": 85.847,
+      "words": [
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 1,
+          "text": "trees",
+          "start": 0.38,
+          "end": 0.9
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 2,
+          "text": "and",
+          "start": 0.9,
+          "end": 1.28
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 3,
+          "text": "houses",
+          "start": 1.28,
+          "end": 1.74
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 4,
+          "text": "looked",
+          "start": 1.74,
+          "end": 2.36
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 5,
+          "text": "very",
+          "start": 2.36,
+          "end": 2.74
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 6,
+          "text": "small",
+          "start": 2.74,
+          "end": 3.2
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 7,
+          "text": "below",
+          "start": 3.2,
+          "end": 3.5
+        },
+        {
+          "scene": "s106",
+          "sentence": "",
+          "word": 8,
+          "text": "them",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0026_C06_S107_STORYTELLER_c410b9cee0c7.mp3",
+      "order": 26,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s107",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The wind blew in Bellerophon's face.",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 90.418,
+      "words": [
+        {
+          "scene": "s107",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s107",
+          "sentence": "",
+          "word": 1,
+          "text": "wind",
+          "start": 0.42,
+          "end": 0.76
+        },
+        {
+          "scene": "s107",
+          "sentence": "",
+          "word": 2,
+          "text": "blew",
+          "start": 0.76,
+          "end": 1.2
+        },
+        {
+          "scene": "s107",
+          "sentence": "",
+          "word": 3,
+          "text": "in",
+          "start": 1.2,
+          "end": 1.52
+        },
+        {
+          "scene": "s107",
+          "sentence": "",
+          "word": 4,
+          "text": "Bellerophon's",
+          "start": 1.52,
+          "end": 2.44
+        },
+        {
+          "scene": "s107",
+          "sentence": "",
+          "word": 5,
+          "text": "face",
+          "start": 2.44,
+          "end": 2.64
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0027_C06_S108_STORYTELLER_c6699c877ccb.mp3",
+      "order": 27,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s108",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Wow!”",
+      "original_duration": 1.697,
+      "trim_start": 0.0,
+      "trim_end": 1.697,
+      "duration": 1.697,
+      "offset": 93.97,
+      "words": [
+        {
+          "scene": "s108",
+          "sentence": "",
+          "word": 0,
+          "text": "Wow",
+          "start": 0.0,
+          "end": 0.66
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0028_C06_S108_STORYTELLER_5dfdfd89446d.mp3",
+      "order": 28,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s108",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he cried.",
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 95.667,
+      "words": [
+        {
+          "scene": "s108",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "scene": "s108",
+          "sentence": "",
+          "word": 1,
+          "text": "cried",
+          "start": 0.54,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0029_C06_S109_STORYTELLER_915ad37812d0.mp3",
+      "order": 29,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s109",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“I can fly!”",
+      "original_duration": 1.776,
+      "trim_start": 0.0,
+      "trim_end": 1.776,
+      "duration": 1.776,
+      "offset": 98.044,
+      "words": [
+        {
+          "scene": "s109",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s109",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "scene": "s109",
+          "sentence": "",
+          "word": 2,
+          "text": "fly",
+          "start": 0.62,
+          "end": 1.06
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0030_C06_S110_STORYTELLER_f5c7c21a63e8.mp3",
+      "order": 30,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s110",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon was happy.",
+      "original_duration": 3.03,
+      "trim_start": 0.0,
+      "trim_end": 3.03,
+      "duration": 3.03,
+      "offset": 99.82,
+      "words": [
+        {
+          "scene": "s110",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.26
+        },
+        {
+          "scene": "s110",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.26,
+          "end": 1.5
+        },
+        {
+          "scene": "s110",
+          "sentence": "",
+          "word": 2,
+          "text": "happy",
+          "start": 1.5,
+          "end": 2.14
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch06/clips/BEL_STORY_C06_V01_0031_C06_S111_STORYTELLER_0769cc2315e8.mp3",
+      "order": 31,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s111",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Now he had a wonderful friend.",
+      "original_duration": 3.212,
+      "trim_start": 0.0,
+      "trim_end": 3.212,
+      "duration": 3.212,
+      "offset": 102.849,
+      "words": [
+        {
+          "scene": "s111",
+          "sentence": "",
+          "word": 0,
+          "text": "Now",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "s111",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.52,
+          "end": 1.02
+        },
+        {
+          "scene": "s111",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 1.02,
+          "end": 1.24
+        },
+        {
+          "scene": "s111",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "scene": "s111",
+          "sentence": "",
+          "word": 4,
+          "text": "wonderful",
+          "start": 1.42,
+          "end": 1.94
+        },
+        {
+          "scene": "s111",
+          "sentence": "",
+          "word": 5,
+          "text": "friend",
+          "start": 1.94,
+          "end": 2.58
+        }
+      ]
+    }
+  ]
+}

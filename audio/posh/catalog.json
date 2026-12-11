@@ -73,9 +73,14 @@
       "clips": 30,
       "duration": 113.847,
       "word_timing_coverage": 0.9894
+    },
+    "11": {
+      "chapter": 11,
+      "timing_url": "audio/posh/ch11/timing.json",
+      "clips": 36,
+      "duration": 123.979,
+      "word_timing_coverage": 0.9253
     }
   },
-  "missing_chapters": [
-    11
-  ]
+  "missing_chapters": []
 }

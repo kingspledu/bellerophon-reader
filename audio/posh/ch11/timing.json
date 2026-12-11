@@ -1,0 +1,2552 @@
+{
+  "edition": "posh",
+  "voice": "Charon",
+  "chapter": 11,
+  "duration": 123.979,
+  "timing_coverage": 0.9253,
+  "gain_db": -4.458,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0000_C11_S214_STORYTELLER_04ce14c858be.mp3",
+      "order": 0,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon was strong, brave, and smart.",
+      "original_duration": 4.91,
+      "trim_start": 0.0,
+      "trim_end": 4.91,
+      "duration": 4.91,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.12,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "strong",
+          "start": 1.4,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "brave",
+          "start": 2.44,
+          "end": 2.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 3.34,
+          "end": 3.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "smart",
+          "start": 3.48,
+          "end": 3.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0001_C11_S215_STORYTELLER_9a37501ec088.mp3",
+      "order": 1,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He did many great things.",
+      "original_duration": 2.821,
+      "trim_start": 0.0,
+      "trim_end": 2.821,
+      "duration": 2.821,
+      "offset": 4.91,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": 0.4,
+          "end": 0.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "many",
+          "start": 0.68,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "great",
+          "start": 1.06,
+          "end": 1.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "things",
+          "start": 1.46,
+          "end": 1.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0002_C11_S216_STORYTELLER_c7f4d137837d.mp3",
+      "order": 2,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He helped people and fought a terrible monster.",
+      "original_duration": 3.813,
+      "trim_start": 0.0,
+      "trim_end": 3.813,
+      "duration": 3.813,
+      "offset": 7.731,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "helped",
+          "start": 0.3,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "people",
+          "start": 0.72,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.12,
+          "end": 1.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "fought",
+          "start": 1.38,
+          "end": 1.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 1.74,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "terrible",
+          "start": 2.0,
+          "end": 2.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "monster",
+          "start": 2.52,
+          "end": 3.0
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0003_C11_S217_STORYTELLER_965f03443633.mp3",
+      "order": 3,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But he made one big mistake.",
+      "original_duration": 3.369,
+      "trim_start": 0.0,
+      "trim_end": 3.369,
+      "duration": 3.369,
+      "offset": 11.544,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.38,
+          "end": 0.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "made",
+          "start": 0.7,
+          "end": 0.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "one",
+          "start": 0.98,
+          "end": 1.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "big",
+          "start": 1.5,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "mistake",
+          "start": 2.04,
+          "end": 2.62
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0004_C11_S218_STORYTELLER_d33aff1d7794.mp3",
+      "order": 4,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He forgot about the people and friends who helped him.",
+      "original_duration": 3.97,
+      "trim_start": 0.0,
+      "trim_end": 3.97,
+      "duration": 3.97,
+      "offset": 14.913,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "forgot",
+          "start": 0.36,
+          "end": 0.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "about",
+          "start": 0.76,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.16,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "people",
+          "start": 1.34,
+          "end": 1.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 1.68,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "friends",
+          "start": 1.9,
+          "end": 2.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "who",
+          "start": 2.3,
+          "end": 2.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "helped",
+          "start": 2.64,
+          "end": 2.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "him",
+          "start": 2.98,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0005_C11_S219_STORYTELLER_d92cbe432e89.mp3",
+      "order": 5,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Athena gave him the golden bridle.",
+      "original_duration": 3.709,
+      "trim_start": 0.0,
+      "trim_end": 3.709,
+      "duration": 3.709,
+      "offset": 18.883,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Athena",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "gave",
+          "start": 0.76,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "him",
+          "start": 1.1,
+          "end": 1.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.46,
+          "end": 1.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "golden",
+          "start": 1.62,
+          "end": 2.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "bridle",
+          "start": 2.14,
+          "end": 2.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0006_C11_S220_STORYTELLER_eaf890c1925f.mp3",
+      "order": 6,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus helped him fight the Chimera.",
+      "original_duration": 3.709,
+      "trim_start": 0.0,
+      "trim_end": 3.709,
+      "duration": 3.709,
+      "offset": 22.592,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 0.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "helped",
+          "start": 0.92,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "him",
+          "start": 1.34,
+          "end": 1.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "fight",
+          "start": 1.62,
+          "end": 1.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "Chimera",
+          "start": 2.26,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0007_C11_S221_STORYTELLER_fe10c4a136ea.mp3",
+      "order": 7,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon could not have done everything alone.",
+      "original_duration": 4.701,
+      "trim_start": 0.0,
+      "trim_end": 4.701,
+      "duration": 4.701,
+      "offset": 26.301,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "could",
+          "start": 1.12,
+          "end": 1.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 1.56,
+          "end": 1.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "have",
+          "start": 1.94,
+          "end": 2.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "done",
+          "start": 2.18,
+          "end": 2.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "everything",
+          "start": 2.38,
+          "end": 3.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "alone",
+          "start": 3.22,
+          "end": 3.82
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0008_C11_S222_STORYTELLER_27db15630eb0.mp3",
+      "order": 8,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Sometimes, we can be a little like Bellerophon.",
+      "original_duration": 4.179,
+      "trim_start": 0.0,
+      "trim_end": 4.179,
+      "duration": 4.179,
+      "offset": 31.002,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 0.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "we",
+          "start": 1.34,
+          "end": 1.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "can",
+          "start": 1.44,
+          "end": 1.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "be",
+          "start": 1.64,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "a",
+          "start": 1.84,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "little",
+          "start": 1.98,
+          "end": 2.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "like",
+          "start": 2.24,
+          "end": 2.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "Bellerophon",
+          "start": 2.62,
+          "end": 3.52
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0009_C11_S223_STORYTELLER_b0de416fb0c4.mp3",
+      "order": 9,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Maybe you win a race.",
+      "original_duration": 2.507,
+      "trim_start": 0.0,
+      "trim_end": 2.507,
+      "duration": 2.507,
+      "offset": 35.181,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.56,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "win",
+          "start": 0.84,
+          "end": 1.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.08,
+          "end": 1.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "race",
+          "start": 1.22,
+          "end": 1.52
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0010_C11_S224_STORYTELLER_3fcf84dd1c8d.mp3",
+      "order": 10,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Maybe you get a good grade at school.",
+      "original_duration": 3.656,
+      "trim_start": 0.0,
+      "trim_end": 3.656,
+      "duration": 3.656,
+      "offset": 37.688,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.64,
+          "end": 1.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "get",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "good",
+          "start": 1.4,
+          "end": 1.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "grade",
+          "start": 1.68,
+          "end": 2.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "at",
+          "start": 2.12,
+          "end": 2.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "school",
+          "start": 2.36,
+          "end": 2.72
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0011_C11_S225_STORYTELLER_3d77e97cdc00.mp3",
+      "order": 11,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Maybe you learn to swim, ride a bike, or play a new game.",
+      "original_duration": 5.929,
+      "trim_start": 0.0,
+      "trim_end": 5.929,
+      "duration": 5.929,
+      "offset": 41.344,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.56,
+          "end": 0.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "learn",
+          "start": 0.94,
+          "end": 1.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "swim",
+          "start": 1.54,
+          "end": 1.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "ride",
+          "start": 2.56,
+          "end": 2.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 2.84,
+          "end": 3.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "bike",
+          "start": 3.02,
+          "end": 3.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "or",
+          "start": 3.76,
+          "end": 4.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "play",
+          "start": 4.06,
+          "end": 4.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "a",
+          "start": 4.4,
+          "end": 4.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 11,
+          "text": "new",
+          "start": 4.56,
+          "end": 4.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 12,
+          "text": "game",
+          "start": 4.74,
+          "end": 5.1
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0012_C11_S226_STORYTELLER_a69731f1de81.mp3",
+      "order": 12,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You feel happy and proud.",
+      "original_duration": 2.951,
+      "trim_start": 0.0,
+      "trim_end": 2.951,
+      "duration": 2.951,
+      "offset": 47.273,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "feel",
+          "start": 0.34,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "happy",
+          "start": 0.58,
+          "end": 1.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.14,
+          "end": 1.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "proud",
+          "start": 1.46,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0013_C11_S227_STORYTELLER_86216b38352a.mp3",
+      "order": 13,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Look at me!",
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 50.225,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Look",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "at",
+          "start": 0.68,
+          "end": 1.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "me",
+          "start": 1.02,
+          "end": 1.44
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0014_C11_S228_STORYTELLER_dfb01558d3b9.mp3",
+      "order": 14,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "I did it!”",
+      "original_duration": 1.985,
+      "trim_start": 0.0,
+      "trim_end": 1.985,
+      "duration": 1.985,
+      "offset": 52.601,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "it",
+          "start": 1.02,
+          "end": 1.36
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0015_C11_S228_STORYTELLER_e393dcddb2c9.mp3",
+      "order": 15,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "you say.",
+      "original_duration": 1.671,
+      "trim_start": 0.0,
+      "trim_end": 1.671,
+      "duration": 1.671,
+      "offset": 54.586,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "you",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "say",
+          "start": 0.38,
+          "end": 0.66
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0016_C11_S229_STORYTELLER_eb9c7b33fcc1.mp3",
+      "order": 16,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "And that is OK!",
+      "original_duration": 2.821,
+      "trim_start": 0.0,
+      "trim_end": 2.821,
+      "duration": 2.821,
+      "offset": 56.257,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "that",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "is",
+          "start": 0.8,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "OK",
+          "start": 1.16,
+          "end": 1.78
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0017_C11_S230_STORYTELLER_c545971c48ad.mp3",
+      "order": 17,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It is good to be proud of yourself.",
+      "original_duration": 3.63,
+      "trim_start": 0.0,
+      "trim_end": 3.63,
+      "duration": 3.63,
+      "offset": 59.077,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "is",
+          "start": 0.44,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "good",
+          "start": 0.64,
+          "end": 1.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": 1.04,
+          "end": 1.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "be",
+          "start": 1.42,
+          "end": 1.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "proud",
+          "start": 1.56,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "of",
+          "start": 1.98,
+          "end": 2.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "yourself",
+          "start": 2.22,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0018_C11_S231_STORYTELLER_205b03845cde.mp3",
+      "order": 18,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But think about the people who helped you.",
+      "original_duration": 3.656,
+      "trim_start": 0.0,
+      "trim_end": 3.656,
+      "duration": 3.656,
+      "offset": 62.708,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "think",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "about",
+          "start": 0.98,
+          "end": 1.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.22,
+          "end": 1.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "people",
+          "start": 1.46,
+          "end": 1.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "who",
+          "start": 1.82,
+          "end": 2.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "helped",
+          "start": 2.14,
+          "end": 2.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "you",
+          "start": 2.52,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0019_C11_S232_STORYTELLER_826e9033011f.mp3",
+      "order": 19,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Did your mom or dad help you?",
+      "original_duration": 2.585,
+      "trim_start": 0.0,
+      "trim_end": 2.585,
+      "duration": 2.585,
+      "offset": 66.364,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "your",
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "mom",
+          "start": 0.54,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "or",
+          "start": 0.72,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "dad",
+          "start": 0.9,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "help",
+          "start": 1.1,
+          "end": 1.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "you",
+          "start": 1.42,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0020_C11_S233_STORYTELLER_154178078d35.mp3",
+      "order": 20,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Did your teacher show you what to do?",
+      "original_duration": 3.63,
+      "trim_start": 0.0,
+      "trim_end": 3.63,
+      "duration": 3.63,
+      "offset": 68.95,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "your",
+          "start": 0.54,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "teacher",
+          "start": 0.8,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "show",
+          "start": 1.4,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "you",
+          "start": 1.78,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "what",
+          "start": 2.0,
+          "end": 2.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "do",
+          "start": 2.34,
+          "end": 2.58
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0021_C11_S234_STORYTELLER_ce56ec7242f5.mp3",
+      "order": 21,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Did a friend tell you not to give up?",
+      "original_duration": 3.186,
+      "trim_start": 0.0,
+      "trim_end": 3.186,
+      "duration": 3.186,
+      "offset": 72.58,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "a",
+          "start": 0.38,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "friend",
+          "start": 0.52,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "tell",
+          "start": 0.84,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "you",
+          "start": 1.4,
+          "end": 1.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "not",
+          "start": 1.54,
+          "end": 1.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "to",
+          "start": 1.76,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "give",
+          "start": 2.0,
+          "end": 2.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "up",
+          "start": 2.1,
+          "end": 2.4
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0022_C11_S235_STORYTELLER_c64d688f106f.mp3",
+      "order": 22,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Remember to say thank you.",
+      "original_duration": 2.69,
+      "trim_start": 0.0,
+      "trim_end": 2.69,
+      "duration": 2.69,
+      "offset": 75.766,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Remember",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "to",
+          "start": 0.72,
+          "end": 0.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "say",
+          "start": 0.98,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "thank",
+          "start": 1.24,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "you",
+          "start": 1.6,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0023_C11_S236_STORYTELLER_a6c78497b553.mp3",
+      "order": 23,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You do not have to be better than everyone else.",
+      "original_duration": 4.257,
+      "trim_start": 0.0,
+      "trim_end": 4.257,
+      "duration": 4.257,
+      "offset": 78.456,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "do",
+          "start": 0.42,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 0.58,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "have",
+          "start": 0.84,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": 1.12,
+          "end": 1.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "be",
+          "start": 1.28,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "better",
+          "start": 1.4,
+          "end": 1.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "than",
+          "start": 2.32,
+          "end": 2.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "everyone",
+          "start": 2.36,
+          "end": 3.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "else",
+          "start": 3.06,
+          "end": 3.38
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0024_C11_S237_STORYTELLER_d2a76c070582.mp3",
+      "order": 24,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You can be good at something and still be kind to others.",
+      "original_duration": 3.421,
+      "trim_start": 0.0,
+      "trim_end": 3.421,
+      "duration": 3.421,
+      "offset": 82.713,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 1.1,
+          "end": 1.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "good",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "at",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "something",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "and",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "still",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "be",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "kind",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 11,
+          "text": "others",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0025_C11_S238_STORYTELLER_706f2ab8debf.mp3",
+      "order": 25,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You can be strong and still ask for help.",
+      "original_duration": 4.728,
+      "trim_start": 0.0,
+      "trim_end": 4.728,
+      "duration": 4.728,
+      "offset": 86.135,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.5,
+          "end": 0.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 0.68,
+          "end": 0.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "strong",
+          "start": 0.86,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.34,
+          "end": 2.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "still",
+          "start": 2.1,
+          "end": 2.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "ask",
+          "start": 2.48,
+          "end": 3.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "for",
+          "start": 3.12,
+          "end": 3.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "help",
+          "start": 3.38,
+          "end": 3.86
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0026_C11_S239_STORYTELLER_fec25021b12e.mp3",
+      "order": 26,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You can be a winner and still be a good friend.",
+      "original_duration": 4.623,
+      "trim_start": 0.0,
+      "trim_end": 4.623,
+      "duration": 4.623,
+      "offset": 90.862,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 0.52,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 0.72,
+          "end": 1.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "winner",
+          "start": 1.0,
+          "end": 1.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 1.36,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "still",
+          "start": 2.04,
+          "end": 2.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "be",
+          "start": 2.44,
+          "end": 2.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "a",
+          "start": 2.8,
+          "end": 3.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "good",
+          "start": 3.1,
+          "end": 3.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "friend",
+          "start": 3.28,
+          "end": 3.8
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0027_C11_S240_STORYTELLER_7456d8eaea67.mp3",
+      "order": 27,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "A true hero does not say, “I am better than you.”",
+      "original_duration": 5.145,
+      "trim_start": 0.0,
+      "trim_end": 5.145,
+      "duration": 5.145,
+      "offset": 95.485,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "true",
+          "start": 0.38,
+          "end": 0.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "hero",
+          "start": 0.76,
+          "end": 1.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "does",
+          "start": 1.3,
+          "end": 1.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "not",
+          "start": 1.62,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "say",
+          "start": 1.9,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "I",
+          "start": 2.82,
+          "end": 3.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "am",
+          "start": 3.02,
+          "end": 3.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "better",
+          "start": 3.24,
+          "end": 3.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "than",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "you",
+          "start": 3.94,
+          "end": 4.24
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0028_C11_S241_STORYTELLER_8eefffc66f26.mp3",
+      "order": 28,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "A true hero says, “Let's help each other.”",
+      "original_duration": 4.388,
+      "trim_start": 0.0,
+      "trim_end": 4.388,
+      "duration": 4.388,
+      "offset": 100.631,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "true",
+          "start": 0.38,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "hero",
+          "start": 0.8,
+          "end": 1.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "says",
+          "start": 1.32,
+          "end": 1.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "Let's",
+          "start": 2.34,
+          "end": 2.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "help",
+          "start": 2.88,
+          "end": 3.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "each",
+          "start": 3.14,
+          "end": 3.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "other",
+          "start": 3.46,
+          "end": 3.74
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0029_C11_S242_STORYTELLER_c4ca71259b22.mp3",
+      "order": 29,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Be brave.",
+      "original_duration": 2.455,
+      "trim_start": 0.0,
+      "trim_end": 2.455,
+      "duration": 2.455,
+      "offset": 105.019,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Be",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "brave",
+          "start": 0.68,
+          "end": 1.24
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0030_C11_S242_STORYTELLER_0e348762d29e.mp3",
+      "order": 30,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Be kind.",
+      "original_duration": 1.75,
+      "trim_start": 0.0,
+      "trim_end": 1.75,
+      "duration": 1.75,
+      "offset": 107.474,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Be",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "kind",
+          "start": 0.38,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0031_C11_S242_STORYTELLER_050537732c6a.mp3",
+      "order": 31,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Believe in yourself.",
+      "original_duration": 2.69,
+      "trim_start": 0.0,
+      "trim_end": 2.69,
+      "duration": 2.69,
+      "offset": 109.223,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Believe",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "in",
+          "start": 0.72,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "yourself",
+          "start": 1.18,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0032_C11_S242_STORYTELLER_80761b307751.mp3",
+      "order": 32,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Be thankful.",
+      "original_duration": 2.141,
+      "trim_start": 0.0,
+      "trim_end": 2.141,
+      "duration": 2.141,
+      "offset": 111.913,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Be",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "thankful",
+          "start": 0.44,
+          "end": 1.04
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0033_C11_S242_STORYTELLER_ad6a60032792.mp3",
+      "order": 33,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "And never be too proud.",
+      "original_duration": 2.847,
+      "trim_start": 0.0,
+      "trim_end": 2.847,
+      "duration": 2.847,
+      "offset": 114.054,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "never",
+          "start": 0.48,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 0.9,
+          "end": 1.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "too",
+          "start": 1.14,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "proud",
+          "start": 1.52,
+          "end": 1.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0034_C11_S243_STORYTELLER_97c15d7d2ca1.mp3",
+      "order": 34,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You don't need wings to be a hero.",
+      "original_duration": 3.056,
+      "trim_start": 0.0,
+      "trim_end": 3.056,
+      "duration": 3.056,
+      "offset": 116.901,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "don't",
+          "start": 0.4,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "need",
+          "start": 0.72,
+          "end": 0.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "wings",
+          "start": 0.92,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "be",
+          "start": 1.56,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 1.7,
+          "end": 1.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "hero",
+          "start": 1.82,
+          "end": 2.18
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch11/clips/BEL_POSH_C11_V01_0035_C11_S244_STORYTELLER_bff065ae7a92.mp3",
+      "order": 35,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You just need a brave and kind heart.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 119.957,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "just",
+          "start": 0.44,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "need",
+          "start": 0.74,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "brave",
+          "start": 1.48,
+          "end": 1.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 1.88,
+          "end": 2.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "kind",
+          "start": 2.32,
+          "end": 2.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "heart",
+          "start": 2.78,
+          "end": 3.24
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bellerophon 듀얼 오디오북 — Gemini Canvas TTS 실행 허브 (Ch 1–11)</title>
+  <style>
+    :root { --bg:#0F1216; --panel:#171C23; --card:#1E242E; --border:rgba(255,255,255,0.10); --text:#ECE8DF; --muted:#9FA6B2; --gold:#E4B956; --green:#4ADE80; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif; padding:26px 18px 64px; line-height:1.55; }
+    .wrap { max-width:1040px; margin:0 auto; }
+    .hero { background:linear-gradient(135deg,#1B222D,#131820); border:1px solid var(--border); border-radius:18px; padding:24px 26px; margin-bottom:22px; }
+    .hero h1 { margin:0 0 8px; color:var(--gold); font-size:1.52rem; }
+    .hero p { margin:0; color:var(--muted); font-size:0.92rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(420px, 1fr)); gap:18px; margin-bottom:22px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:20px 22px; display:flex; flex-direction:column; gap:12px; }
+    .card h2 { margin:0; font-size:1.18rem; }
+    .badge { display:inline-block; font-size:0.76rem; padding:3px 10px; border-radius:999px; background:rgba(228,185,86,0.16); color:var(--gold); font-weight:700; }
+    .meta { font-size:0.82rem; color:var(--muted); background:rgba(0,0,0,0.24); border:1px solid var(--border); border-radius:10px; padding:10px 12px; }
+    .actions { display:flex; gap:8px; flex-wrap:wrap; }
+    .btn { border:1px solid var(--border); background:var(--card); color:var(--text); padding:10px 15px; border-radius:10px; font-size:0.88rem; font-weight:700; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:6px; }
+    .btn:hover { border-color:var(--gold); color:var(--gold); }
+    .btn-primary { background:var(--gold); color:#16120A; border-color:var(--gold); }
+    .btn-primary:hover { filter:brightness(1.07); color:#16120A; }
+    .status { font-size:0.84rem; color:var(--green); font-weight:600; min-height:20px; }
+    .guide { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:18px 22px; color:var(--muted); font-size:0.9rem; }
+    .guide strong { color:var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>🎙 Bellerophon Ch 1–11 듀얼 오디오북 · Gemini Canvas TTS 허브</h1>
+      <p>오디션 확정 성우 2종(<strong>Charon 영국 포쉬</strong> · <strong>Sadachbia 미국 흑인 스토리텔러</strong>)으로 11챕터 · 266세그먼트(총 532세그먼트) 전량 <code>dramatic-tts-2</code> 검수 및 정적 검증(<code>PASS</code>)을 마쳤습니다.</p>
+    </header>
+
+    <div class="grid">
+      <article class="card">
+        <div><span class="badge">EDITION A · POSH BRITISH RP</span></div>
+        <h2>영국 귀족 갱스터 포쉬 — Charon</h2>
+        <div class="meta">
+          <div><strong>전 11장 통합 실행기:</strong> <code>BEL_POSH_ALL_CHAPTERS_CANVAS.html</code></div>
+          <div><strong>구성:</strong> Ch 1–11 (266세그먼트) · 18개 그리스 신화 고유명사 발음 고정 · 어린이 또렷한 속도</div>
+          <div><strong>크기:</strong> 1,405,434 bytes · <strong>SHA-256:</strong> <code>0d574a9d03d7c998…</code></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="copyFile('BEL_POSH_ALL_CHAPTERS_CANVAS.html','stPosh')">📋 전 11장 통합 HTML 1클릭 복사</button>
+          <a class="btn" href="posh/index.html" target="_blank">장별 개별 복사 (C01~C11)</a>
+          <a class="btn" href="posh/DRAMA_SCRIPT.html" target="_blank">검수 대본</a>
+        </div>
+        <div class="status" id="stPosh"></div>
+      </article>
+
+      <article class="card">
+        <div><span class="badge">EDITION B · AFRICAN AMERICAN STORYTELLER</span></div>
+        <h2>미국 흑인 스토리텔러 — Sadachbia</h2>
+        <div class="meta">
+          <div><strong>전 11장 통합 실행기:</strong> <code>BEL_STORY_ALL_CHAPTERS_CANVAS.html</code></div>
+          <div><strong>구성:</strong> Ch 1–11 (266세그먼트) · 18개 그리스 신화 고유명사 발음 고정 · 어린이 또렷한 속도</div>
+          <div><strong>크기:</strong> 1,434,303 bytes · <strong>SHA-256:</strong> <code>7ad801d297ab20f2…</code></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="copyFile('BEL_STORY_ALL_CHAPTERS_CANVAS.html','stStory')">📋 전 11장 통합 HTML 1클릭 복사</button>
+          <a class="btn" href="storyteller/index.html" target="_blank">장별 개별 복사 (C01~C11)</a>
+          <a class="btn" href="storyteller/DRAMA_SCRIPT.html" target="_blank">검수 대본</a>
+        </div>
+        <div class="status" id="stStory"></div>
+      </article>
+    </div>
+
+    <section class="guide">
+      <strong>다음 단계 (MP3 ZIP 생성 → 자동 오디오북 통합):</strong>
+      <ol style="margin:8px 0 0;padding-left:20px;">
+        <li>위 두 카드에서 <strong>[전 11장 통합 HTML 1클릭 복사]</strong>를 눌러 각각 Gemini Canvas에 붙여넣고 실행합니다(장별 개별 실행도 가능).</li>
+        <li>다운로드된 <code>BEL_POSH_C01..C11_V01_MP3.zip</code> / <code>BEL_STORY_C01..C11_V01_MP3.zip</code> 파일 경로(또는 폴더 경로)를 채팅창에 알려주세요.</li>
+        <li>입고 즉시 <strong>ZIP 무결성 검증 → 화자별 RMS 음량 보정 → faster-whisper 강제 정렬 → 듀얼 에디션 전환 오디오바 + 노래방 하이라이트(루비 제외) + 오프라인 캐시 → GitHub Pages 배포</strong>까지 끝까지 자동 완주합니다.</li>
+      </ol>
+      <div style="margin-top:12px;"><a class="btn" href="../index.html">📖 본문 리더로 돌아가기</a> <a class="btn" href="../audition/">🎧 오디션 페이지</a></div>
+    </section>
+  </div>
+
+  <script>
+    async function copyFile(url, stId) {
+      const st = document.getElementById(stId);
+      try {
+        st.textContent = 'HTML 로드 및 복사 중...';
+        const r = await fetch(url, { cache: 'no-store' });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const txt = await r.text();
+        await navigator.clipboard.writeText(txt);
+        st.textContent = `✓ 복사 완료! (${txt.length.toLocaleString()}자) — Gemini Canvas에 Ctrl+V 후 실행하세요.`;
+      } catch (e) {
+        st.textContent = '오류: ' + e.message;
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+{
+  "schema": "canvas-code-copy-1",
+  "title": "TTS HTML 코드 복사",
+  "template_sha256": "89e9fcb93879c59e740d7b085b51e39ce45742d9109f1d9c813cf1c2b88b1a3b",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "1. A Young Hero",
+      "file": "chapters/BEL_STORY_C01_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 138780,
+      "sha256": "6ae43a78b6f837cc6480799459eef4d8655bab32d287d9be3c4d528e3a67cb34",
+      "segments": 14
+    },
+    {
+      "chapter": 2,
+      "title": "2. A Big Lie",
+      "file": "chapters/BEL_STORY_C02_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 152801,
+      "sha256": "3d5f88709eed2e25101e6373191e6059ed62556d6560c20a3290ff541a6a98a9",
+      "segments": 17
+    },
+    {
+      "chapter": 3,
+      "title": "3. A Secret Letter",
+      "file": "chapters/BEL_STORY_C03_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 153137,
+      "sha256": "302fadd60aeee8d321b60b2bffb4c19c20861d0b9cddb012eafdbb83fe431014",
+      "segments": 17
+    },
+    {
+      "chapter": 4,
+      "title": "4. A Scary Monster",
+      "file": "chapters/BEL_STORY_C04_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 167296,
+      "sha256": "6e87546814d2918c06493b160440b9f9179af853d8bac9f19fbc9563a2a5729f",
+      "segments": 20
+    },
+    {
+      "chapter": 5,
+      "title": "5. A Horse with Wings",
+      "file": "chapters/BEL_STORY_C05_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 162382,
+      "sha256": "57f59f03b2959562ac25d3b3e531a539aaac82f11f03a6c5fedda2274f07d67f",
+      "segments": 19
+    },
+    {
+      "chapter": 6,
+      "title": "6. A Gift from Athena",
+      "file": "chapters/BEL_STORY_C06_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 223218,
+      "sha256": "76da09d5705e4e100c12d2e817ff8f03c260d6f05f10717206ca54d871a8e032",
+      "segments": 32
+    },
+    {
+      "chapter": 7,
+      "title": "7. Fire in the Sky",
+      "file": "chapters/BEL_STORY_C07_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 218606,
+      "sha256": "104fd8ef8d1a547dd6b8d0fe18a60f3ca48af5ce3ab3ddfd2f8a0fda13f21128",
+      "segments": 31
+    },
+    {
+      "chapter": 8,
+      "title": "8. A Great Hero",
+      "file": "chapters/BEL_STORY_C08_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 176789,
+      "sha256": "c2e120c30a4e10846ce9e6c3102dd2692a754a7ef188e4f49d5136615a6ec985",
+      "segments": 22
+    },
+    {
+      "chapter": 9,
+      "title": "9. Too Proud to Stop",
+      "file": "chapters/BEL_STORY_C09_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 205043,
+      "sha256": "af83b05ee26036126f4e013d2a82bebfbd6edcf2849f4244b10f75ffa0e3246b",
+      "segments": 28
+    },
+    {
+      "chapter": 10,
+      "title": "10. A Long Fall",
+      "file": "chapters/BEL_STORY_C10_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 214189,
+      "sha256": "7332ec4db6ca224405d9b530c6e64af196ced75d877647f5b67a338683745dbb",
+      "segments": 30
+    },
+    {
+      "chapter": 11,
+      "title": "11. What Can We Learn?",
+      "file": "chapters/BEL_STORY_C11_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 244568,
+      "sha256": "8da94b2cb0dcddee032806692a1eaa159ec98a853eb05c15f72891beab524df4",
+      "segments": 36
+    }
+  ]
+}

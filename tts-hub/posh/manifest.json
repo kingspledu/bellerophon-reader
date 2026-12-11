@@ -1,0 +1,95 @@
+{
+  "schema": "canvas-code-copy-1",
+  "title": "TTS HTML 코드 복사",
+  "template_sha256": "89e9fcb93879c59e740d7b085b51e39ce45742d9109f1d9c813cf1c2b88b1a3b",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "1. A Young Hero",
+      "file": "chapters/BEL_POSH_C01_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 137294,
+      "sha256": "fa8a83686606f5d1aa81dac5adfad4d9b5bda575aa5d5d9f3999b32d9d0ded0a",
+      "segments": 14
+    },
+    {
+      "chapter": 2,
+      "title": "2. A Big Lie",
+      "file": "chapters/BEL_POSH_C02_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 151005,
+      "sha256": "5139af9221a258b0ccd30db82f83d0906aefed2c80f5b5e1d9db55f8d668d8a4",
+      "segments": 17
+    },
+    {
+      "chapter": 3,
+      "title": "3. A Secret Letter",
+      "file": "chapters/BEL_POSH_C03_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 151341,
+      "sha256": "790ecacbc534e1a4f6833e3af4a2ef37aedcf6aed1a5b93da0176711ae5d750d",
+      "segments": 17
+    },
+    {
+      "chapter": 4,
+      "title": "4. A Scary Monster",
+      "file": "chapters/BEL_POSH_C04_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 165200,
+      "sha256": "50fca2cdcd0cf8be883e6d6c4999f4d1d3cd0019cf96d75a5f9d171c79639962",
+      "segments": 20
+    },
+    {
+      "chapter": 5,
+      "title": "5. A Horse with Wings",
+      "file": "chapters/BEL_POSH_C05_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 160386,
+      "sha256": "25b894c60c8251699748b7ba07df7b27b42eb430ca63746b05e8d6438932b0af",
+      "segments": 19
+    },
+    {
+      "chapter": 6,
+      "title": "6. A Gift from Athena",
+      "file": "chapters/BEL_POSH_C06_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 219922,
+      "sha256": "b2a147f681a4afbfe5b9a35fd39738e3ee56483f5925d2ab72e6faaeefec3d52",
+      "segments": 32
+    },
+    {
+      "chapter": 7,
+      "title": "7. Fire in the Sky",
+      "file": "chapters/BEL_POSH_C07_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 215410,
+      "sha256": "1b90003191f37d4cd4560a74d55c94a8673dad5a53b2e61165fc0b6c9eb8d1b4",
+      "segments": 31
+    },
+    {
+      "chapter": 8,
+      "title": "8. A Great Hero",
+      "file": "chapters/BEL_POSH_C08_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 174493,
+      "sha256": "3c7cf7985a4187ef99bf959d5e29ff79b48382268d5fce05cc6434f763ff0fcf",
+      "segments": 22
+    },
+    {
+      "chapter": 9,
+      "title": "9. Too Proud to Stop",
+      "file": "chapters/BEL_POSH_C09_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 202147,
+      "sha256": "49ac724aa3ce429ea608dd0c1ab5482809fdfae5ddef3b88fc1ce4548ffc5d59",
+      "segments": 28
+    },
+    {
+      "chapter": 10,
+      "title": "10. A Long Fall",
+      "file": "chapters/BEL_POSH_C10_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 211093,
+      "sha256": "05e8bddbe69c906d99497666ea257dbf0921afe7059dd9926d35b34fe09d8168",
+      "segments": 30
+    },
+    {
+      "chapter": 11,
+      "title": "11. What Can We Learn?",
+      "file": "chapters/BEL_POSH_C11_V01_GEMINI_CANVAS_TTS.html",
+      "bytes": 240882,
+      "sha256": "990af04d1b6287a35389981b7701453d226c8dfe38784895eb7e0b618b2b5e18",
+      "segments": 36
+    }
+  ]
+}

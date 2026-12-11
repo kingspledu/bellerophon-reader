@@ -1,0 +1,1245 @@
+{
+  "edition": "storyteller",
+  "voice": "Sadachbia",
+  "chapter": 3,
+  "duration": 64.223,
+  "timing_coverage": 0.9237,
+  "gain_db": -2.838,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0000_C03_S031_STORYTELLER_e6356b046362.mp3",
+      "order": 0,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "King Proetus had a secret plan.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "King",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Proetus",
+          "start": 0.52,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 1.18,
+          "end": 1.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.74,
+          "end": 1.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "secret",
+          "start": 1.94,
+          "end": 2.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "plan",
+          "start": 2.48,
+          "end": 3.02
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0001_C03_S032_STORYTELLER_b80ec7ef6b5d.mp3",
+      "order": 1,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He wrote a letter and closed it.",
+      "original_duration": 3.578,
+      "trim_start": 0.0,
+      "trim_end": 3.578,
+      "duration": 3.578,
+      "offset": 3.735,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "wrote",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.74,
+          "end": 1.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "letter",
+          "start": 1.02,
+          "end": 1.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.42,
+          "end": 2.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "closed",
+          "start": 2.18,
+          "end": 2.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "it",
+          "start": 2.68,
+          "end": 2.98
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0002_C03_S033_STORYTELLER_8ccdfeebd68b.mp3",
+      "order": 2,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Then he called Bellerophon.",
+      "original_duration": 3.369,
+      "trim_start": 0.0,
+      "trim_end": 3.369,
+      "duration": 3.369,
+      "offset": 7.313,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Then",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.72,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "called",
+          "start": 1.1,
+          "end": 1.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Bellerophon",
+          "start": 1.48,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0003_C03_S034_STORYTELLER_e916f2f56ff1.mp3",
+      "order": 3,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Take this letter to King Iobates,” he said.",
+      "original_duration": 3.839,
+      "trim_start": 0.0,
+      "trim_end": 3.839,
+      "duration": 3.839,
+      "offset": 10.682,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Take",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "this",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "letter",
+          "start": 0.74,
+          "end": 1.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "King",
+          "start": 1.24,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "Iobates",
+          "start": 1.52,
+          "end": 2.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "he",
+          "start": 2.88,
+          "end": 3.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "said",
+          "start": 3.08,
+          "end": 3.34
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0004_C03_S035_STORYTELLER_42d1c375fbbc.mp3",
+      "order": 4,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“He lives in a land called Lycia.”",
+      "original_duration": 3.656,
+      "trim_start": 0.0,
+      "trim_end": 3.656,
+      "duration": 3.656,
+      "offset": 14.521,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "lives",
+          "start": 0.4,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "in",
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.18,
+          "end": 1.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "land",
+          "start": 1.3,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "called",
+          "start": 1.78,
+          "end": 2.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "Lycia",
+          "start": 2.22,
+          "end": 2.88
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0005_C03_S036_STORYTELLER_f34636252e21.mp3",
+      "order": 5,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Of course,” said Bellerophon.",
+      "original_duration": 2.638,
+      "trim_start": 0.0,
+      "trim_end": 2.638,
+      "duration": 2.638,
+      "offset": 18.178,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Of",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "course",
+          "start": 0.44,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "said",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Bellerophon",
+          "start": 1.44,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0006_C03_S037_STORYTELLER_3af75f954d18.mp3",
+      "order": 6,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He took the letter and went on a long trip.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 20.816,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "took",
+          "start": 0.34,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 0.58,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "letter",
+          "start": 0.8,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.06,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "went",
+          "start": 1.6,
+          "end": 1.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "on",
+          "start": 1.94,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "a",
+          "start": 2.28,
+          "end": 2.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "long",
+          "start": 2.42,
+          "end": 2.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "trip",
+          "start": 2.76,
+          "end": 3.28
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0007_C03_S038_STORYTELLER_2a06032433e5.mp3",
+      "order": 7,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He passed hills, trees, and small towns.",
+      "original_duration": 5.407,
+      "trim_start": 0.0,
+      "trim_end": 5.407,
+      "duration": 5.407,
+      "offset": 24.838,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "passed",
+          "start": 0.28,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "hills",
+          "start": 0.74,
+          "end": 1.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "trees",
+          "start": 2.12,
+          "end": 2.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 3.0,
+          "end": 3.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "small",
+          "start": 3.34,
+          "end": 3.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "towns",
+          "start": 3.76,
+          "end": 4.82
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0008_C03_S039_STORYTELLER_90498e56a4e4.mp3",
+      "order": 8,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "At last, he came to the home of King Iobates.",
+      "original_duration": 4.832,
+      "trim_start": 0.0,
+      "trim_end": 4.832,
+      "duration": 4.832,
+      "offset": 30.244,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "At",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "last",
+          "start": 0.4,
+          "end": 0.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 1.3,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "came",
+          "start": 1.4,
+          "end": 1.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "home",
+          "start": 2.14,
+          "end": 2.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "of",
+          "start": 2.42,
+          "end": 2.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "King",
+          "start": 2.68,
+          "end": 2.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "Iobates",
+          "start": 2.98,
+          "end": 3.84
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0009_C03_S040_STORYTELLER_f53716e771ff.mp3",
+      "order": 9,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The king welcomed him.",
+      "original_duration": 2.35,
+      "trim_start": 0.0,
+      "trim_end": 2.35,
+      "duration": 2.35,
+      "offset": 35.076,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "king",
+          "start": 0.38,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "welcomed",
+          "start": 0.64,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "him",
+          "start": 1.16,
+          "end": 1.52
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0010_C03_S041_STORYTELLER_fa85b83454cc.mp3",
+      "order": 10,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They ate together and talked for many days.",
+      "original_duration": 4.858,
+      "trim_start": 0.0,
+      "trim_end": 4.858,
+      "duration": 4.858,
+      "offset": 37.427,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "ate",
+          "start": 0.38,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "together",
+          "start": 0.72,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.34,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "talked",
+          "start": 1.78,
+          "end": 2.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "for",
+          "start": 2.34,
+          "end": 2.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "many",
+          "start": 2.5,
+          "end": 2.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "days",
+          "start": 2.86,
+          "end": 3.34
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0011_C03_S042_STORYTELLER_841ad69265f8.mp3",
+      "order": 11,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Then the king opened the letter.",
+      "original_duration": 4.466,
+      "trim_start": 0.0,
+      "trim_end": 4.466,
+      "duration": 4.466,
+      "offset": 42.285,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Then",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "king",
+          "start": 1.66,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "opened",
+          "start": 2.0,
+          "end": 2.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "letter",
+          "start": 3.26,
+          "end": 3.54
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0012_C03_S043_STORYTELLER_b4d578043b16.mp3",
+      "order": 12,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "There was a terrible message inside.",
+      "original_duration": 3.447,
+      "trim_start": 0.0,
+      "trim_end": 3.447,
+      "duration": 3.447,
+      "offset": 46.751,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "There",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.34,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.64,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "terrible",
+          "start": 0.84,
+          "end": 1.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "message",
+          "start": 1.5,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "inside",
+          "start": 2.0,
+          "end": 2.66
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0013_C03_S044_STORYTELLER_3bfaa820c9f2.mp3",
+      "order": 13,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“You must kill this man!”",
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 50.198,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "must",
+          "start": 0.4,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "kill",
+          "start": 0.64,
+          "end": 0.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "this",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "man",
+          "start": 1.34,
+          "end": 1.62
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0014_C03_S045_STORYTELLER_60e034d73672.mp3",
+      "order": 14,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon did not know what was in the letter.",
+      "original_duration": 3.892,
+      "trim_start": 0.0,
+      "trim_end": 3.892,
+      "duration": 3.892,
+      "offset": 52.575,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.58,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": 1.1,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 1.34,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "know",
+          "start": 1.58,
+          "end": 1.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "what",
+          "start": 1.96,
+          "end": 2.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "was",
+          "start": 2.26,
+          "end": 2.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "in",
+          "start": 2.46,
+          "end": 2.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": 2.6,
+          "end": 2.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "letter",
+          "start": 2.72,
+          "end": 3.0
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0015_C03_S046_STORYTELLER_4e1acb0ac8af.mp3",
+      "order": 15,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He thought he was just helping King Proetus.",
+      "original_duration": 3.5,
+      "trim_start": 0.0,
+      "trim_end": 3.5,
+      "duration": 3.5,
+      "offset": 56.466,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "thought",
+          "start": 0.22,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "was",
+          "start": 0.68,
+          "end": 0.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "just",
+          "start": 0.86,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "helping",
+          "start": 1.12,
+          "end": 1.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "King",
+          "start": 1.64,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "Proetus",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch03/clips/BEL_STORY_C03_V01_0016_C03_S047_STORYTELLER_52b3670cfe3d.mp3",
+      "order": 16,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He had no idea that he was in danger.",
+      "original_duration": 4.257,
+      "trim_start": 0.0,
+      "trim_end": 4.257,
+      "duration": 4.257,
+      "offset": 59.966,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.38,
+          "end": 0.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "no",
+          "start": 0.62,
+          "end": 0.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "idea",
+          "start": 0.94,
+          "end": 1.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "that",
+          "start": 1.56,
+          "end": 2.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "he",
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "was",
+          "start": 2.36,
+          "end": 2.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "in",
+          "start": 2.6,
+          "end": 2.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "danger",
+          "start": 2.76,
+          "end": 3.26
+        }
+      ]
+    }
+  ]
+}

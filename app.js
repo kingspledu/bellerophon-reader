@@ -351,7 +351,7 @@
           ? `<figure class="scene-figure"><img src="${sc.image_path}" alt="Scene ${sc.scene_id}" loading="lazy" /></figure>`
           : '';
         const contClass = (!sc.is_stanza_start && !hasImg) ? ' stanza-cont' : '';
-        return `<div class="scene-block${contClass}">${fig}<div class="scene-text">${renderLinesHtml(sc.lines)}</div></div>`;
+        return `<div class="scene-block${contClass}" data-scene-id="${sc.scene_id}">${fig}<div class="scene-text">${renderLinesHtml(sc.lines)}</div></div>`;
       }).join('');
     }
 

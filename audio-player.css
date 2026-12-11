@@ -132,12 +132,20 @@ body.is-fullscreen:not(.fs-menu-open) .ab-bar {
 /* Karaoke word & sentence highlights (Ruby-safe & Vocab-safe) */
 .audio-word {
   border-radius: 4px;
-  transition: background-color 0.08s ease, color 0.08s ease;
+  transition: background-color 0.07s ease, color 0.07s ease, box-shadow 0.07s ease;
+}
+.audio-word.is-past {
+  color: var(--accent);
 }
 .audio-word.is-spoken {
-  background-color: var(--highlight-bg, #FDE68A);
-  color: var(--highlight-text, #1F1A12);
-  box-shadow: 0 0 0 2px var(--highlight-bg, #FDE68A);
+  background-color: #FDE047;
+  color: #1A1408 !important;
+  box-shadow: 0 0 0 3px #FDE047;
+}
+[data-theme="night"] .audio-word.is-spoken {
+  background-color: #EAB308;
+  color: #12100A !important;
+  box-shadow: 0 0 0 3px #EAB308;
 }
 .scene-block.is-audio-active {
   outline: 2px solid rgba(182, 138, 30, 0.35);

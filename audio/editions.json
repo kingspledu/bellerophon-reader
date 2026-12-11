@@ -27,7 +27,8 @@
       "voice": "Sadachbia",
       "catalog_url": "audio/storyteller/catalog.json",
       "ready_chapters": [
-        1
+        1,
+        2
       ]
     }
   ]

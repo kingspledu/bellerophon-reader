@@ -23,6 +23,7 @@
 
   let rafId = null;
   let barEl = null;
+  let internalNavigating = false;
 
   function fmtTime(sec) {
     if (!Number.isFinite(sec) || sec < 0) sec = 0;
@@ -44,8 +45,10 @@
   }
 
   // Wrap ONLY non-<rt> English word text nodes into <span class="audio-word" data-widx="...">
+  // Never rely on a stale dataset flag because #spreadVerse innerHTML is replaced on every scene!
   function prepareRubySafeWordSpans(containerEl) {
-    if (!containerEl || containerEl.dataset.audioWrapped === '1') return;
+    if (!containerEl) return;
+    if (containerEl.querySelector('.audio-word')) return;
     let widx = 0;
     function walk(node) {
       if (node.nodeType === Node.ELEMENT_NODE) {
@@ -73,14 +76,14 @@
         node.parentNode.replaceChild(frag, node);
       }
     }
-    // Skip chapter opening title line
     const lines = Array.from(containerEl.querySelectorAll('.verse-line:not(.is-opening)'));
     lines.forEach(ln => walk(ln));
-    containerEl.dataset.audioWrapped = '1';
   }
 
   function clearHighlights() {
-    document.querySelectorAll('.audio-word.is-spoken').forEach(el => el.classList.remove('is-spoken'));
+    document.querySelectorAll('.audio-word.is-spoken, .audio-word.is-past').forEach(el => {
+      el.classList.remove('is-spoken', 'is-past');
+    });
     document.querySelectorAll('.is-audio-active').forEach(el => el.classList.remove('is-audio-active'));
   }
 
@@ -109,9 +112,17 @@
     if (!m) return;
     const targetSceneNum = Number(m[1]);
     const spreadInput = document.getElementById('spreadInput');
-    if (spreadInput && Number(spreadInput.value) !== targetSceneNum) {
-      spreadInput.value = String(targetSceneNum);
-      spreadInput.dispatchEvent(new Event('change', { bubbles: true }));
+    if (spreadInput && Number(spreadInput.value) === targetSceneNum) return;
+    internalNavigating = true;
+    try {
+      if (typeof window.READER_GO_TO_SCENE === 'function') {
+        window.READER_GO_TO_SCENE(targetSceneNum);
+      } else if (spreadInput) {
+        spreadInput.value = String(targetSceneNum);
+        spreadInput.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+    } finally {
+      setTimeout(() => { internalNavigating = false; }, 120);
     }
   }
 
@@ -120,7 +131,11 @@
     if (spreadStage && !spreadStage.classList.contains('hidden')) {
       return document.getElementById('spreadVerse');
     }
-    const img = document.querySelector(`img[src*="${sceneId}.png"]`);
+    const scrollStage = document.getElementById('scrollStage');
+    const scope = (scrollStage && !scrollStage.classList.contains('hidden')) ? scrollStage : document.getElementById('pageStage') || document;
+    const byAttr = scope.querySelector(`.scene-block[data-scene-id="${sceneId}"]`);
+    if (byAttr) return byAttr.querySelector('.scene-text') || byAttr;
+    const img = scope.querySelector(`img[src*="${sceneId}.png"]`);
     if (img) {
       const blk = img.closest('.scene-block');
       if (blk) return blk.querySelector('.scene-text') || blk;
@@ -167,14 +182,21 @@
       if (blk) blk.classList.add('is-audio-active');
 
       const baseOff = computeWordOffsetForSegment(seg, currentTiming);
+      const grounded = (seg.words || []).filter(w => w.start !== null && w.end !== null);
       let activeWordIdx = -1;
-      for (const w of (seg.words || [])) {
-        if (w.start !== null && w.end !== null && t >= w.start && t <= w.end + 0.06) {
+      for (let gi = 0; gi < grounded.length; gi++) {
+        const w = grounded[gi];
+        const nextStart = (gi + 1 < grounded.length) ? grounded[gi + 1].start : (w.end + 0.35);
+        if (t >= w.start - 0.04 && t < Math.max(w.end + 0.08, nextStart - 0.04)) {
           activeWordIdx = baseOff + w.word;
           break;
         }
       }
       if (activeWordIdx >= 0) {
+        container.querySelectorAll('.audio-word').forEach(el => {
+          const wi = Number(el.dataset.widx);
+          if (wi >= baseOff && wi < activeWordIdx) el.classList.add('is-past');
+        });
         const wEl = container.querySelector(`.audio-word[data-widx="${activeWordIdx}"]`);
         if (wEl) {
           wEl.classList.add('is-spoken');
@@ -223,10 +245,29 @@
     }
   }
 
-  function advanceSegment() {
+  async function advanceSegment() {
     if (!currentTiming) return;
     if (segIdx + 1 < currentTiming.segments.length) {
       playSegment(segIdx + 1);
+      return;
+    }
+    // Auto-advance to next chapter if audio exists for current edition!
+    const nextCh = currentChapter + 1;
+    const nextTiming = await loadTiming(currentEdition, nextCh);
+    if (nextTiming && nextTiming.segments && nextTiming.segments.length > 0) {
+      internalNavigating = true;
+      currentChapter = nextCh;
+      currentTiming = nextTiming;
+      const spreadStage = document.getElementById('spreadStage');
+      if (spreadStage && !spreadStage.classList.contains('hidden')) {
+        syncLandscapeScene(nextTiming.segments[0].scene_id);
+      } else if (typeof window.READER_GO_TO_PAGE === 'function') {
+        window.READER_GO_TO_PAGE(nextCh);
+      }
+      setTimeout(() => { internalNavigating = false; }, 180);
+      const metaEl = document.getElementById('abMeta');
+      if (metaEl) metaEl.textContent = `Ch.${nextCh} · ${nextTiming.segments.length}클립`;
+      playSegment(0);
     } else {
       stopPlayback();
     }
@@ -326,6 +367,14 @@
         rafId = requestAnimationFrame(updateHighlightTick);
       });
     } else {
+      // In Landscape Spread Mode, start from the currently visible scene if it belongs to this chapter
+      const spreadStage = document.getElementById('spreadStage');
+      const spreadInput = document.getElementById('spreadInput');
+      if (spreadStage && !spreadStage.classList.contains('hidden') && spreadInput) {
+        const curSceneId = `s${String(Number(spreadInput.value) || 1).padStart(3, '0')}`;
+        const matchIdx = currentTiming.segments.findIndex(s => s.scene_id === curSceneId);
+        if (matchIdx >= 0) segIdx = matchIdx;
+      }
       playSegment(segIdx);
     }
   }
@@ -433,6 +482,7 @@
     // Observe chapter navigation changes cleanly
     const watchIds = ['pageBadge', 'spreadPageBadge'];
     const mo = new MutationObserver(() => {
+      if (internalNavigating) return;
       const ch = detectActiveChapter();
       if (ch !== currentChapter) {
         stopPlayback();

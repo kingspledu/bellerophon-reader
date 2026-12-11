@@ -1,0 +1,1271 @@
+{
+  "edition": "posh",
+  "voice": "Charon",
+  "chapter": 5,
+  "duration": 67.879,
+  "timing_coverage": 0.9829,
+  "gain_db": -4.458,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0000_C05_S066_STORYTELLER_065485dfda51.mp3",
+      "order": 0,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon heard about a very special horse.",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.571,
+      "duration": 4.571,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "heard",
+          "start": 1.12,
+          "end": 1.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "about",
+          "start": 1.54,
+          "end": 1.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.88,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "very",
+          "start": 2.08,
+          "end": 2.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "special",
+          "start": 2.42,
+          "end": 2.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "horse",
+          "start": 2.98,
+          "end": 3.54
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0001_C05_S067_STORYTELLER_24d0fa5fd1bb.mp3",
+      "order": 1,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Its name was Pegasus.",
+      "original_duration": 2.899,
+      "trim_start": 0.0,
+      "trim_end": 2.899,
+      "duration": 2.899,
+      "offset": 4.571,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Its",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "name",
+          "start": 0.4,
+          "end": 0.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "was",
+          "start": 0.86,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Pegasus",
+          "start": 1.34,
+          "end": 2.26
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0002_C05_S068_STORYTELLER_6065c9ce35b7.mp3",
+      "order": 2,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus was not like other horses.",
+      "original_duration": 3.63,
+      "trim_start": 0.0,
+      "trim_end": 3.63,
+      "duration": 3.63,
+      "offset": 7.47,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 1.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.0,
+          "end": 1.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 1.22,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "like",
+          "start": 1.58,
+          "end": 1.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "other",
+          "start": 1.88,
+          "end": 2.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "horses",
+          "start": 2.24,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0003_C05_S069_STORYTELLER_68a4d54ad44c.mp3",
+      "order": 3,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He had two big, beautiful wings.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 11.1,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.34,
+          "end": 0.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "two",
+          "start": 0.62,
+          "end": 1.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "big",
+          "start": 1.02,
+          "end": 1.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "beautiful",
+          "start": 2.26,
+          "end": 2.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "wings",
+          "start": 2.6,
+          "end": 3.06
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0004_C05_S070_STORYTELLER_a87de0875366.mp3",
+      "order": 4,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He could run across the land.",
+      "original_duration": 2.821,
+      "trim_start": 0.0,
+      "trim_end": 2.821,
+      "duration": 2.821,
+      "offset": 15.122,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "could",
+          "start": 0.18,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "run",
+          "start": 0.36,
+          "end": 0.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "across",
+          "start": 0.78,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": 1.34,
+          "end": 1.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "land",
+          "start": 1.62,
+          "end": 1.94
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0005_C05_S071_STORYTELLER_eed9b207120d.mp3",
+      "order": 5,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He could also fly high in the sky.",
+      "original_duration": 3.813,
+      "trim_start": 0.0,
+      "trim_end": 3.813,
+      "duration": 3.813,
+      "offset": 17.943,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "could",
+          "start": 0.42,
+          "end": 0.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "also",
+          "start": 0.62,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "fly",
+          "start": 1.16,
+          "end": 1.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "high",
+          "start": 1.62,
+          "end": 2.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "in",
+          "start": 2.24,
+          "end": 2.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 2.54,
+          "end": 2.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "sky",
+          "start": 2.64,
+          "end": 2.96
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0006_C05_S072_STORYTELLER_8c324226d6f0.mp3",
+      "order": 6,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus was born when a hero named Perseus defeated Medusa.",
+      "original_duration": 5.981,
+      "trim_start": 0.0,
+      "trim_end": 5.981,
+      "duration": 5.981,
+      "offset": 21.756,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 0.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.94,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "born",
+          "start": 1.16,
+          "end": 1.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "when",
+          "start": 1.62,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "a",
+          "start": 1.98,
+          "end": 2.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "hero",
+          "start": 2.1,
+          "end": 2.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "named",
+          "start": 2.48,
+          "end": 2.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "Perseus",
+          "start": 2.92,
+          "end": 3.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "defeated",
+          "start": 3.78,
+          "end": 4.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "Medusa",
+          "start": 4.46,
+          "end": 5.12
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0007_C05_S073_STORYTELLER_226038ec3c78.mp3",
+      "order": 7,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Many people wanted to ride Pegasus.",
+      "original_duration": 3.892,
+      "trim_start": 0.0,
+      "trim_end": 3.892,
+      "duration": 3.892,
+      "offset": 27.737,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Many",
+          "start": 0.0,
+          "end": 0.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "people",
+          "start": 0.82,
+          "end": 1.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "wanted",
+          "start": 1.3,
+          "end": 1.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": 1.8,
+          "end": 2.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "ride",
+          "start": 2.06,
+          "end": 2.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "Pegasus",
+          "start": 2.42,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0008_C05_S074_STORYTELLER_1e1f97531c03.mp3",
+      "order": 8,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But no one could catch him.",
+      "original_duration": 2.977,
+      "trim_start": 0.0,
+      "trim_end": 2.977,
+      "duration": 2.977,
+      "offset": 31.629,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "no",
+          "start": 0.5,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "one",
+          "start": 0.9,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "could",
+          "start": 1.26,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "catch",
+          "start": 1.58,
+          "end": 2.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "him",
+          "start": 2.02,
+          "end": 2.26
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0009_C05_S075_STORYTELLER_3ed6b48e33b7.mp3",
+      "order": 9,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon wanted to ride him, too.",
+      "original_duration": 3.63,
+      "trim_start": 0.0,
+      "trim_end": 3.63,
+      "duration": 3.63,
+      "offset": 34.606,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.56,
+          "end": 1.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "wanted",
+          "start": 1.04,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "ride",
+          "start": 1.76,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "him",
+          "start": 2.0,
+          "end": 2.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "too",
+          "start": 2.66,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0010_C05_S076_STORYTELLER_52de19cc95fd.mp3",
+      "order": 10,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "One day, he saw Pegasus.",
+      "original_duration": 3.108,
+      "trim_start": 0.0,
+      "trim_end": 3.108,
+      "duration": 3.108,
+      "offset": 38.236,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "One",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "day",
+          "start": 0.38,
+          "end": 0.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "saw",
+          "start": 1.24,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "Pegasus",
+          "start": 1.58,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0011_C05_S077_STORYTELLER_c31c175478a9.mp3",
+      "order": 11,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“What a beautiful horse!”",
+      "original_duration": 2.481,
+      "trim_start": 0.0,
+      "trim_end": 2.481,
+      "duration": 2.481,
+      "offset": 41.344,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "a",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "beautiful",
+          "start": 0.64,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "horse",
+          "start": 1.24,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0012_C05_S077_STORYTELLER_74259313aae5.mp3",
+      "order": 12,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he said.",
+      "original_duration": 1.384,
+      "trim_start": 0.0,
+      "trim_end": 1.384,
+      "duration": 1.384,
+      "offset": 43.825,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "said",
+          "start": 0.36,
+          "end": 0.64
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0013_C05_S078_STORYTELLER_3aa03e9be057.mp3",
+      "order": 13,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He tried to walk up to him.",
+      "original_duration": 2.821,
+      "trim_start": 0.0,
+      "trim_end": 2.821,
+      "duration": 2.821,
+      "offset": 45.209,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "tried",
+          "start": 0.34,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "walk",
+          "start": 1.18,
+          "end": 1.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "up",
+          "start": 1.48,
+          "end": 1.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "to",
+          "start": 1.68,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "him",
+          "start": 1.9,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0014_C05_S079_STORYTELLER_25679c5b588b.mp3",
+      "order": 14,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But Pegasus opened his wings and flew away.",
+      "original_duration": 4.466,
+      "trim_start": 0.0,
+      "trim_end": 4.466,
+      "duration": 4.466,
+      "offset": 48.03,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Pegasus",
+          "start": 0.56,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "opened",
+          "start": 1.4,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "his",
+          "start": 1.78,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "wings",
+          "start": 2.08,
+          "end": 2.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 2.46,
+          "end": 2.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "flew",
+          "start": 2.78,
+          "end": 3.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "away",
+          "start": 3.14,
+          "end": 3.5
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0015_C05_S080_STORYTELLER_f34d8e2bdaec.mp3",
+      "order": 15,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon tried again and again.",
+      "original_duration": 3.944,
+      "trim_start": 0.0,
+      "trim_end": 3.944,
+      "duration": 3.944,
+      "offset": 52.496,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "tried",
+          "start": 1.12,
+          "end": 1.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "again",
+          "start": 1.64,
+          "end": 2.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 2.24,
+          "end": 2.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "again",
+          "start": 2.76,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0016_C05_S081_STORYTELLER_f015ca42aefa.mp3",
+      "order": 16,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Each time, Pegasus flew away.",
+      "original_duration": 3.709,
+      "trim_start": 0.0,
+      "trim_end": 3.709,
+      "duration": 3.709,
+      "offset": 56.44,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Each",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "time",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "Pegasus",
+          "start": 1.42,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "flew",
+          "start": 1.98,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "away",
+          "start": 2.28,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0017_C05_S082_STORYTELLER_45e57776a3f2.mp3",
+      "order": 17,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon felt sad, but he did not give up.",
+      "original_duration": 4.832,
+      "trim_start": 0.0,
+      "trim_end": 4.832,
+      "duration": 4.832,
+      "offset": 60.148,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "felt",
+          "start": 1.22,
+          "end": 1.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "sad",
+          "start": 1.56,
+          "end": 2.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "but",
+          "start": 2.54,
+          "end": 2.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "he",
+          "start": 2.76,
+          "end": 2.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "did",
+          "start": 2.94,
+          "end": 3.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "not",
+          "start": 3.24,
+          "end": 3.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "give",
+          "start": 3.48,
+          "end": 3.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "up",
+          "start": 3.72,
+          "end": 4.06
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch05/clips/BEL_POSH_C05_V01_0018_C05_S083_STORYTELLER_563a0873a27f.mp3",
+      "order": 18,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“There must be a way,” he said.",
+      "original_duration": 2.899,
+      "trim_start": 0.0,
+      "trim_end": 2.899,
+      "duration": 2.899,
+      "offset": 64.98,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "There",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "must",
+          "start": 0.4,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 0.98,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "way",
+          "start": 1.1,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "he",
+          "start": 1.78,
+          "end": 1.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "said",
+          "start": 1.94,
+          "end": 2.2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1245 @@
+{
+  "edition": "posh",
+  "voice": "Charon",
+  "chapter": 3,
+  "duration": 61.037,
+  "timing_coverage": 0.9661,
+  "gain_db": -4.458,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0000_C03_S031_STORYTELLER_f5d8fa1cefe3.mp3",
+      "order": 0,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "King Proetus had a secret plan.",
+      "original_duration": 3.709,
+      "trim_start": 0.0,
+      "trim_end": 3.709,
+      "duration": 3.709,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "King",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Proetus",
+          "start": 0.52,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 1.26,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.58,
+          "end": 1.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "secret",
+          "start": 1.76,
+          "end": 2.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "plan",
+          "start": 2.22,
+          "end": 2.88
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0001_C03_S032_STORYTELLER_3eeb620ee840.mp3",
+      "order": 1,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He wrote a letter and closed it.",
+      "original_duration": 3.343,
+      "trim_start": 0.0,
+      "trim_end": 3.343,
+      "duration": 3.343,
+      "offset": 3.709,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "wrote",
+          "start": 0.5,
+          "end": 0.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.78,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "letter",
+          "start": 0.96,
+          "end": 1.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.3,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "closed",
+          "start": 1.84,
+          "end": 2.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "it",
+          "start": 2.32,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0002_C03_S033_STORYTELLER_a4042747f972.mp3",
+      "order": 2,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Then he called Bellerophon.",
+      "original_duration": 3.108,
+      "trim_start": 0.0,
+      "trim_end": 3.108,
+      "duration": 3.108,
+      "offset": 7.052,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Then",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.6,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "called",
+          "start": 0.88,
+          "end": 1.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Bellerophon",
+          "start": 1.32,
+          "end": 2.32
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0003_C03_S034_STORYTELLER_0a01a41f6018.mp3",
+      "order": 3,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Take this letter to King Iobates,” he said.",
+      "original_duration": 3.683,
+      "trim_start": 0.0,
+      "trim_end": 3.683,
+      "duration": 3.683,
+      "offset": 10.16,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Take",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "this",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "letter",
+          "start": 0.8,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "King",
+          "start": 1.36,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "Iobates",
+          "start": 1.58,
+          "end": 2.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "he",
+          "start": 2.74,
+          "end": 2.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "said",
+          "start": 2.9,
+          "end": 3.14
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0004_C03_S035_STORYTELLER_6f1c5cae7122.mp3",
+      "order": 4,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“He lives in a land called Lycia.”",
+      "original_duration": 3.447,
+      "trim_start": 0.0,
+      "trim_end": 3.447,
+      "duration": 3.447,
+      "offset": 13.842,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "lives",
+          "start": 0.42,
+          "end": 0.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "in",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.08,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "land",
+          "start": 1.18,
+          "end": 1.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "called",
+          "start": 1.56,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "Lycia",
+          "start": 2.0,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0005_C03_S036_STORYTELLER_90413698ee73.mp3",
+      "order": 5,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Of course,” said Bellerophon.",
+      "original_duration": 3.056,
+      "trim_start": 0.0,
+      "trim_end": 3.056,
+      "duration": 3.056,
+      "offset": 17.29,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Of",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "course",
+          "start": 0.42,
+          "end": 0.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "said",
+          "start": 1.36,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Bellerophon",
+          "start": 1.6,
+          "end": 2.42
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0006_C03_S037_STORYTELLER_b61305cb5e3f.mp3",
+      "order": 6,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He took the letter and went on a long trip.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 20.345,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "took",
+          "start": 0.3,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 0.58,
+          "end": 0.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "letter",
+          "start": 0.78,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.06,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "went",
+          "start": 1.58,
+          "end": 1.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "on",
+          "start": 1.8,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "a",
+          "start": 2.08,
+          "end": 2.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "long",
+          "start": 2.2,
+          "end": 2.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "trip",
+          "start": 2.44,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0007_C03_S038_STORYTELLER_0a2bdb7a5091.mp3",
+      "order": 7,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He passed hills, trees, and small towns.",
+      "original_duration": 4.649,
+      "trim_start": 0.0,
+      "trim_end": 4.649,
+      "duration": 4.649,
+      "offset": 24.08,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "passed",
+          "start": 0.42,
+          "end": 0.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "hills",
+          "start": 0.94,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "trees",
+          "start": 1.92,
+          "end": 2.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 2.7,
+          "end": 2.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "small",
+          "start": 2.84,
+          "end": 3.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "towns",
+          "start": 3.2,
+          "end": 3.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0008_C03_S039_STORYTELLER_d9bf58233bb1.mp3",
+      "order": 8,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "At last, he came to the home of King Iobates.",
+      "original_duration": 4.989,
+      "trim_start": 0.0,
+      "trim_end": 4.989,
+      "duration": 4.989,
+      "offset": 28.729,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "At",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "last",
+          "start": 0.4,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 1.2,
+          "end": 1.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "came",
+          "start": 1.32,
+          "end": 1.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": 1.68,
+          "end": 1.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "the",
+          "start": 1.94,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "home",
+          "start": 2.08,
+          "end": 2.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "of",
+          "start": 2.42,
+          "end": 2.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "King",
+          "start": 2.74,
+          "end": 3.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "Iobates",
+          "start": 3.14,
+          "end": 3.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0009_C03_S040_STORYTELLER_9dc38d14048a.mp3",
+      "order": 9,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The king welcomed him.",
+      "original_duration": 2.455,
+      "trim_start": 0.0,
+      "trim_end": 2.455,
+      "duration": 2.455,
+      "offset": 33.718,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "king",
+          "start": 0.4,
+          "end": 0.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "welcomed",
+          "start": 0.66,
+          "end": 1.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "him",
+          "start": 1.2,
+          "end": 1.58
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0010_C03_S041_STORYTELLER_8f93e9f94fd4.mp3",
+      "order": 10,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They ate together and talked for many days.",
+      "original_duration": 4.127,
+      "trim_start": 0.0,
+      "trim_end": 4.127,
+      "duration": 4.127,
+      "offset": 36.173,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "ate",
+          "start": 0.4,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "together",
+          "start": 0.72,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.24,
+          "end": 1.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "talked",
+          "start": 1.8,
+          "end": 2.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "for",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "many",
+          "start": 2.52,
+          "end": 2.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "days",
+          "start": 2.82,
+          "end": 3.3
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0011_C03_S042_STORYTELLER_0892ac359005.mp3",
+      "order": 11,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Then the king opened the letter.",
+      "original_duration": 3.369,
+      "trim_start": 0.0,
+      "trim_end": 3.369,
+      "duration": 3.369,
+      "offset": 40.299,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Then",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "king",
+          "start": 1.06,
+          "end": 1.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "opened",
+          "start": 1.32,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": 2.0,
+          "end": 2.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "letter",
+          "start": 2.38,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0012_C03_S043_STORYTELLER_e27ae5a4b199.mp3",
+      "order": 12,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "There was a terrible message inside.",
+      "original_duration": 3.03,
+      "trim_start": 0.0,
+      "trim_end": 3.03,
+      "duration": 3.03,
+      "offset": 43.669,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "There",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.38,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "terrible",
+          "start": 0.64,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "message",
+          "start": 1.18,
+          "end": 1.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "inside",
+          "start": 1.64,
+          "end": 2.24
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0013_C03_S044_STORYTELLER_024c5a102773.mp3",
+      "order": 13,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“You must kill this man!”",
+      "original_duration": 2.925,
+      "trim_start": 0.0,
+      "trim_end": 2.925,
+      "duration": 2.925,
+      "offset": 46.698,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "must",
+          "start": 0.46,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "kill",
+          "start": 0.84,
+          "end": 1.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "this",
+          "start": 1.38,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "man",
+          "start": 1.84,
+          "end": 2.14
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0014_C03_S045_STORYTELLER_f08301555fd3.mp3",
+      "order": 14,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon did not know what was in the letter.",
+      "original_duration": 3.892,
+      "trim_start": 0.0,
+      "trim_end": 3.892,
+      "duration": 3.892,
+      "offset": 49.623,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.76,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": 1.26,
+          "end": 1.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 1.48,
+          "end": 1.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "know",
+          "start": 1.66,
+          "end": 1.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "what",
+          "start": 1.94,
+          "end": 2.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "was",
+          "start": 2.22,
+          "end": 2.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "in",
+          "start": 2.4,
+          "end": 2.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": 2.52,
+          "end": 2.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "letter",
+          "start": 2.66,
+          "end": 2.94
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0015_C03_S046_STORYTELLER_817c983d2379.mp3",
+      "order": 15,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He thought he was just helping King Proetus.",
+      "original_duration": 3.787,
+      "trim_start": 0.0,
+      "trim_end": 3.787,
+      "duration": 3.787,
+      "offset": 53.515,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "thought",
+          "start": 0.38,
+          "end": 0.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 0.78,
+          "end": 1.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "was",
+          "start": 1.0,
+          "end": 1.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "just",
+          "start": 1.14,
+          "end": 1.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "helping",
+          "start": 1.36,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "King",
+          "start": 1.84,
+          "end": 2.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "Proetus",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch03/clips/BEL_POSH_C03_V01_0016_C03_S047_STORYTELLER_ea405ab2f710.mp3",
+      "order": 16,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He had no idea that he was in danger.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 57.302,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.4,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "no",
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "idea",
+          "start": 0.98,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "that",
+          "start": 1.52,
+          "end": 1.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "he",
+          "start": 1.96,
+          "end": 2.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "was",
+          "start": 2.16,
+          "end": 2.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "in",
+          "start": 2.34,
+          "end": 2.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "danger",
+          "start": 2.46,
+          "end": 2.88
+        }
+      ]
+    }
+  ]
+}

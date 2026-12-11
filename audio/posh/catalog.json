@@ -10,15 +10,51 @@
       "clips": 14,
       "duration": 57.721,
       "word_timing_coverage": 0.9561
+    },
+    "2": {
+      "chapter": 2,
+      "timing_url": "audio/posh/ch02/timing.json",
+      "clips": 17,
+      "duration": 61.01,
+      "word_timing_coverage": 0.9565
+    },
+    "3": {
+      "chapter": 3,
+      "timing_url": "audio/posh/ch03/timing.json",
+      "clips": 17,
+      "duration": 61.037,
+      "word_timing_coverage": 0.9661
+    },
+    "4": {
+      "chapter": 4,
+      "timing_url": "audio/posh/ch04/timing.json",
+      "clips": 20,
+      "duration": 71.04,
+      "word_timing_coverage": 0.9688
+    },
+    "5": {
+      "chapter": 5,
+      "timing_url": "audio/posh/ch05/timing.json",
+      "clips": 19,
+      "duration": 67.879,
+      "word_timing_coverage": 0.9829
+    },
+    "6": {
+      "chapter": 6,
+      "timing_url": "audio/posh/ch06/timing.json",
+      "clips": 32,
+      "duration": 102.274,
+      "word_timing_coverage": 0.9383
+    },
+    "7": {
+      "chapter": 7,
+      "timing_url": "audio/posh/ch07/timing.json",
+      "clips": 31,
+      "duration": 96.972,
+      "word_timing_coverage": 0.9603
     }
   },
   "missing_chapters": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
     8,
     9,
     10,

@@ -1,0 +1,1376 @@
+{
+  "edition": "posh",
+  "voice": "Charon",
+  "chapter": 4,
+  "duration": 71.04,
+  "timing_coverage": 0.9688,
+  "gain_db": -4.458,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0000_C04_S048_STORYTELLER_b5f8a925e2f9.mp3",
+      "order": 0,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "King Iobates had an idea.",
+      "original_duration": 3.03,
+      "trim_start": 0.0,
+      "trim_end": 3.03,
+      "duration": 3.03,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "King",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Iobates",
+          "start": 0.42,
+          "end": 1.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 1.2,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "an",
+          "start": 1.78,
+          "end": 1.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "idea",
+          "start": 1.92,
+          "end": 2.22
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0001_C04_S049_STORYTELLER_2a6842dc69ca.mp3",
+      "order": 1,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He called Bellerophon.",
+      "original_duration": 2.507,
+      "trim_start": 0.0,
+      "trim_end": 2.507,
+      "duration": 2.507,
+      "offset": 3.03,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "called",
+          "start": 0.36,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "Bellerophon",
+          "start": 0.8,
+          "end": 1.66
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0002_C04_S050_STORYTELLER_5f0b5aa8ed34.mp3",
+      "order": 2,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“I have a special job for you,” said the king.",
+      "original_duration": 3.97,
+      "trim_start": 0.0,
+      "trim_end": 3.97,
+      "duration": 3.97,
+      "offset": 5.537,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "have",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "special",
+          "start": 0.88,
+          "end": 1.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "job",
+          "start": 1.2,
+          "end": 1.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "for",
+          "start": 1.54,
+          "end": 1.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "you",
+          "start": 1.82,
+          "end": 2.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "said",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "the",
+          "start": 2.76,
+          "end": 2.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "king",
+          "start": 2.92,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0003_C04_S051_STORYTELLER_6de907e2d257.mp3",
+      "order": 3,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“You must fight the Chimera.”",
+      "original_duration": 3.082,
+      "trim_start": 0.0,
+      "trim_end": 3.082,
+      "duration": 3.082,
+      "offset": 9.507,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "must",
+          "start": 0.42,
+          "end": 0.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "fight",
+          "start": 0.7,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "Chimera",
+          "start": 1.54,
+          "end": 2.22
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0004_C04_S052_STORYTELLER_7b34dd16a867.mp3",
+      "order": 4,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“The Chimera?”",
+      "original_duration": 2.089,
+      "trim_start": 0.0,
+      "trim_end": 2.089,
+      "duration": 2.089,
+      "offset": 12.588,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Chimera",
+          "start": 0.44,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0005_C04_S052_STORYTELLER_b518242c9717.mp3",
+      "order": 5,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "asked Bellerophon.",
+      "original_duration": 2.063,
+      "trim_start": 0.0,
+      "trim_end": 2.063,
+      "duration": 2.063,
+      "offset": 14.677,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "asked",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Bellerophon",
+          "start": 0.56,
+          "end": 1.26
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0006_C04_S053_STORYTELLER_4f6237081d37.mp3",
+      "order": 6,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The Chimera was a terrible monster.",
+      "original_duration": 3.865,
+      "trim_start": 0.0,
+      "trim_end": 3.865,
+      "duration": 3.865,
+      "offset": 16.74,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Chimera",
+          "start": 0.34,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "was",
+          "start": 1.1,
+          "end": 1.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.54,
+          "end": 1.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "terrible",
+          "start": 1.74,
+          "end": 2.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "monster",
+          "start": 2.44,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0007_C04_S054_STORYTELLER_d98dfd5b059b.mp3",
+      "order": 7,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It had the head of a lion, the head of a goat, and a snake for a tail.",
+      "original_duration": 6.452,
+      "trim_start": 0.0,
+      "trim_end": 6.452,
+      "duration": 6.452,
+      "offset": 20.606,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.34,
+          "end": 0.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "head",
+          "start": 0.84,
+          "end": 1.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "of",
+          "start": 1.2,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 1.52,
+          "end": 1.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "lion",
+          "start": 1.64,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": 2.48,
+          "end": 2.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "head",
+          "start": 2.6,
+          "end": 2.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "of",
+          "start": 2.84,
+          "end": 3.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "a",
+          "start": 3.08,
+          "end": 3.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 11,
+          "text": "goat",
+          "start": 3.24,
+          "end": 3.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 12,
+          "text": "and",
+          "start": 3.84,
+          "end": 4.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 13,
+          "text": "a",
+          "start": 4.14,
+          "end": 4.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 14,
+          "text": "snake",
+          "start": 4.32,
+          "end": 4.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 15,
+          "text": "for",
+          "start": 4.66,
+          "end": 5.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 16,
+          "text": "a",
+          "start": 5.16,
+          "end": 5.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 17,
+          "text": "tail",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0008_C04_S055_STORYTELLER_da457b69636f.mp3",
+      "order": 8,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It had sharp teeth and strong legs.",
+      "original_duration": 4.127,
+      "trim_start": 0.0,
+      "trim_end": 4.127,
+      "duration": 4.127,
+      "offset": 27.057,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.5,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "sharp",
+          "start": 0.72,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "teeth",
+          "start": 1.18,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.6,
+          "end": 2.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "strong",
+          "start": 2.18,
+          "end": 2.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "legs",
+          "start": 2.64,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0009_C04_S056_STORYTELLER_f670d2230a19.mp3",
+      "order": 9,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "original_duration": 4.858,
+      "trim_start": 0.0,
+      "trim_end": 4.858,
+      "duration": 4.858,
+      "offset": 31.184,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Worst",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "of",
+          "start": 0.6,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "all",
+          "start": 0.74,
+          "end": 1.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "it",
+          "start": 1.46,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "could",
+          "start": 1.7,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "shoot",
+          "start": 1.9,
+          "end": 2.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "fire",
+          "start": 2.34,
+          "end": 2.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "from",
+          "start": 2.96,
+          "end": 3.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "its",
+          "start": 3.34,
+          "end": 3.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "mouth",
+          "start": 3.56,
+          "end": 3.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0010_C04_S057_STORYTELLER_f3af0631a57a.mp3",
+      "order": 10,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The monster hurt animals and burned the land.",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.571,
+      "duration": 4.571,
+      "offset": 36.042,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "monster",
+          "start": 0.42,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "hurt",
+          "start": 0.96,
+          "end": 1.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "animals",
+          "start": 1.38,
+          "end": 2.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 2.02,
+          "end": 2.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "burned",
+          "start": 2.6,
+          "end": 3.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 3.06,
+          "end": 3.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "land",
+          "start": 3.38,
+          "end": 3.88
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0011_C04_S058_STORYTELLER_dc7afdf1f905.mp3",
+      "order": 11,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "People were afraid to leave their homes.",
+      "original_duration": 3.656,
+      "trim_start": 0.0,
+      "trim_end": 3.656,
+      "duration": 3.656,
+      "offset": 40.613,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "People",
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "were",
+          "start": 0.66,
+          "end": 1.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "afraid",
+          "start": 1.02,
+          "end": 1.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "leave",
+          "start": 1.8,
+          "end": 2.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "their",
+          "start": 2.02,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "homes",
+          "start": 2.28,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0012_C04_S059_STORYTELLER_0cc10024bb90.mp3",
+      "order": 12,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Even strong men were afraid of it.",
+      "original_duration": 4.231,
+      "trim_start": 0.0,
+      "trim_end": 4.231,
+      "duration": 4.231,
+      "offset": 44.269,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Even",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "strong",
+          "start": 0.64,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "men",
+          "start": 1.18,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "were",
+          "start": 1.7,
+          "end": 2.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "afraid",
+          "start": 2.22,
+          "end": 2.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "of",
+          "start": 2.72,
+          "end": 3.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "it",
+          "start": 3.06,
+          "end": 3.38
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0013_C04_S060_STORYTELLER_1bc7c32e0d5d.mp3",
+      "order": 13,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "King Iobates thought Bellerophon would never come back.",
+      "original_duration": 5.067,
+      "trim_start": 0.0,
+      "trim_end": 5.067,
+      "duration": 5.067,
+      "offset": 48.501,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "King",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Iobates",
+          "start": 0.52,
+          "end": 1.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "thought",
+          "start": 1.36,
+          "end": 2.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Bellerophon",
+          "start": 2.0,
+          "end": 2.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "would",
+          "start": 2.86,
+          "end": 3.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "never",
+          "start": 3.16,
+          "end": 3.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "come",
+          "start": 3.6,
+          "end": 3.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "back",
+          "start": 3.9,
+          "end": 4.3
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0014_C04_S061_STORYTELLER_d3e0be0a4d4d.mp3",
+      "order": 14,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon was worried, too.",
+      "original_duration": 3.03,
+      "trim_start": 0.0,
+      "trim_end": 3.03,
+      "duration": 3.03,
+      "offset": 53.568,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.12,
+          "end": 1.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "worried",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "too",
+          "start": 1.92,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0015_C04_S062_STORYTELLER_3cc395612f53.mp3",
+      "order": 15,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“How can I fight such a big monster?”",
+      "original_duration": 3.578,
+      "trim_start": 0.0,
+      "trim_end": 3.578,
+      "duration": 3.578,
+      "offset": 56.597,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "How",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.5,
+          "end": 0.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "I",
+          "start": 0.7,
+          "end": 0.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "fight",
+          "start": 0.86,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "such",
+          "start": 1.26,
+          "end": 1.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 1.68,
+          "end": 1.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "big",
+          "start": 1.8,
+          "end": 2.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "monster",
+          "start": 2.18,
+          "end": 2.74
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0016_C04_S062_STORYTELLER_319454e37c1b.mp3",
+      "order": 16,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he thought.",
+      "original_duration": 1.671,
+      "trim_start": 0.0,
+      "trim_end": 1.671,
+      "duration": 1.671,
+      "offset": 60.175,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "thought",
+          "start": 0.36,
+          "end": 0.74
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0017_C04_S063_STORYTELLER_090ff346c03b.mp3",
+      "order": 17,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He knew he could not do it alone.",
+      "original_duration": 3.787,
+      "trim_start": 0.0,
+      "trim_end": 3.787,
+      "duration": 3.787,
+      "offset": 61.846,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "knew",
+          "start": 0.38,
+          "end": 0.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 0.86,
+          "end": 1.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "could",
+          "start": 1.14,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "not",
+          "start": 1.34,
+          "end": 1.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "do",
+          "start": 1.64,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "it",
+          "start": 1.98,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "alone",
+          "start": 2.28,
+          "end": 2.74
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0018_C04_S064_STORYTELLER_9a4e9ef8789f.mp3",
+      "order": 18,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He needed help.",
+      "original_duration": 2.35,
+      "trim_start": 0.0,
+      "trim_end": 2.35,
+      "duration": 2.35,
+      "offset": 65.634,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "needed",
+          "start": 0.5,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "help",
+          "start": 0.96,
+          "end": 1.5
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch04/clips/BEL_POSH_C04_V01_0019_C04_S065_STORYTELLER_750e8f28ca9a.mp3",
+      "order": 19,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He needed a special friend.",
+      "original_duration": 3.056,
+      "trim_start": 0.0,
+      "trim_end": 3.056,
+      "duration": 3.056,
+      "offset": 67.984,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "needed",
+          "start": 0.34,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.8,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "special",
+          "start": 1.16,
+          "end": 1.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "friend",
+          "start": 1.76,
+          "end": 2.38
+        }
+      ]
+    }
+  ]
+}

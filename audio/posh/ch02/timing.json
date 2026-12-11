@@ -1,0 +1,1221 @@
+{
+  "edition": "posh",
+  "voice": "Charon",
+  "chapter": 2,
+  "duration": 61.01,
+  "timing_coverage": 0.9565,
+  "gain_db": -4.458,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0000_C02_S015_STORYTELLER_198001621de1.mp3",
+      "order": 0,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "One day, Bellerophon left his home.",
+      "original_duration": 4.127,
+      "trim_start": 0.0,
+      "trim_end": 4.127,
+      "duration": 4.127,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "One",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "day",
+          "start": 0.5,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "Bellerophon",
+          "start": 1.44,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "left",
+          "start": 2.08,
+          "end": 2.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "his",
+          "start": 2.56,
+          "end": 2.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "home",
+          "start": 2.9,
+          "end": 3.22
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0001_C02_S016_STORYTELLER_548f433f92d5.mp3",
+      "order": 1,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He went to see a king named Proetus.",
+      "original_duration": 3.97,
+      "trim_start": 0.0,
+      "trim_end": 3.97,
+      "duration": 3.97,
+      "offset": 4.127,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "went",
+          "start": 0.42,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": 0.64,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "see",
+          "start": 0.88,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "a",
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "king",
+          "start": 1.24,
+          "end": 1.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "named",
+          "start": 1.66,
+          "end": 2.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "Proetus",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0002_C02_S017_STORYTELLER_849d9b6b40d6.mp3",
+      "order": 2,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The king welcomed him into his home.",
+      "original_duration": 3.265,
+      "trim_start": 0.0,
+      "trim_end": 3.265,
+      "duration": 3.265,
+      "offset": 8.097,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "king",
+          "start": 0.42,
+          "end": 0.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "welcomed",
+          "start": 0.68,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "him",
+          "start": 1.24,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "into",
+          "start": 1.6,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "his",
+          "start": 1.9,
+          "end": 2.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "home",
+          "start": 2.12,
+          "end": 2.46
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0003_C02_S018_STORYTELLER_1cc04c5122d5.mp3",
+      "order": 3,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon had food to eat and a nice place to sleep.",
+      "original_duration": 4.989,
+      "trim_start": 0.0,
+      "trim_end": 4.989,
+      "duration": 4.989,
+      "offset": 11.361,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 1.14,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "food",
+          "start": 1.4,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "eat",
+          "start": 2.04,
+          "end": 2.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 2.34,
+          "end": 2.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 2.7,
+          "end": 2.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "nice",
+          "start": 2.82,
+          "end": 3.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "place",
+          "start": 3.14,
+          "end": 3.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "to",
+          "start": 3.54,
+          "end": 3.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "sleep",
+          "start": 3.8,
+          "end": 4.16
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0004_C02_S019_STORYTELLER_1805c910ba28.mp3",
+      "order": 4,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But the queen liked Bellerophon very much.",
+      "original_duration": 4.336,
+      "trim_start": 0.0,
+      "trim_end": 4.336,
+      "duration": 4.336,
+      "offset": 16.35,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "the",
+          "start": 0.44,
+          "end": 0.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "queen",
+          "start": 0.62,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "liked",
+          "start": 1.06,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "Bellerophon",
+          "start": 1.58,
+          "end": 2.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "very",
+          "start": 2.64,
+          "end": 3.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "much",
+          "start": 3.0,
+          "end": 3.6
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0005_C02_S020_STORYTELLER_ab1107e3d7ea.mp3",
+      "order": 5,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "She wanted him to love her.",
+      "original_duration": 3.421,
+      "trim_start": 0.0,
+      "trim_end": 3.421,
+      "duration": 3.421,
+      "offset": 20.686,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "wanted",
+          "start": 0.62,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "him",
+          "start": 1.18,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": 1.52,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "love",
+          "start": 1.9,
+          "end": 2.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "her",
+          "start": 2.16,
+          "end": 2.58
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0006_C02_S021_STORYTELLER_76c9ed8bdcbc.mp3",
+      "order": 6,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon did not feel the same way.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 24.107,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": 1.12,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 1.52,
+          "end": 1.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "feel",
+          "start": 1.86,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": 2.28,
+          "end": 2.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "same",
+          "start": 2.58,
+          "end": 2.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "way",
+          "start": 2.86,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0007_C02_S022_STORYTELLER_11669ba48b96.mp3",
+      "order": 7,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The queen got very mad.",
+      "original_duration": 2.847,
+      "trim_start": 0.0,
+      "trim_end": 2.847,
+      "duration": 2.847,
+      "offset": 28.129,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "queen",
+          "start": 0.36,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "got",
+          "start": 0.74,
+          "end": 1.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "very",
+          "start": 1.1,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "mad",
+          "start": 1.58,
+          "end": 1.98
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0008_C02_S023_STORYTELLER_d1669521b07c.mp3",
+      "order": 8,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "She wanted to get him in trouble.",
+      "original_duration": 3.291,
+      "trim_start": 0.0,
+      "trim_end": 3.291,
+      "duration": 3.291,
+      "offset": 30.976,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "wanted",
+          "start": 0.4,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "get",
+          "start": 1.18,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "him",
+          "start": 1.4,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "in",
+          "start": 1.7,
+          "end": 1.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "trouble",
+          "start": 1.96,
+          "end": 2.5
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0009_C02_S024_STORYTELLER_d0ec099e3193.mp3",
+      "order": 9,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "She went to the king and told him a big lie.",
+      "original_duration": 5.093,
+      "trim_start": 0.0,
+      "trim_end": 5.093,
+      "duration": 5.093,
+      "offset": 34.267,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "went",
+          "start": 0.54,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.06,
+          "end": 1.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "king",
+          "start": 1.2,
+          "end": 1.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 1.54,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "told",
+          "start": 2.04,
+          "end": 2.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "him",
+          "start": 2.56,
+          "end": 2.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "a",
+          "start": 2.78,
+          "end": 3.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "big",
+          "start": 3.04,
+          "end": 3.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "lie",
+          "start": 3.52,
+          "end": 4.0
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0010_C02_S025_STORYTELLER_a9e8cc9895f7.mp3",
+      "order": 10,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“He did a very bad thing!”",
+      "original_duration": 3.056,
+      "trim_start": 0.0,
+      "trim_end": 3.056,
+      "duration": 3.056,
+      "offset": 39.36,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": 0.34,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.74,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "very",
+          "start": 1.06,
+          "end": 1.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "bad",
+          "start": 1.56,
+          "end": 1.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "thing",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0011_C02_S025_STORYTELLER_6e4aab81e746.mp3",
+      "order": 11,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "she said.",
+      "original_duration": 1.828,
+      "trim_start": 0.0,
+      "trim_end": 1.828,
+      "duration": 1.828,
+      "offset": 42.415,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "she",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "said",
+          "start": 0.62,
+          "end": 0.96
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0012_C02_S026_STORYTELLER_04e10ebfc465.mp3",
+      "order": 12,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The king believed her.",
+      "original_duration": 2.664,
+      "trim_start": 0.0,
+      "trim_end": 2.664,
+      "duration": 2.664,
+      "offset": 44.243,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "king",
+          "start": 0.44,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "believed",
+          "start": 0.8,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "her",
+          "start": 1.34,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0013_C02_S027_STORYTELLER_7436393b044f.mp3",
+      "order": 13,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He was very angry with Bellerophon.",
+      "original_duration": 3.291,
+      "trim_start": 0.0,
+      "trim_end": 3.291,
+      "duration": 3.291,
+      "offset": 46.907,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.38,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "very",
+          "start": 0.58,
+          "end": 1.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "angry",
+          "start": 1.0,
+          "end": 1.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "with",
+          "start": 1.5,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "Bellerophon",
+          "start": 1.84,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0014_C02_S028_STORYTELLER_d60c988c1b87.mp3",
+      "order": 14,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But Bellerophon did not do anything wrong.",
+      "original_duration": 3.944,
+      "trim_start": 0.0,
+      "trim_end": 3.944,
+      "duration": 3.944,
+      "offset": 50.198,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Bellerophon",
+          "start": 0.58,
+          "end": 1.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "did",
+          "start": 1.5,
+          "end": 1.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "not",
+          "start": 1.76,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "do",
+          "start": 2.08,
+          "end": 2.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "anything",
+          "start": 2.42,
+          "end": 2.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "wrong",
+          "start": 2.82,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0015_C02_S029_STORYTELLER_133e27da2f11.mp3",
+      "order": 15,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It was not fair.",
+      "original_duration": 2.167,
+      "trim_start": 0.0,
+      "trim_end": 2.167,
+      "duration": 2.167,
+      "offset": 54.142,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.4,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 0.58,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "fair",
+          "start": 0.9,
+          "end": 1.34
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch02/clips/BEL_POSH_C02_V01_0016_C02_S030_STORYTELLER_9d3df58ffdcd.mp3",
+      "order": 16,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Sometimes, people get in trouble for things they did not do.",
+      "original_duration": 4.701,
+      "trim_start": 0.0,
+      "trim_end": 4.701,
+      "duration": 4.701,
+      "offset": 56.309,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "people",
+          "start": 0.84,
+          "end": 1.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "get",
+          "start": 1.36,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "in",
+          "start": 1.6,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "trouble",
+          "start": 1.78,
+          "end": 2.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "for",
+          "start": 2.18,
+          "end": 2.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "things",
+          "start": 2.44,
+          "end": 2.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "they",
+          "start": 2.7,
+          "end": 3.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "did",
+          "start": 3.08,
+          "end": 3.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "not",
+          "start": 3.28,
+          "end": 3.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "do",
+          "start": 3.52,
+          "end": 3.92
+        }
+      ]
+    }
+  ]
+}

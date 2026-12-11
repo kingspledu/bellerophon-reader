@@ -1,0 +1,1666 @@
+{
+  "edition": "storyteller",
+  "voice": "Sadachbia",
+  "chapter": 8,
+  "duration": 85.719,
+  "timing_coverage": 0.9313,
+  "gain_db": -2.838,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0000_C08_S139_STORYTELLER_b2b107272700.mp3",
+      "order": 0,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s139",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon went back to King Iobates.",
+      "original_duration": 4.336,
+      "trim_start": 0.0,
+      "trim_end": 4.336,
+      "duration": 4.336,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "s139",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.0
+        },
+        {
+          "scene": "s139",
+          "sentence": "",
+          "word": 1,
+          "text": "went",
+          "start": 1.0,
+          "end": 1.62
+        },
+        {
+          "scene": "s139",
+          "sentence": "",
+          "word": 2,
+          "text": "back",
+          "start": 1.62,
+          "end": 2.0
+        },
+        {
+          "scene": "s139",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s139",
+          "sentence": "",
+          "word": 4,
+          "text": "King",
+          "start": 2.3,
+          "end": 2.6
+        },
+        {
+          "scene": "s139",
+          "sentence": "",
+          "word": 5,
+          "text": "Iobates",
+          "start": 2.6,
+          "end": 3.5
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0001_C08_S140_STORYTELLER_4ebc6f713a91.mp3",
+      "order": 1,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s140",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The king could not believe his eyes.",
+      "original_duration": 3.578,
+      "trim_start": 0.0,
+      "trim_end": 3.578,
+      "duration": 3.578,
+      "offset": 4.336,
+      "words": [
+        {
+          "scene": "s140",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "scene": "s140",
+          "sentence": "",
+          "word": 1,
+          "text": "king",
+          "start": 0.3,
+          "end": 0.76
+        },
+        {
+          "scene": "s140",
+          "sentence": "",
+          "word": 2,
+          "text": "could",
+          "start": 0.76,
+          "end": 1.1
+        },
+        {
+          "scene": "s140",
+          "sentence": "",
+          "word": 3,
+          "text": "not",
+          "start": 1.1,
+          "end": 1.46
+        },
+        {
+          "scene": "s140",
+          "sentence": "",
+          "word": 4,
+          "text": "believe",
+          "start": 1.46,
+          "end": 1.86
+        },
+        {
+          "scene": "s140",
+          "sentence": "",
+          "word": 5,
+          "text": "his",
+          "start": 1.86,
+          "end": 2.16
+        },
+        {
+          "scene": "s140",
+          "sentence": "",
+          "word": 6,
+          "text": "eyes",
+          "start": 2.16,
+          "end": 2.62
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0002_C08_S141_STORYTELLER_a1f69a0dabe6.mp3",
+      "order": 2,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s141",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“You are still alive!”",
+      "original_duration": 2.742,
+      "trim_start": 0.0,
+      "trim_end": 2.742,
+      "duration": 2.742,
+      "offset": 7.914,
+      "words": [
+        {
+          "scene": "s141",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "s141",
+          "sentence": "",
+          "word": 1,
+          "text": "are",
+          "start": 0.44,
+          "end": 0.62
+        },
+        {
+          "scene": "s141",
+          "sentence": "",
+          "word": 2,
+          "text": "still",
+          "start": 0.62,
+          "end": 1.08
+        },
+        {
+          "scene": "s141",
+          "sentence": "",
+          "word": 3,
+          "text": "alive",
+          "start": 1.08,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0003_C08_S141_STORYTELLER_7ab972c5b8ec.mp3",
+      "order": 3,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s141",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he cried.",
+      "original_duration": 2.167,
+      "trim_start": 0.0,
+      "trim_end": 2.167,
+      "duration": 2.167,
+      "offset": 10.656,
+      "words": [
+        {
+          "scene": "s141",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "s141",
+          "sentence": "",
+          "word": 1,
+          "text": "cried",
+          "start": 0.34,
+          "end": 1.16
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0004_C08_S142_STORYTELLER_f53c879b0cd6.mp3",
+      "order": 4,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s142",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But the king was not ready to stop.",
+      "original_duration": 2.821,
+      "trim_start": 0.0,
+      "trim_end": 2.821,
+      "duration": 2.821,
+      "offset": 12.823,
+      "words": [
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 1,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 2,
+          "text": "king",
+          "start": 0.52,
+          "end": 0.76
+        },
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 3,
+          "text": "was",
+          "start": 0.76,
+          "end": 1.02
+        },
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 4,
+          "text": "not",
+          "start": 1.02,
+          "end": 1.2
+        },
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 5,
+          "text": "ready",
+          "start": 1.2,
+          "end": 1.48
+        },
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 6,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s142",
+          "sentence": "",
+          "word": 7,
+          "text": "stop",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0005_C08_S143_STORYTELLER_570e7c4398a4.mp3",
+      "order": 5,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s143",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He gave Bellerophon more dangerous jobs.",
+      "original_duration": 4.91,
+      "trim_start": 0.0,
+      "trim_end": 4.91,
+      "duration": 4.91,
+      "offset": 15.644,
+      "words": [
+        {
+          "scene": "s143",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "s143",
+          "sentence": "",
+          "word": 1,
+          "text": "gave",
+          "start": 0.56,
+          "end": 0.94
+        },
+        {
+          "scene": "s143",
+          "sentence": "",
+          "word": 2,
+          "text": "Bellerophon",
+          "start": 0.94,
+          "end": 2.02
+        },
+        {
+          "scene": "s143",
+          "sentence": "",
+          "word": 3,
+          "text": "more",
+          "start": 2.02,
+          "end": 2.52
+        },
+        {
+          "scene": "s143",
+          "sentence": "",
+          "word": 4,
+          "text": "dangerous",
+          "start": 2.52,
+          "end": 3.2
+        },
+        {
+          "scene": "s143",
+          "sentence": "",
+          "word": 5,
+          "text": "jobs",
+          "start": 3.2,
+          "end": 4.06
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0006_C08_S144_STORYTELLER_bfee0bb139c6.mp3",
+      "order": 6,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s144",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "First, Bellerophon had to fight a group of strong people called the Solymi.",
+      "original_duration": 6.608,
+      "trim_start": 0.0,
+      "trim_end": 6.608,
+      "duration": 6.608,
+      "offset": 20.554,
+      "words": [
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 0,
+          "text": "First",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 1,
+          "text": "Bellerophon",
+          "start": 1.18,
+          "end": 1.86
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 1.86,
+          "end": 2.24
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 4,
+          "text": "fight",
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 6,
+          "text": "group",
+          "start": 2.88,
+          "end": 3.18
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 7,
+          "text": "of",
+          "start": 3.18,
+          "end": 3.38
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 8,
+          "text": "strong",
+          "start": 3.38,
+          "end": 3.8
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 9,
+          "text": "people",
+          "start": 3.8,
+          "end": 4.34
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 10,
+          "text": "called",
+          "start": 4.34,
+          "end": 4.9
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 11,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s144",
+          "sentence": "",
+          "word": 12,
+          "text": "Solymi",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0007_C08_S145_STORYTELLER_691b957e9320.mp3",
+      "order": 7,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s145",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Then he had to fight the Amazons.",
+      "original_duration": 3.578,
+      "trim_start": 0.0,
+      "trim_end": 3.578,
+      "duration": 3.578,
+      "offset": 27.163,
+      "words": [
+        {
+          "scene": "s145",
+          "sentence": "",
+          "word": 0,
+          "text": "Then",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "s145",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.58,
+          "end": 1.12
+        },
+        {
+          "scene": "s145",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 1.12,
+          "end": 1.3
+        },
+        {
+          "scene": "s145",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": 1.3,
+          "end": 1.46
+        },
+        {
+          "scene": "s145",
+          "sentence": "",
+          "word": 4,
+          "text": "fight",
+          "start": 1.46,
+          "end": 1.76
+        },
+        {
+          "scene": "s145",
+          "sentence": "",
+          "word": 5,
+          "text": "the",
+          "start": 1.76,
+          "end": 2.02
+        },
+        {
+          "scene": "s145",
+          "sentence": "",
+          "word": 6,
+          "text": "Amazons",
+          "start": 2.02,
+          "end": 2.78
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0008_C08_S146_STORYTELLER_0e131085439b.mp3",
+      "order": 8,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s146",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They were brave women who were very good at fighting.",
+      "original_duration": 4.101,
+      "trim_start": 0.0,
+      "trim_end": 4.101,
+      "duration": 4.101,
+      "offset": 30.741,
+      "words": [
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 1,
+          "text": "were",
+          "start": 0.44,
+          "end": 0.66
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 2,
+          "text": "brave",
+          "start": 0.66,
+          "end": 1.1
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 3,
+          "text": "women",
+          "start": 1.1,
+          "end": 1.58
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 4,
+          "text": "who",
+          "start": 1.58,
+          "end": 1.92
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 5,
+          "text": "were",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 6,
+          "text": "very",
+          "start": 2.08,
+          "end": 2.58
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 7,
+          "text": "good",
+          "start": 2.58,
+          "end": 2.84
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 8,
+          "text": "at",
+          "start": 2.84,
+          "end": 3.0
+        },
+        {
+          "scene": "s146",
+          "sentence": "",
+          "word": 9,
+          "text": "fighting",
+          "start": 3.0,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0009_C08_S147_STORYTELLER_b9174820149f.mp3",
+      "order": 9,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s147",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Some men even hid and waited for him.",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 34.841,
+      "words": [
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 0,
+          "text": "Some",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 1,
+          "text": "men",
+          "start": 0.62,
+          "end": 0.86
+        },
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 2,
+          "text": "even",
+          "start": 0.86,
+          "end": 1.28
+        },
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 3,
+          "text": "hid",
+          "start": 1.28,
+          "end": 1.62
+        },
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.62,
+          "end": 1.92
+        },
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 5,
+          "text": "waited",
+          "start": 1.92,
+          "end": 2.22
+        },
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 6,
+          "text": "for",
+          "start": 2.22,
+          "end": 2.48
+        },
+        {
+          "scene": "s147",
+          "sentence": "",
+          "word": 7,
+          "text": "him",
+          "start": 2.48,
+          "end": 2.74
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0010_C08_S148_STORYTELLER_63ea947a33c7.mp3",
+      "order": 10,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s148",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They wanted to hurt him.",
+      "original_duration": 2.063,
+      "trim_start": 0.0,
+      "trim_end": 2.063,
+      "duration": 2.063,
+      "offset": 38.393,
+      "words": [
+        {
+          "scene": "s148",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s148",
+          "sentence": "",
+          "word": 1,
+          "text": "wanted",
+          "start": 0.4,
+          "end": 0.66
+        },
+        {
+          "scene": "s148",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": 0.66,
+          "end": 0.86
+        },
+        {
+          "scene": "s148",
+          "sentence": "",
+          "word": 3,
+          "text": "hurt",
+          "start": 0.86,
+          "end": 1.08
+        },
+        {
+          "scene": "s148",
+          "sentence": "",
+          "word": 4,
+          "text": "him",
+          "start": 1.08,
+          "end": 1.3
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0011_C08_S149_STORYTELLER_a10f7baf3cbf.mp3",
+      "order": 11,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s149",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But Bellerophon was able to get away.",
+      "original_duration": 3.892,
+      "trim_start": 0.0,
+      "trim_end": 3.892,
+      "duration": 3.892,
+      "offset": 40.456,
+      "words": [
+        {
+          "scene": "s149",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s149",
+          "sentence": "",
+          "word": 1,
+          "text": "Bellerophon",
+          "start": 0.4,
+          "end": 1.28
+        },
+        {
+          "scene": "s149",
+          "sentence": "",
+          "word": 2,
+          "text": "was",
+          "start": 1.28,
+          "end": 1.78
+        },
+        {
+          "scene": "s149",
+          "sentence": "",
+          "word": 3,
+          "text": "able",
+          "start": 1.78,
+          "end": 2.24
+        },
+        {
+          "scene": "s149",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s149",
+          "sentence": "",
+          "word": 5,
+          "text": "get",
+          "start": 2.52,
+          "end": 2.74
+        },
+        {
+          "scene": "s149",
+          "sentence": "",
+          "word": 6,
+          "text": "away",
+          "start": 2.74,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0012_C08_S150_STORYTELLER_34696c5739b5.mp3",
+      "order": 12,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s150",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He finished every job the king gave him.",
+      "original_duration": 3.709,
+      "trim_start": 0.0,
+      "trim_end": 3.709,
+      "duration": 3.709,
+      "offset": 44.348,
+      "words": [
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 1,
+          "text": "finished",
+          "start": 0.32,
+          "end": 0.9
+        },
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 2,
+          "text": "every",
+          "start": 0.9,
+          "end": 1.38
+        },
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 3,
+          "text": "job",
+          "start": 1.38,
+          "end": 1.74
+        },
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 5,
+          "text": "king",
+          "start": 2.0,
+          "end": 2.26
+        },
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 6,
+          "text": "gave",
+          "start": 2.26,
+          "end": 2.58
+        },
+        {
+          "scene": "s150",
+          "sentence": "",
+          "word": 7,
+          "text": "him",
+          "start": 2.58,
+          "end": 2.94
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0013_C08_S151_STORYTELLER_6cafa193f27d.mp3",
+      "order": 13,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s151",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "At last, King Iobates saw that Bellerophon was a true hero.",
+      "original_duration": 6.739,
+      "trim_start": 0.0,
+      "trim_end": 6.739,
+      "duration": 6.739,
+      "offset": 48.056,
+      "words": [
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 0,
+          "text": "At",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 1,
+          "text": "last",
+          "start": 0.52,
+          "end": 1.24
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 2,
+          "text": "King",
+          "start": 1.6,
+          "end": 1.88
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 3,
+          "text": "Iobates",
+          "start": 1.88,
+          "end": 2.58
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 4,
+          "text": "saw",
+          "start": 2.58,
+          "end": 3.14
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 5,
+          "text": "that",
+          "start": 3.14,
+          "end": 3.42
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 6,
+          "text": "Bellerophon",
+          "start": 3.42,
+          "end": 4.46
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 7,
+          "text": "was",
+          "start": 4.46,
+          "end": 4.84
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 8,
+          "text": "a",
+          "start": 4.84,
+          "end": 5.04
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 9,
+          "text": "true",
+          "start": 5.04,
+          "end": 5.58
+        },
+        {
+          "scene": "s151",
+          "sentence": "",
+          "word": 10,
+          "text": "hero",
+          "start": 5.58,
+          "end": 6.0
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0014_C08_S152_STORYTELLER_ee98bfdb8794.mp3",
+      "order": 14,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s152",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“I was wrong about you,” said the king.",
+      "original_duration": 3.134,
+      "trim_start": 0.0,
+      "trim_end": 3.134,
+      "duration": 3.134,
+      "offset": 54.795,
+      "words": [
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.38,
+          "end": 0.56
+        },
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 2,
+          "text": "wrong",
+          "start": 0.56,
+          "end": 0.86
+        },
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 3,
+          "text": "about",
+          "start": 0.86,
+          "end": 1.18
+        },
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 4,
+          "text": "you",
+          "start": 1.18,
+          "end": 1.52
+        },
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 5,
+          "text": "said",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 2.1,
+          "end": 2.3
+        },
+        {
+          "scene": "s152",
+          "sentence": "",
+          "word": 7,
+          "text": "king",
+          "start": 2.3,
+          "end": 2.5
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0015_C08_S153_STORYTELLER_27b2fb56af4f.mp3",
+      "order": 15,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s153",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The king let Bellerophon marry his daughter.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 57.929,
+      "words": [
+        {
+          "scene": "s153",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s153",
+          "sentence": "",
+          "word": 1,
+          "text": "king",
+          "start": 0.42,
+          "end": 0.78
+        },
+        {
+          "scene": "s153",
+          "sentence": "",
+          "word": 2,
+          "text": "let",
+          "start": 0.78,
+          "end": 1.26
+        },
+        {
+          "scene": "s153",
+          "sentence": "",
+          "word": 3,
+          "text": "Bellerophon",
+          "start": 1.26,
+          "end": 2.1
+        },
+        {
+          "scene": "s153",
+          "sentence": "",
+          "word": 4,
+          "text": "marry",
+          "start": 2.1,
+          "end": 2.58
+        },
+        {
+          "scene": "s153",
+          "sentence": "",
+          "word": 5,
+          "text": "his",
+          "start": 2.58,
+          "end": 2.9
+        },
+        {
+          "scene": "s153",
+          "sentence": "",
+          "word": 6,
+          "text": "daughter",
+          "start": 2.9,
+          "end": 3.18
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0016_C08_S154_STORYTELLER_f35b23fcd476.mp3",
+      "order": 16,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s154",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He also gave him half of his land.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 61.951,
+      "words": [
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 1,
+          "text": "also",
+          "start": 0.38,
+          "end": 0.88
+        },
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 2,
+          "text": "gave",
+          "start": 0.88,
+          "end": 1.16
+        },
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 3,
+          "text": "him",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 4,
+          "text": "half",
+          "start": 1.48,
+          "end": 1.86
+        },
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 5,
+          "text": "of",
+          "start": 1.86,
+          "end": 2.2
+        },
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 6,
+          "text": "his",
+          "start": 2.2,
+          "end": 2.46
+        },
+        {
+          "scene": "s154",
+          "sentence": "",
+          "word": 7,
+          "text": "land",
+          "start": 2.46,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0017_C08_S155_STORYTELLER_9031afa61b6f.mp3",
+      "order": 17,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s155",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon had a lovely home and a family.",
+      "original_duration": 5.067,
+      "trim_start": 0.0,
+      "trim_end": 5.067,
+      "duration": 5.067,
+      "offset": 65.686,
+      "words": [
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.22
+        },
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 1.22,
+          "end": 1.56
+        },
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 1.56,
+          "end": 1.72
+        },
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 3,
+          "text": "lovely",
+          "start": 1.72,
+          "end": 2.32
+        },
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 4,
+          "text": "home",
+          "start": 2.32,
+          "end": 2.78
+        },
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 2.78,
+          "end": 3.52
+        },
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 3.52,
+          "end": 3.68
+        },
+        {
+          "scene": "s155",
+          "sentence": "",
+          "word": 7,
+          "text": "family",
+          "start": 3.68,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0018_C08_S156_STORYTELLER_49b75f119b0f.mp3",
+      "order": 18,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s156",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "People knew his name.",
+      "original_duration": 2.298,
+      "trim_start": 0.0,
+      "trim_end": 2.298,
+      "duration": 2.298,
+      "offset": 70.753,
+      "words": [
+        {
+          "scene": "s156",
+          "sentence": "",
+          "word": 0,
+          "text": "People",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "s156",
+          "sentence": "",
+          "word": 1,
+          "text": "knew",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "scene": "s156",
+          "sentence": "",
+          "word": 2,
+          "text": "his",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "scene": "s156",
+          "sentence": "",
+          "word": 3,
+          "text": "name",
+          "start": 1.06,
+          "end": 1.34
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0019_C08_S157_STORYTELLER_051d6c0be2bc.mp3",
+      "order": 19,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s157",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They told stories about his great adventures.",
+      "original_duration": 3.63,
+      "trim_start": 0.0,
+      "trim_end": 3.63,
+      "duration": 3.63,
+      "offset": 73.051,
+      "words": [
+        {
+          "scene": "s157",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "scene": "s157",
+          "sentence": "",
+          "word": 1,
+          "text": "told",
+          "start": 0.16,
+          "end": 0.64
+        },
+        {
+          "scene": "s157",
+          "sentence": "",
+          "word": 2,
+          "text": "stories",
+          "start": 0.64,
+          "end": 1.14
+        },
+        {
+          "scene": "s157",
+          "sentence": "",
+          "word": 3,
+          "text": "about",
+          "start": 1.14,
+          "end": 1.52
+        },
+        {
+          "scene": "s157",
+          "sentence": "",
+          "word": 4,
+          "text": "his",
+          "start": 1.52,
+          "end": 1.74
+        },
+        {
+          "scene": "s157",
+          "sentence": "",
+          "word": 5,
+          "text": "great",
+          "start": 1.74,
+          "end": 2.18
+        },
+        {
+          "scene": "s157",
+          "sentence": "",
+          "word": 6,
+          "text": "adventures",
+          "start": 2.18,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0020_C08_S158_STORYTELLER_89c860df6c1f.mp3",
+      "order": 20,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s158",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "And he still had his wonderful friend, Pegasus.",
+      "original_duration": 4.623,
+      "trim_start": 0.0,
+      "trim_end": 4.623,
+      "duration": 4.623,
+      "offset": 76.682,
+      "words": [
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.48,
+          "end": 0.58
+        },
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 2,
+          "text": "still",
+          "start": 0.58,
+          "end": 0.94
+        },
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 3,
+          "text": "had",
+          "start": 0.94,
+          "end": 1.28
+        },
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 4,
+          "text": "his",
+          "start": 1.28,
+          "end": 1.56
+        },
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 5,
+          "text": "wonderful",
+          "start": 1.56,
+          "end": 2.06
+        },
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 6,
+          "text": "friend",
+          "start": 2.06,
+          "end": 2.62
+        },
+        {
+          "scene": "s158",
+          "sentence": "",
+          "word": 7,
+          "text": "Pegasus",
+          "start": 3.18,
+          "end": 3.86
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch08/clips/BEL_STORY_C08_V01_0021_C08_S159_STORYTELLER_bba0b3520826.mp3",
+      "order": 21,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s159",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon had so much to be thankful for.",
+      "original_duration": 4.414,
+      "trim_start": 0.0,
+      "trim_end": 4.414,
+      "duration": 4.414,
+      "offset": 81.305,
+      "words": [
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.12
+        },
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 1.12,
+          "end": 1.5
+        },
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 2,
+          "text": "so",
+          "start": 1.5,
+          "end": 2.02
+        },
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 3,
+          "text": "much",
+          "start": 2.02,
+          "end": 2.44
+        },
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 5,
+          "text": "be",
+          "start": 2.76,
+          "end": 2.88
+        },
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 6,
+          "text": "thankful",
+          "start": 2.88,
+          "end": 3.38
+        },
+        {
+          "scene": "s159",
+          "sentence": "",
+          "word": 7,
+          "text": "for",
+          "start": 3.38,
+          "end": 3.72
+        }
+      ]
+    }
+  ]
+}

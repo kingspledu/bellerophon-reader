@@ -52,10 +52,16 @@
       "clips": 31,
       "duration": 96.057,
       "word_timing_coverage": 0.9272
+    },
+    "8": {
+      "chapter": 8,
+      "timing_url": "audio/storyteller/ch08/timing.json",
+      "clips": 22,
+      "duration": 85.719,
+      "word_timing_coverage": 0.9313
     }
   },
   "missing_chapters": [
-    8,
     9,
     10,
     11

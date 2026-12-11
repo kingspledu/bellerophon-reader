@@ -122,7 +122,7 @@
         spreadInput.dispatchEvent(new Event('change', { bubbles: true }));
       }
     } finally {
-      setTimeout(() => { internalNavigating = false; }, 120);
+      setTimeout(() => { internalNavigating = false; }, 150);
     }
   }
 
@@ -172,6 +172,11 @@
       scrub.value = String(Math.min(1000, Math.round((chTime / currentTiming.duration) * 1000)));
     }
     if (timeEl) timeEl.textContent = `${fmtTime(chTime)} / ${fmtTime(currentTiming.duration)}`;
+
+    // Always keep Landscape Spread Mode synced to the currently spoken scene!
+    if (isPlaying && seg.scene_id) {
+      syncLandscapeScene(seg.scene_id);
+    }
 
     // Highlight active word (grounded-only; null falls back to scene highlight)
     const container = findSceneContainer(seg.scene_id);
@@ -478,6 +483,39 @@
     });
 
     audio.addEventListener('ended', advanceSegment);
+
+    // Click any sentence (.scene-block or .verse-line) to play directly from that sentence!
+    // Keeps .vocab-word clicks free for dictionary popover when vocab help is enabled.
+    document.addEventListener('click', async (e) => {
+      if (e.target.closest('#audiobookBar, .topbar, .vocab-popover, .drawer, .modal-card, .settings-popover, button, a')) return;
+      const vocabHit = e.target.closest('.vocab-word');
+      if (vocabHit && !document.body.classList.contains('hide-vocab')) return;
+
+      const sceneBlock = e.target.closest('.scene-block[data-scene-id]');
+      let targetSceneId = sceneBlock ? sceneBlock.dataset.sceneId : null;
+      let targetChapter = currentChapter;
+
+      if (!targetSceneId && e.target.closest('#spreadVerse')) {
+        const spIn = document.getElementById('spreadInput');
+        if (spIn) targetSceneId = `s${String(Number(spIn.value) || 1).padStart(3, '0')}`;
+      }
+      if (!targetSceneId) return;
+
+      // In Scroll mode, determine which chapter owns this scene_id
+      const pageEl = sceneBlock ? sceneBlock.closest('[data-page]') : null;
+      if (pageEl && pageEl.dataset.page) targetChapter = Number(pageEl.dataset.page) || currentChapter;
+
+      const timing = await loadTiming(currentEdition, targetChapter);
+      if (!timing || !timing.segments) return;
+      const matchIdx = timing.segments.findIndex(s => s.scene_id === targetSceneId);
+      if (matchIdx < 0) return;
+
+      currentChapter = targetChapter;
+      currentTiming = timing;
+      const metaEl = document.getElementById('abMeta');
+      if (metaEl) metaEl.textContent = `Ch.${targetChapter} · ${timing.segments.length}클립`;
+      playSegment(matchIdx);
+    });
 
     // Observe chapter navigation changes cleanly
     const watchIds = ['pageBadge', 'spreadPageBadge'];

@@ -147,6 +147,16 @@ body.is-fullscreen:not(.fs-menu-open) .ab-bar {
   color: #12100A !important;
   box-shadow: 0 0 0 3px #EAB308;
 }
+.scene-text .verse-line:not(.is-opening),
+.spread-verse .verse-line:not(.is-opening) {
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.14s ease;
+}
+.scene-text .verse-line:not(.is-opening):hover,
+.spread-verse .verse-line:not(.is-opening):hover {
+  background: rgba(182, 138, 30, 0.08);
+}
 .scene-block.is-audio-active {
   outline: 2px solid rgba(182, 138, 30, 0.35);
   outline-offset: 6px;

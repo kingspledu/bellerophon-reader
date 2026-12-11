@@ -1,0 +1,1920 @@
+{
+  "edition": "posh",
+  "voice": "Charon",
+  "chapter": 9,
+  "duration": 97.47,
+  "timing_coverage": 0.9609,
+  "gain_db": -4.458,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0000_C09_S160_STORYTELLER_2dea5898d9f3.mp3",
+      "order": 0,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Many years passed.",
+      "original_duration": 2.899,
+      "trim_start": 0.0,
+      "trim_end": 2.899,
+      "duration": 2.899,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Many",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "years",
+          "start": 0.68,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "passed",
+          "start": 1.26,
+          "end": 2.08
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0001_C09_S161_STORYTELLER_55af81547011.mp3",
+      "order": 1,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon became more and more famous.",
+      "original_duration": 3.944,
+      "trim_start": 0.0,
+      "trim_end": 3.944,
+      "duration": 3.944,
+      "offset": 2.899,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "became",
+          "start": 0.96,
+          "end": 1.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "more",
+          "start": 1.32,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.84,
+          "end": 2.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "more",
+          "start": 2.16,
+          "end": 2.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "famous",
+          "start": 2.44,
+          "end": 3.02
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0002_C09_S162_STORYTELLER_d0dd27ca2d63.mp3",
+      "order": 2,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "People called him a great hero.",
+      "original_duration": 3.787,
+      "trim_start": 0.0,
+      "trim_end": 3.787,
+      "duration": 3.787,
+      "offset": 6.843,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "People",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "called",
+          "start": 0.6,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "him",
+          "start": 1.06,
+          "end": 1.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.48,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "great",
+          "start": 1.78,
+          "end": 2.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "hero",
+          "start": 2.24,
+          "end": 2.86
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0003_C09_S163_STORYTELLER_ab63821c29dc.mp3",
+      "order": 3,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "At first, their kind words made him happy.",
+      "original_duration": 3.709,
+      "trim_start": 0.0,
+      "trim_end": 3.709,
+      "duration": 3.709,
+      "offset": 10.63,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "At",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "first",
+          "start": 0.38,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "their",
+          "start": 1.2,
+          "end": 1.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "kind",
+          "start": 1.32,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "words",
+          "start": 1.6,
+          "end": 1.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "made",
+          "start": 1.98,
+          "end": 2.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "him",
+          "start": 2.34,
+          "end": 2.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "happy",
+          "start": 2.56,
+          "end": 2.9
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0004_C09_S164_STORYTELLER_1b78846139eb.mp3",
+      "order": 4,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But little by little, he began to change.",
+      "original_duration": 3.892,
+      "trim_start": 0.0,
+      "trim_end": 3.892,
+      "duration": 3.892,
+      "offset": 14.338,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "little",
+          "start": 0.32,
+          "end": 0.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "by",
+          "start": 0.66,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "little",
+          "start": 0.96,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "he",
+          "start": 1.56,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "began",
+          "start": 1.9,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "to",
+          "start": 2.28,
+          "end": 2.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "change",
+          "start": 2.58,
+          "end": 3.02
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0005_C09_S165_STORYTELLER_2c3ab1582832.mp3",
+      "order": 5,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“I am the greatest hero in the world!”",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 18.23,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "am",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 1.06,
+          "end": 1.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "greatest",
+          "start": 1.22,
+          "end": 1.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "hero",
+          "start": 1.72,
+          "end": 2.22
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "in",
+          "start": 2.22,
+          "end": 2.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 2.54,
+          "end": 2.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "world",
+          "start": 2.68,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0006_C09_S165_STORYTELLER_984d766b440d.mp3",
+      "order": 6,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he said.",
+      "original_duration": 1.541,
+      "trim_start": 0.0,
+      "trim_end": 1.541,
+      "duration": 1.541,
+      "offset": 22.252,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "said",
+          "start": 0.34,
+          "end": 0.68
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0007_C09_S166_STORYTELLER_673bf2c1634e.mp3",
+      "order": 7,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“No one is as strong or as brave as I am!”",
+      "original_duration": 4.101,
+      "trim_start": 0.0,
+      "trim_end": 4.101,
+      "duration": 4.101,
+      "offset": 23.793,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "No",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "one",
+          "start": 0.64,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "is",
+          "start": 0.88,
+          "end": 1.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "as",
+          "start": 1.14,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "strong",
+          "start": 1.26,
+          "end": 1.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "or",
+          "start": 1.64,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "as",
+          "start": 2.04,
+          "end": 2.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "brave",
+          "start": 2.24,
+          "end": 2.62
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "as",
+          "start": 2.62,
+          "end": 3.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "I",
+          "start": 3.0,
+          "end": 3.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "am",
+          "start": 3.18,
+          "end": 3.5
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0008_C09_S167_STORYTELLER_0b9beebbe3c2.mp3",
+      "order": 8,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He forgot how Athena had helped him.",
+      "original_duration": 3.421,
+      "trim_start": 0.0,
+      "trim_end": 3.421,
+      "duration": 3.421,
+      "offset": 27.893,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "forgot",
+          "start": 0.38,
+          "end": 0.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "how",
+          "start": 0.76,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Athena",
+          "start": 1.26,
+          "end": 1.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "had",
+          "start": 1.74,
+          "end": 2.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "helped",
+          "start": 2.18,
+          "end": 2.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "him",
+          "start": 2.48,
+          "end": 2.74
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0009_C09_S168_STORYTELLER_bfd4bec7a6bd.mp3",
+      "order": 9,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He forgot how Pegasus had carried him through the sky.",
+      "original_duration": 4.388,
+      "trim_start": 0.0,
+      "trim_end": 4.388,
+      "duration": 4.388,
+      "offset": 31.315,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "forgot",
+          "start": 0.24,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "how",
+          "start": 0.72,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Pegasus",
+          "start": 1.12,
+          "end": 1.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "had",
+          "start": 1.94,
+          "end": 2.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "carried",
+          "start": 2.1,
+          "end": 2.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "him",
+          "start": 2.54,
+          "end": 2.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "through",
+          "start": 2.82,
+          "end": 3.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "the",
+          "start": 3.1,
+          "end": 3.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "sky",
+          "start": 3.26,
+          "end": 3.6
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0010_C09_S169_STORYTELLER_a7d4b2192272.mp3",
+      "order": 10,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He began to think that he was as great as the gods.",
+      "original_duration": 4.728,
+      "trim_start": 0.0,
+      "trim_end": 4.728,
+      "duration": 4.728,
+      "offset": 35.703,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "began",
+          "start": 0.42,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "think",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "that",
+          "start": 1.52,
+          "end": 1.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "he",
+          "start": 1.76,
+          "end": 2.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "was",
+          "start": 2.06,
+          "end": 2.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "as",
+          "start": 2.36,
+          "end": 2.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "great",
+          "start": 2.56,
+          "end": 2.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "as",
+          "start": 2.92,
+          "end": 3.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "the",
+          "start": 3.24,
+          "end": 3.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 11,
+          "text": "gods",
+          "start": 3.4,
+          "end": 3.7
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0011_C09_S170_STORYTELLER_6a6447bc83ca.mp3",
+      "order": 11,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "One day, Bellerophon looked up at Mount Olympus.",
+      "original_duration": 5.668,
+      "trim_start": 0.0,
+      "trim_end": 5.668,
+      "duration": 5.668,
+      "offset": 40.43,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "One",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "day",
+          "start": 0.48,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "Bellerophon",
+          "start": 1.54,
+          "end": 2.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "looked",
+          "start": 2.32,
+          "end": 2.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "up",
+          "start": 2.88,
+          "end": 3.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "at",
+          "start": 3.46,
+          "end": 3.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "Mount",
+          "start": 3.72,
+          "end": 4.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "Olympus",
+          "start": 4.08,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0012_C09_S171_STORYTELLER_ac7178082bef.mp3",
+      "order": 12,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It was the home of the Greek gods.",
+      "original_duration": 3.212,
+      "trim_start": 0.0,
+      "trim_end": 3.212,
+      "duration": 3.212,
+      "offset": 46.098,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.32,
+          "end": 0.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "home",
+          "start": 0.66,
+          "end": 1.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "of",
+          "start": 1.0,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "the",
+          "start": 1.24,
+          "end": 1.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "Greek",
+          "start": 1.36,
+          "end": 1.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "gods",
+          "start": 1.74,
+          "end": 2.18
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0013_C09_S172_STORYTELLER_6cac6d3c21f0.mp3",
+      "order": 13,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Why can't I live up there?”",
+      "original_duration": 2.768,
+      "trim_start": 0.0,
+      "trim_end": 2.768,
+      "duration": 2.768,
+      "offset": 49.31,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "can't",
+          "start": 0.58,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "I",
+          "start": 1.06,
+          "end": 1.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "live",
+          "start": 1.28,
+          "end": 1.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "up",
+          "start": 1.6,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "there",
+          "start": 1.78,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0014_C09_S172_STORYTELLER_fb68c9ab1eb4.mp3",
+      "order": 14,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he asked.",
+      "original_duration": 1.776,
+      "trim_start": 0.0,
+      "trim_end": 1.776,
+      "duration": 1.776,
+      "offset": 52.079,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "asked",
+          "start": 0.3,
+          "end": 0.9
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0015_C09_S173_STORYTELLER_a1cf27643e54.mp3",
+      "order": 15,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“I can fly.",
+      "original_duration": 2.455,
+      "trim_start": 0.0,
+      "trim_end": 2.455,
+      "duration": 2.455,
+      "offset": 53.854,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.58,
+          "end": 0.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "fly",
+          "start": 0.92,
+          "end": 1.46
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0016_C09_S174_STORYTELLER_aca00f1c32a6.mp3",
+      "order": 16,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "I can fight monsters.",
+      "original_duration": 2.664,
+      "trim_start": 0.0,
+      "trim_end": 2.664,
+      "duration": 2.664,
+      "offset": 56.309,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.44,
+          "end": 0.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "fight",
+          "start": 0.66,
+          "end": 1.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "monsters",
+          "start": 1.12,
+          "end": 1.66
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0017_C09_S175_STORYTELLER_755e121dbd65.mp3",
+      "order": 17,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "I am just as great as the gods!”",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 58.973,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "am",
+          "start": 0.64,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "just",
+          "start": 0.84,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "as",
+          "start": 1.24,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "great",
+          "start": 1.58,
+          "end": 1.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "as",
+          "start": 1.92,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 2.28,
+          "end": 2.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "gods",
+          "start": 2.48,
+          "end": 2.96
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0018_C09_S176_STORYTELLER_adef3dba6b2b.mp3",
+      "order": 18,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He climbed onto Pegasus.",
+      "original_duration": 2.977,
+      "trim_start": 0.0,
+      "trim_end": 2.977,
+      "duration": 2.977,
+      "offset": 62.995,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "climbed",
+          "start": 0.34,
+          "end": 0.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "onto",
+          "start": 0.92,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "Pegasus",
+          "start": 1.4,
+          "end": 2.26
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0019_C09_S177_STORYTELLER_973ba465f101.mp3",
+      "order": 19,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Come on, Pegasus!",
+      "original_duration": 2.141,
+      "trim_start": 0.0,
+      "trim_end": 2.141,
+      "duration": 2.141,
+      "offset": 65.972,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Come",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "on",
+          "start": 0.5,
+          "end": 0.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "Pegasus",
+          "start": 0.96,
+          "end": 1.58
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0020_C09_S178_STORYTELLER_d70a5c256674.mp3",
+      "order": 20,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Let's fly to the home of the gods!”",
+      "original_duration": 3.5,
+      "trim_start": 0.0,
+      "trim_end": 3.5,
+      "duration": 3.5,
+      "offset": 68.114,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Let's",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "fly",
+          "start": 0.7,
+          "end": 1.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.26,
+          "end": 1.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "home",
+          "start": 1.42,
+          "end": 1.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "of",
+          "start": 1.74,
+          "end": 1.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 1.96,
+          "end": 2.12
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "gods",
+          "start": 2.12,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0021_C09_S179_STORYTELLER_dd81733dd0ae.mp3",
+      "order": 21,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus opened his wings.",
+      "original_duration": 2.951,
+      "trim_start": 0.0,
+      "trim_end": 2.951,
+      "duration": 2.951,
+      "offset": 71.613,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "opened",
+          "start": 0.88,
+          "end": 1.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "his",
+          "start": 1.3,
+          "end": 1.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "wings",
+          "start": 1.68,
+          "end": 2.1
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0022_C09_S180_STORYTELLER_d91a44e3b80b.mp3",
+      "order": 22,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They flew past the trees.",
+      "original_duration": 2.899,
+      "trim_start": 0.0,
+      "trim_end": 2.899,
+      "duration": 2.899,
+      "offset": 74.565,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "flew",
+          "start": 0.38,
+          "end": 0.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "past",
+          "start": 0.86,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.34,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "trees",
+          "start": 1.58,
+          "end": 2.02
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0023_C09_S181_STORYTELLER_b0b1ffb49899.mp3",
+      "order": 23,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They flew past the tops of the mountains.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 77.463,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "flew",
+          "start": 0.42,
+          "end": 0.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "past",
+          "start": 0.78,
+          "end": 1.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "tops",
+          "start": 1.6,
+          "end": 2.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "of",
+          "start": 2.1,
+          "end": 2.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 2.26,
+          "end": 2.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "mountains",
+          "start": 2.36,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0024_C09_S182_STORYTELLER_b78bfd960fb3.mp3",
+      "order": 24,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Soon, they were high above the clouds.",
+      "original_duration": 4.649,
+      "trim_start": 0.0,
+      "trim_end": 4.649,
+      "duration": 4.649,
+      "offset": 81.198,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Soon",
+          "start": 0.0,
+          "end": 1.0
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "they",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "were",
+          "start": 1.5,
+          "end": 1.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "high",
+          "start": 1.66,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "above",
+          "start": 2.04,
+          "end": 2.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "the",
+          "start": 2.64,
+          "end": 2.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "clouds",
+          "start": 2.96,
+          "end": 3.42
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0025_C09_S183_STORYTELLER_1bdb1d053306.mp3",
+      "order": 25,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "They flew higher and higher.",
+      "original_duration": 2.742,
+      "trim_start": 0.0,
+      "trim_end": 2.742,
+      "duration": 2.742,
+      "offset": 85.847,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "flew",
+          "start": 0.34,
+          "end": 0.74
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "higher",
+          "start": 0.74,
+          "end": 1.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.34,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "higher",
+          "start": 1.7,
+          "end": 2.06
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0026_C09_S184_STORYTELLER_9d1ac538aa5d.mp3",
+      "order": 26,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But Zeus, the king of the gods, was not happy.",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.571,
+      "duration": 4.571,
+      "offset": 88.59,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "Zeus",
+          "start": 0.42,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 1.34,
+          "end": 1.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "king",
+          "start": 1.44,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "of",
+          "start": 1.7,
+          "end": 1.88
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "the",
+          "start": 1.88,
+          "end": 2.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "gods",
+          "start": 2.02,
+          "end": 2.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "was",
+          "start": 2.82,
+          "end": 2.92
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "not",
+          "start": 2.92,
+          "end": 3.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "happy",
+          "start": 3.3,
+          "end": 3.76
+        }
+      ]
+    },
+    {
+      "src": "audio/posh/ch09/clips/BEL_POSH_C09_V01_0027_C09_S185_STORYTELLER_0116475096cc.mp3",
+      "order": 27,
+      "speaker": "Posh British Narrator (Charon)",
+      "voice": "Charon",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon had gone too far.",
+      "original_duration": 4.31,
+      "trim_start": 0.0,
+      "trim_end": 4.31,
+      "duration": 4.31,
+      "offset": 93.16,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 1.42,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "gone",
+          "start": 1.84,
+          "end": 2.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "too",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "far",
+          "start": 2.72,
+          "end": 3.18
+        }
+      ]
+    }
+  ]
+}

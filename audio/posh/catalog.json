@@ -52,12 +52,30 @@
       "clips": 31,
       "duration": 96.972,
       "word_timing_coverage": 0.9603
+    },
+    "8": {
+      "chapter": 8,
+      "timing_url": "audio/posh/ch08/timing.json",
+      "clips": 22,
+      "duration": 86.999,
+      "word_timing_coverage": 0.9187
+    },
+    "9": {
+      "chapter": 9,
+      "timing_url": "audio/posh/ch09/timing.json",
+      "clips": 28,
+      "duration": 97.47,
+      "word_timing_coverage": 0.9609
+    },
+    "10": {
+      "chapter": 10,
+      "timing_url": "audio/posh/ch10/timing.json",
+      "clips": 30,
+      "duration": 113.847,
+      "word_timing_coverage": 0.9894
     }
   },
   "missing_chapters": [
-    8,
-    9,
-    10,
     11
   ]
 }

@@ -1,0 +1,174 @@
+{
+  "schema": "mp3-zip-index-1",
+  "chapter": 2,
+  "complete": true,
+  "missing": [],
+  "segments": [
+    {
+      "order": 0,
+      "filename": "BEL_AUD_C02_V01_0000_C02_P001_STORY_ALNILAM.mp3",
+      "speaker": "Storyteller B1 - Alnilam (Deep Resonant Elder)",
+      "voice": "Alnilam",
+      "kind": "narration",
+      "text_sha256": "3b9f2be1d01ef322560610989e5bae36d20aeba7186992830c5c5a3ae5c5879d",
+      "text": "Long ago, there was a young man named Bellerophon.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 1,
+      "filename": "BEL_AUD_C02_V01_0001_C02_P002_STORY_ALNILAM.mp3",
+      "speaker": "Storyteller B1 - Alnilam (Deep Resonant Elder)",
+      "voice": "Alnilam",
+      "kind": "narration",
+      "text_sha256": "09c3de2457867a7ec270facb02d727518433f3aacaee7375ba2a0615a1e00cb7",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 2,
+      "filename": "BEL_AUD_C02_V01_0002_C02_P003_STORY_ALNILAM.mp3",
+      "speaker": "Storyteller B1 - Alnilam (Deep Resonant Elder)",
+      "voice": "Alnilam",
+      "kind": "narration",
+      "text_sha256": "03eaf6776a709d4a7ec918e95564481f393ea657b6dc064ebc3e2d270041b5a3",
+      "text": "Up, up, up they went!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 3,
+      "filename": "BEL_AUD_C02_V01_0003_C02_P004_STORY_ALNILAM.mp3",
+      "speaker": "Storyteller B1 - Alnilam (Deep Resonant Elder)",
+      "voice": "Alnilam",
+      "kind": "dialogue",
+      "text_sha256": "1d1b34f31b56197fe8374b7469f5326d24283883dda29e1f0c0b03e772c017f8",
+      "text": "“One day, I want to be a great hero,” he said.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 4,
+      "filename": "BEL_AUD_C02_V01_0004_C02_P005_STORY_ALNILAM.mp3",
+      "speaker": "Storyteller B1 - Alnilam (Deep Resonant Elder)",
+      "voice": "Alnilam",
+      "kind": "narration",
+      "text_sha256": "dadef2a290c85e1bad74bbf5f635fe4465df0f9d92191b45157b735b2fc9c4fb",
+      "text": "You just need a brave and kind heart.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 5,
+      "filename": "BEL_AUD_C02_V01_0005_C02_P006_STORY_UMBRIEL.mp3",
+      "speaker": "Storyteller B2 - Umbriel (Warm Easy-Going)",
+      "voice": "Umbriel",
+      "kind": "narration",
+      "text_sha256": "3b9f2be1d01ef322560610989e5bae36d20aeba7186992830c5c5a3ae5c5879d",
+      "text": "Long ago, there was a young man named Bellerophon.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 6,
+      "filename": "BEL_AUD_C02_V01_0006_C02_P007_STORY_UMBRIEL.mp3",
+      "speaker": "Storyteller B2 - Umbriel (Warm Easy-Going)",
+      "voice": "Umbriel",
+      "kind": "narration",
+      "text_sha256": "09c3de2457867a7ec270facb02d727518433f3aacaee7375ba2a0615a1e00cb7",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 7,
+      "filename": "BEL_AUD_C02_V01_0007_C02_P008_STORY_UMBRIEL.mp3",
+      "speaker": "Storyteller B2 - Umbriel (Warm Easy-Going)",
+      "voice": "Umbriel",
+      "kind": "narration",
+      "text_sha256": "03eaf6776a709d4a7ec918e95564481f393ea657b6dc064ebc3e2d270041b5a3",
+      "text": "Up, up, up they went!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 8,
+      "filename": "BEL_AUD_C02_V01_0008_C02_P009_STORY_UMBRIEL.mp3",
+      "speaker": "Storyteller B2 - Umbriel (Warm Easy-Going)",
+      "voice": "Umbriel",
+      "kind": "dialogue",
+      "text_sha256": "1d1b34f31b56197fe8374b7469f5326d24283883dda29e1f0c0b03e772c017f8",
+      "text": "“One day, I want to be a great hero,” he said.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 9,
+      "filename": "BEL_AUD_C02_V01_0009_C02_P010_STORY_UMBRIEL.mp3",
+      "speaker": "Storyteller B2 - Umbriel (Warm Easy-Going)",
+      "voice": "Umbriel",
+      "kind": "narration",
+      "text_sha256": "dadef2a290c85e1bad74bbf5f635fe4465df0f9d92191b45157b735b2fc9c4fb",
+      "text": "You just need a brave and kind heart.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 10,
+      "filename": "BEL_AUD_C02_V01_0010_C02_P011_STORY_SADACHBIA.mp3",
+      "speaker": "Storyteller B3 - Sadachbia (Lively Rhythmic)",
+      "voice": "Sadachbia",
+      "kind": "narration",
+      "text_sha256": "3b9f2be1d01ef322560610989e5bae36d20aeba7186992830c5c5a3ae5c5879d",
+      "text": "Long ago, there was a young man named Bellerophon.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 11,
+      "filename": "BEL_AUD_C02_V01_0011_C02_P012_STORY_SADACHBIA.mp3",
+      "speaker": "Storyteller B3 - Sadachbia (Lively Rhythmic)",
+      "voice": "Sadachbia",
+      "kind": "narration",
+      "text_sha256": "09c3de2457867a7ec270facb02d727518433f3aacaee7375ba2a0615a1e00cb7",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 12,
+      "filename": "BEL_AUD_C02_V01_0012_C02_P013_STORY_SADACHBIA.mp3",
+      "speaker": "Storyteller B3 - Sadachbia (Lively Rhythmic)",
+      "voice": "Sadachbia",
+      "kind": "narration",
+      "text_sha256": "03eaf6776a709d4a7ec918e95564481f393ea657b6dc064ebc3e2d270041b5a3",
+      "text": "Up, up, up they went!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 13,
+      "filename": "BEL_AUD_C02_V01_0013_C02_P014_STORY_SADACHBIA.mp3",
+      "speaker": "Storyteller B3 - Sadachbia (Lively Rhythmic)",
+      "voice": "Sadachbia",
+      "kind": "dialogue",
+      "text_sha256": "1d1b34f31b56197fe8374b7469f5326d24283883dda29e1f0c0b03e772c017f8",
+      "text": "“One day, I want to be a great hero,” he said.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 14,
+      "filename": "BEL_AUD_C02_V01_0014_C02_P015_STORY_SADACHBIA.mp3",
+      "speaker": "Storyteller B3 - Sadachbia (Lively Rhythmic)",
+      "voice": "Sadachbia",
+      "kind": "narration",
+      "text_sha256": "dadef2a290c85e1bad74bbf5f635fe4465df0f9d92191b45157b735b2fc9c4fb",
+      "text": "You just need a brave and kind heart.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    }
+  ],
+  "audioListeningVerified": false
+}

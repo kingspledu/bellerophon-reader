@@ -1,0 +1,174 @@
+{
+  "schema": "mp3-zip-index-1",
+  "chapter": 1,
+  "complete": true,
+  "missing": [],
+  "segments": [
+    {
+      "order": 0,
+      "filename": "BEL_AUD_C01_V01_0000_C01_P001_POSH_CHARON.mp3",
+      "speaker": "Posh A1 - Charon (Refined Aristocrat)",
+      "voice": "Charon",
+      "kind": "narration",
+      "text_sha256": "3b9f2be1d01ef322560610989e5bae36d20aeba7186992830c5c5a3ae5c5879d",
+      "text": "Long ago, there was a young man named Bellerophon.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 1,
+      "filename": "BEL_AUD_C01_V01_0001_C01_P002_POSH_CHARON.mp3",
+      "speaker": "Posh A1 - Charon (Refined Aristocrat)",
+      "voice": "Charon",
+      "kind": "narration",
+      "text_sha256": "09c3de2457867a7ec270facb02d727518433f3aacaee7375ba2a0615a1e00cb7",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 2,
+      "filename": "BEL_AUD_C01_V01_0002_C01_P003_POSH_CHARON.mp3",
+      "speaker": "Posh A1 - Charon (Refined Aristocrat)",
+      "voice": "Charon",
+      "kind": "narration",
+      "text_sha256": "03eaf6776a709d4a7ec918e95564481f393ea657b6dc064ebc3e2d270041b5a3",
+      "text": "Up, up, up they went!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 3,
+      "filename": "BEL_AUD_C01_V01_0003_C01_P004_POSH_CHARON.mp3",
+      "speaker": "Posh A1 - Charon (Refined Aristocrat)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text_sha256": "1d1b34f31b56197fe8374b7469f5326d24283883dda29e1f0c0b03e772c017f8",
+      "text": "“One day, I want to be a great hero,” he said.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 4,
+      "filename": "BEL_AUD_C01_V01_0004_C01_P005_POSH_CHARON.mp3",
+      "speaker": "Posh A1 - Charon (Refined Aristocrat)",
+      "voice": "Charon",
+      "kind": "narration",
+      "text_sha256": "dadef2a290c85e1bad74bbf5f635fe4465df0f9d92191b45157b735b2fc9c4fb",
+      "text": "You just need a brave and kind heart.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 5,
+      "filename": "BEL_AUD_C01_V01_0005_C01_P006_POSH_ORUS.mp3",
+      "speaker": "Posh A2 - Orus (Commanding Gentleman)",
+      "voice": "Orus",
+      "kind": "narration",
+      "text_sha256": "3b9f2be1d01ef322560610989e5bae36d20aeba7186992830c5c5a3ae5c5879d",
+      "text": "Long ago, there was a young man named Bellerophon.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 6,
+      "filename": "BEL_AUD_C01_V01_0006_C01_P007_POSH_ORUS.mp3",
+      "speaker": "Posh A2 - Orus (Commanding Gentleman)",
+      "voice": "Orus",
+      "kind": "narration",
+      "text_sha256": "09c3de2457867a7ec270facb02d727518433f3aacaee7375ba2a0615a1e00cb7",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 7,
+      "filename": "BEL_AUD_C01_V01_0007_C01_P008_POSH_ORUS.mp3",
+      "speaker": "Posh A2 - Orus (Commanding Gentleman)",
+      "voice": "Orus",
+      "kind": "narration",
+      "text_sha256": "03eaf6776a709d4a7ec918e95564481f393ea657b6dc064ebc3e2d270041b5a3",
+      "text": "Up, up, up they went!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 8,
+      "filename": "BEL_AUD_C01_V01_0008_C01_P009_POSH_ORUS.mp3",
+      "speaker": "Posh A2 - Orus (Commanding Gentleman)",
+      "voice": "Orus",
+      "kind": "dialogue",
+      "text_sha256": "1d1b34f31b56197fe8374b7469f5326d24283883dda29e1f0c0b03e772c017f8",
+      "text": "“One day, I want to be a great hero,” he said.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 9,
+      "filename": "BEL_AUD_C01_V01_0009_C01_P010_POSH_ORUS.mp3",
+      "speaker": "Posh A2 - Orus (Commanding Gentleman)",
+      "voice": "Orus",
+      "kind": "narration",
+      "text_sha256": "dadef2a290c85e1bad74bbf5f635fe4465df0f9d92191b45157b735b2fc9c4fb",
+      "text": "You just need a brave and kind heart.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 10,
+      "filename": "BEL_AUD_C01_V01_0010_C01_P011_POSH_ALGIEBA.mp3",
+      "speaker": "Posh A3 - Algieba (Smooth Wry Gentleman)",
+      "voice": "Algieba",
+      "kind": "narration",
+      "text_sha256": "3b9f2be1d01ef322560610989e5bae36d20aeba7186992830c5c5a3ae5c5879d",
+      "text": "Long ago, there was a young man named Bellerophon.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 11,
+      "filename": "BEL_AUD_C01_V01_0011_C01_P012_POSH_ALGIEBA.mp3",
+      "speaker": "Posh A3 - Algieba (Smooth Wry Gentleman)",
+      "voice": "Algieba",
+      "kind": "narration",
+      "text_sha256": "09c3de2457867a7ec270facb02d727518433f3aacaee7375ba2a0615a1e00cb7",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 12,
+      "filename": "BEL_AUD_C01_V01_0012_C01_P013_POSH_ALGIEBA.mp3",
+      "speaker": "Posh A3 - Algieba (Smooth Wry Gentleman)",
+      "voice": "Algieba",
+      "kind": "narration",
+      "text_sha256": "03eaf6776a709d4a7ec918e95564481f393ea657b6dc064ebc3e2d270041b5a3",
+      "text": "Up, up, up they went!",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 13,
+      "filename": "BEL_AUD_C01_V01_0013_C01_P014_POSH_ALGIEBA.mp3",
+      "speaker": "Posh A3 - Algieba (Smooth Wry Gentleman)",
+      "voice": "Algieba",
+      "kind": "dialogue",
+      "text_sha256": "1d1b34f31b56197fe8374b7469f5326d24283883dda29e1f0c0b03e772c017f8",
+      "text": "“One day, I want to be a great hero,” he said.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    },
+    {
+      "order": 14,
+      "filename": "BEL_AUD_C01_V01_0014_C01_P015_POSH_ALGIEBA.mp3",
+      "speaker": "Posh A3 - Algieba (Smooth Wry Gentleman)",
+      "voice": "Algieba",
+      "kind": "narration",
+      "text_sha256": "dadef2a290c85e1bad74bbf5f635fe4465df0f9d92191b45157b735b2fc9c4fb",
+      "text": "You just need a brave and kind heart.",
+      "bitrate_kbps": 192,
+      "source": "browser_generated_cache"
+    }
+  ],
+  "audioListeningVerified": false
+}

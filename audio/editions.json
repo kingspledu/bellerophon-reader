@@ -19,6 +19,16 @@
         10,
         11
       ]
+    },
+    {
+      "key": "storyteller",
+      "label": "미국 스토리텔러 (Sadachbia)",
+      "short": "🎙 스토리텔러",
+      "voice": "Sadachbia",
+      "catalog_url": "audio/storyteller/catalog.json",
+      "ready_chapters": [
+        1
+      ]
     }
   ]
 }

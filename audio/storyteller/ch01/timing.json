@@ -1,0 +1,1162 @@
+{
+  "edition": "storyteller",
+  "voice": "Sadachbia",
+  "chapter": 1,
+  "duration": 56.572,
+  "timing_coverage": 0.9386,
+  "gain_db": -2.838,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0000_C01_S001_STORYTELLER_a8fac4bdb547.mp3",
+      "order": 0,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Long ago, there was a young man named Bellerophon.",
+      "original_duration": 4.78,
+      "trim_start": 0.0,
+      "trim_end": 4.78,
+      "duration": 4.78,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Long",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "ago",
+          "start": 0.6,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "there",
+          "start": 1.34,
+          "end": 1.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "was",
+          "start": 1.54,
+          "end": 1.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "a",
+          "start": 1.66,
+          "end": 1.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "young",
+          "start": 1.8,
+          "end": 2.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "man",
+          "start": 2.1,
+          "end": 2.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "named",
+          "start": 2.46,
+          "end": 3.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "Bellerophon",
+          "start": 3.04,
+          "end": 4.16
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0001_C01_S002_STORYTELLER_b5ff15c6d02b.mp3",
+      "order": 1,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He lived in a Greek city called Corinth.",
+      "original_duration": 3.944,
+      "trim_start": 0.0,
+      "trim_end": 3.944,
+      "duration": 3.944,
+      "offset": 4.78,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "lived",
+          "start": 0.42,
+          "end": 0.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "in",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "Greek",
+          "start": 1.18,
+          "end": 1.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "city",
+          "start": 1.46,
+          "end": 1.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "called",
+          "start": 1.9,
+          "end": 2.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "Corinth",
+          "start": 2.3,
+          "end": 2.96
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0002_C01_S003_STORYTELLER_9c6c8f19c33a.mp3",
+      "order": 2,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It was a beautiful city near the sea.",
+      "original_duration": 3.63,
+      "trim_start": 0.0,
+      "trim_end": 3.63,
+      "duration": 3.63,
+      "offset": 8.724,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.6,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "beautiful",
+          "start": 0.72,
+          "end": 1.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "city",
+          "start": 1.3,
+          "end": 1.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "near",
+          "start": 1.84,
+          "end": 2.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "sea",
+          "start": 2.44,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0003_C01_S004_STORYTELLER_bc5d19f6fe23.mp3",
+      "order": 3,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "His father was a king named Glaucus.",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 12.354,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "His",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "father",
+          "start": 0.36,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "was",
+          "start": 0.8,
+          "end": 1.06
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "king",
+          "start": 1.18,
+          "end": 1.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "named",
+          "start": 1.88,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "Glaucus",
+          "start": 2.08,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0004_C01_S005_STORYTELLER_8cf19911ba78.mp3",
+      "order": 4,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "His grandfather was a king named Sisyphus.",
+      "original_duration": 4.31,
+      "trim_start": 0.0,
+      "trim_end": 4.31,
+      "duration": 4.31,
+      "offset": 15.906,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "His",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "grandfather",
+          "start": 0.46,
+          "end": 1.14
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "was",
+          "start": 1.14,
+          "end": 1.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "king",
+          "start": 1.82,
+          "end": 2.1
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "named",
+          "start": 2.1,
+          "end": 2.68
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "Sisyphus",
+          "start": 2.68,
+          "end": 3.6
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0005_C01_S006_STORYTELLER_37213bf7187d.mp3",
+      "order": 5,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Some people said that his real father was Poseidon, the god of the sea.",
+      "original_duration": 5.616,
+      "trim_start": 0.0,
+      "trim_end": 5.616,
+      "duration": 5.616,
+      "offset": 20.215,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Some",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "people",
+          "start": 0.52,
+          "end": 0.9
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "said",
+          "start": 0.9,
+          "end": 1.26
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "that",
+          "start": 1.26,
+          "end": 1.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "his",
+          "start": 1.5,
+          "end": 1.7
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "real",
+          "start": 1.7,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "father",
+          "start": 2.08,
+          "end": 2.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "was",
+          "start": 2.56,
+          "end": 2.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "Poseidon",
+          "start": 2.86,
+          "end": 3.64
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "god",
+          "start": 4.08,
+          "end": 4.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 11,
+          "text": "of",
+          "start": 4.36,
+          "end": 4.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 12,
+          "text": "the",
+          "start": 4.58,
+          "end": 4.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 13,
+          "text": "sea",
+          "start": 4.72,
+          "end": 4.96
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0006_C01_S007_STORYTELLER_3220a6dd11bb.mp3",
+      "order": 6,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon was strong and brave.",
+      "original_duration": 4.101,
+      "trim_start": 0.0,
+      "trim_end": 4.101,
+      "duration": 4.101,
+      "offset": 25.831,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.16,
+          "end": 1.36
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "strong",
+          "start": 1.36,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 2.04,
+          "end": 2.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "brave",
+          "start": 2.54,
+          "end": 3.0
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0007_C01_S008_STORYTELLER_55551c298324.mp3",
+      "order": 7,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He loved to ride horses.",
+      "original_duration": 3.056,
+      "trim_start": 0.0,
+      "trim_end": 3.056,
+      "duration": 3.056,
+      "offset": 29.931,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "loved",
+          "start": 0.48,
+          "end": 0.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "ride",
+          "start": 1.34,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "horses",
+          "start": 1.58,
+          "end": 2.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0008_C01_S009_STORYTELLER_2c21be72f663.mp3",
+      "order": 8,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He also loved to go on trips and see new places.",
+      "original_duration": 4.701,
+      "trim_start": 0.0,
+      "trim_end": 4.701,
+      "duration": 4.701,
+      "offset": 32.987,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "also",
+          "start": 0.28,
+          "end": 0.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "loved",
+          "start": 0.86,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "go",
+          "start": 1.58,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "on",
+          "start": 1.78,
+          "end": 2.02
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "trips",
+          "start": 2.02,
+          "end": 2.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "and",
+          "start": 2.52,
+          "end": 2.94
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "see",
+          "start": 2.94,
+          "end": 3.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "new",
+          "start": 3.2,
+          "end": 3.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "places",
+          "start": 3.4,
+          "end": 3.84
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0009_C01_S010_STORYTELLER_e821d4ff76e2.mp3",
+      "order": 9,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He wanted to do great things.",
+      "original_duration": 3.056,
+      "trim_start": 0.0,
+      "trim_end": 3.056,
+      "duration": 3.056,
+      "offset": 37.688,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "wanted",
+          "start": 0.44,
+          "end": 0.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "do",
+          "start": 1.04,
+          "end": 1.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "great",
+          "start": 1.2,
+          "end": 1.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "things",
+          "start": 1.58,
+          "end": 2.32
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0010_C01_S011_STORYTELLER_ed85c11c7b5f.mp3",
+      "order": 10,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“One day, I want to be a great hero,” he said.",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.571,
+      "duration": 4.571,
+      "offset": 40.744,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "One",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "day",
+          "start": 0.48,
+          "end": 0.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "I",
+          "start": 1.3,
+          "end": 1.52
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "want",
+          "start": 1.52,
+          "end": 1.78
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "be",
+          "start": 1.92,
+          "end": 2.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 2.04,
+          "end": 2.2
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "great",
+          "start": 2.2,
+          "end": 2.54
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "hero",
+          "start": 2.54,
+          "end": 2.98
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 9,
+          "text": "he",
+          "start": 3.48,
+          "end": 3.66
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 10,
+          "text": "said",
+          "start": 3.66,
+          "end": 3.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0011_C01_S012_STORYTELLER_7f37067c1ee6.mp3",
+      "order": 11,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He wanted to help people and keep them safe.",
+      "original_duration": 3.787,
+      "trim_start": 0.0,
+      "trim_end": 3.787,
+      "duration": 3.787,
+      "offset": 45.315,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "wanted",
+          "start": 0.24,
+          "end": 0.5
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "to",
+          "start": 0.5,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "help",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "people",
+          "start": 0.96,
+          "end": 1.4
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 1.4,
+          "end": 1.76
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "keep",
+          "start": 1.76,
+          "end": 2.08
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 7,
+          "text": "them",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 8,
+          "text": "safe",
+          "start": 2.4,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0012_C01_S013_STORYTELLER_696ecfaa7fea.mp3",
+      "order": 12,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But his life was not always easy.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 49.102,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "his",
+          "start": 0.34,
+          "end": 0.58
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "life",
+          "start": 0.58,
+          "end": 1.04
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "was",
+          "start": 1.04,
+          "end": 1.48
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "not",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "always",
+          "start": 1.8,
+          "end": 2.3
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "easy",
+          "start": 2.3,
+          "end": 2.84
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch01/clips/BEL_STORY_C01_V01_0013_C01_S014_STORYTELLER_3ae88e8bba70.mp3",
+      "order": 13,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Many big problems were waiting for him.",
+      "original_duration": 3.735,
+      "trim_start": 0.0,
+      "trim_end": 3.735,
+      "duration": 3.735,
+      "offset": 52.837,
+      "words": [
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 0,
+          "text": "Many",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 1,
+          "text": "big",
+          "start": 0.72,
+          "end": 1.24
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 2,
+          "text": "problems",
+          "start": 1.24,
+          "end": 1.86
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 3,
+          "text": "were",
+          "start": 1.86,
+          "end": 2.16
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 4,
+          "text": "waiting",
+          "start": 2.16,
+          "end": 2.56
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 5,
+          "text": "for",
+          "start": 2.56,
+          "end": 2.84
+        },
+        {
+          "scene": "",
+          "sentence": "",
+          "word": 6,
+          "text": "him",
+          "start": 2.84,
+          "end": 3.12
+        }
+      ]
+    }
+  ]
+}

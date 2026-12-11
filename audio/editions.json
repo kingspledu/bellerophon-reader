@@ -1,0 +1,14 @@
+{
+  "editions": [
+    {
+      "key": "posh",
+      "label": "영국 포쉬 (Charon)",
+      "short": "🇬🇧 포쉬",
+      "voice": "Charon",
+      "catalog_url": "audio/posh/catalog.json",
+      "ready_chapters": [
+        1
+      ]
+    }
+  ]
+}

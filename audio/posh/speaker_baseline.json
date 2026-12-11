@@ -1,0 +1,7 @@
+{
+  "edition": "posh",
+  "voice": "Charon",
+  "baseline_rms_db": -15.542,
+  "target_db": -20.0,
+  "gain_db": -4.458
+}

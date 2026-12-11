@@ -1,0 +1,27 @@
+{
+  "edition": "posh",
+  "label": "영국 포쉬 (Charon)",
+  "short": "🇬🇧 포쉬",
+  "voice": "Charon",
+  "chapters": {
+    "1": {
+      "chapter": 1,
+      "timing_url": "audio/posh/ch01/timing.json",
+      "clips": 14,
+      "duration": 57.721,
+      "word_timing_coverage": 0.9561
+    }
+  },
+  "missing_chapters": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

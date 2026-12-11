@@ -1,0 +1,137 @@
+{
+  "version": "bellerophon-audio-v1",
+  "total_bytes": 1744815,
+  "file_count": 26,
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 19463,
+      "sha256": "897ffa4980e20c33ce7c0b22d316c1652d0e6b3fd59b6bab3e44d2fb62672cc8"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 36709,
+      "sha256": "2a8dcaf486b892f5769a1a8d37910ffc1d467ed88c40a5bdaaeff3c3aa833434"
+    },
+    {
+      "path": "app.js",
+      "bytes": 51445,
+      "sha256": "3492cc5cfde2539eb8b41692e4b372f631851028854d029b4ed10c37650742c9"
+    },
+    {
+      "path": "audio-player.css",
+      "bytes": 3414,
+      "sha256": "59fc41f97b4a65438cbf664eb2854dead2cfc3b52bcce627d6ce570182735c01"
+    },
+    {
+      "path": "audio-player.js",
+      "bytes": 17621,
+      "sha256": "afd00f88ddb8890715e61e62193d110ad6890f32adb9eff0f6c78f441e4d4899"
+    },
+    {
+      "path": "data/book_data.js",
+      "bytes": 54331,
+      "sha256": "561feffa06c9664340e4df2ebc965dbdc99015e125cf760ac6b7d3778408a8bf"
+    },
+    {
+      "path": "data/scenes_data.js",
+      "bytes": 97733,
+      "sha256": "b2e69b63303b9e579226d76a0788f24c3cb06607d6c15d04a83ad4eb6918773e"
+    },
+    {
+      "path": "data/illustrations_manifest.js",
+      "bytes": 3445,
+      "sha256": "00c2b9e77b6f58323b56383e1cbbc689706b6b77e577be612e87f5f6ceda0229"
+    },
+    {
+      "path": "data/vocab_data.js",
+      "bytes": 29255,
+      "sha256": "2e71c170f77f0117b4d28f6a01aa3e48542b5e2961e1e79cb2642095fa8d20da"
+    },
+    {
+      "path": "audio/editions.json",
+      "bytes": 261,
+      "sha256": "f1a4232205af43cf066a6ca079b8542c19dc446f518693f7d6bf19ee4522b4e4"
+    },
+    {
+      "path": "audio/posh/catalog.json",
+      "bytes": 428,
+      "sha256": "66253654a4f4c7164e7d34a416980d3e37532f499582dce85555d8ba6f42d272"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0000_C01_S001_STORYTELLER_4bffd995d3ad.mp3",
+      "bytes": 108503,
+      "sha256": "4bffd995d3ad99abcf0c75c30d379b83fef1fae0d3e73ca544caae5bf85ed9d6"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0001_C01_S002_STORYTELLER_35ca73f4176a.mp3",
+      "bytes": 96591,
+      "sha256": "35ca73f4176aa0468ab36739121522c2596731ec1af569d2722d0c76e8a974d2"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0002_C01_S003_STORYTELLER_1a00085e192b.mp3",
+      "bytes": 97845,
+      "sha256": "1a00085e192bc614583a8e3ac90331285ffc14f02fae5a6c364594bdd777637e"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0003_C01_S004_STORYTELLER_84075c6c77b3.mp3",
+      "bytes": 90949,
+      "sha256": "84075c6c77b350625f965cec987c6ed763bc893764039ab99603114cfc1df754"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0004_C01_S005_STORYTELLER_41400bc7cf66.mp3",
+      "bytes": 101607,
+      "sha256": "41400bc7cf6657d120d7a448448308752a7af5c881ba909b3918b1d52dfb6290"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0005_C01_S006_STORYTELLER_987ace1ab9be.mp3",
+      "bytes": 134208,
+      "sha256": "987ace1ab9be4289cde56354d019cc4628104da947dc4636455f1c6276e4fde4"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0006_C01_S007_STORYTELLER_7ebbcbdf63a1.mp3",
+      "bytes": 94710,
+      "sha256": "7ebbcbdf63a16a47e425ff6befb3997c04e005bb48b4be553b830d6fdbfa4213"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0007_C01_S008_STORYTELLER_52e0ad427262.mp3",
+      "bytes": 74021,
+      "sha256": "52e0ad42726289f80cf2a2187ff3b2dfe1c23c8fc8ca782c196a31334d28a72a"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0008_C01_S009_STORYTELLER_bec2fdd9f516.mp3",
+      "bytes": 134208,
+      "sha256": "bec2fdd9f51626d563acf0171605bcec1efb32c3978eb7ebf4fa86fc6b036a8a"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0009_C01_S010_STORYTELLER_e0999fadb8ba.mp3",
+      "bytes": 84052,
+      "sha256": "e0999fadb8baf63c27c9a73b737737dca944629377282ecb91ebad23dbec7ffe"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0010_C01_S011_STORYTELLER_f1ae6d68c913.mp3",
+      "bytes": 122296,
+      "sha256": "f1ae6d68c913fa8fc11818632a4a75d4f0b7de815c0155f3a8f7354d6082b650"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0011_C01_S012_STORYTELLER_a2ac68f9729f.mp3",
+      "bytes": 94083,
+      "sha256": "a2ac68f9729f1e22c160f95e45e4d2eb28c41583ebd59d881d9400c0b9e9d284"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0012_C01_S013_STORYTELLER_92cd883a6c94.mp3",
+      "bytes": 83425,
+      "sha256": "92cd883a6c9405fe2a58bbf85726099e22015e2489f95ce405582a84ae255b18"
+    },
+    {
+      "path": "audio/posh/ch01/clips/BEL_POSH_C01_V01_0013_C01_S014_STORYTELLER_95b24ddf4083.mp3",
+      "bytes": 87187,
+      "sha256": "95b24ddf4083c9c1542f89994820be2e9c69f741db214f22eeada9e4df44f008"
+    },
+    {
+      "path": "audio/posh/ch01/timing.json",
+      "bytes": 27025,
+      "sha256": "66c1726654d5c2ff3458e021252470757114e4ef91120e1193847c5ced79a40a"
+    }
+  ]
+}

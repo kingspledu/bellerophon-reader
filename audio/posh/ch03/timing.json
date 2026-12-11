@@ -13,7 +13,7 @@
       "order": 0,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s031",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "King Proetus had a secret plan.",
@@ -24,7 +24,7 @@
       "offset": 0.0,
       "words": [
         {
-          "scene": "",
+          "scene": "s031",
           "sentence": "",
           "word": 0,
           "text": "King",
@@ -32,7 +32,7 @@
           "end": 0.52
         },
         {
-          "scene": "",
+          "scene": "s031",
           "sentence": "",
           "word": 1,
           "text": "Proetus",
@@ -40,7 +40,7 @@
           "end": 1.26
         },
         {
-          "scene": "",
+          "scene": "s031",
           "sentence": "",
           "word": 2,
           "text": "had",
@@ -48,7 +48,7 @@
           "end": 1.58
         },
         {
-          "scene": "",
+          "scene": "s031",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -56,7 +56,7 @@
           "end": 1.76
         },
         {
-          "scene": "",
+          "scene": "s031",
           "sentence": "",
           "word": 4,
           "text": "secret",
@@ -64,7 +64,7 @@
           "end": 2.22
         },
         {
-          "scene": "",
+          "scene": "s031",
           "sentence": "",
           "word": 5,
           "text": "plan",
@@ -78,7 +78,7 @@
       "order": 1,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s032",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He wrote a letter and closed it.",
@@ -89,7 +89,7 @@
       "offset": 3.709,
       "words": [
         {
-          "scene": "",
+          "scene": "s032",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -97,7 +97,7 @@
           "end": 0.5
         },
         {
-          "scene": "",
+          "scene": "s032",
           "sentence": "",
           "word": 1,
           "text": "wrote",
@@ -105,7 +105,7 @@
           "end": 0.78
         },
         {
-          "scene": "",
+          "scene": "s032",
           "sentence": "",
           "word": 2,
           "text": "a",
@@ -113,7 +113,7 @@
           "end": 0.96
         },
         {
-          "scene": "",
+          "scene": "s032",
           "sentence": "",
           "word": 3,
           "text": "letter",
@@ -121,7 +121,7 @@
           "end": 1.3
         },
         {
-          "scene": "",
+          "scene": "s032",
           "sentence": "",
           "word": 4,
           "text": "and",
@@ -129,7 +129,7 @@
           "end": 1.84
         },
         {
-          "scene": "",
+          "scene": "s032",
           "sentence": "",
           "word": 5,
           "text": "closed",
@@ -137,7 +137,7 @@
           "end": 2.32
         },
         {
-          "scene": "",
+          "scene": "s032",
           "sentence": "",
           "word": 6,
           "text": "it",
@@ -151,7 +151,7 @@
       "order": 2,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s033",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Then he called Bellerophon.",
@@ -162,7 +162,7 @@
       "offset": 7.052,
       "words": [
         {
-          "scene": "",
+          "scene": "s033",
           "sentence": "",
           "word": 0,
           "text": "Then",
@@ -170,7 +170,7 @@
           "end": 0.6
         },
         {
-          "scene": "",
+          "scene": "s033",
           "sentence": "",
           "word": 1,
           "text": "he",
@@ -178,7 +178,7 @@
           "end": 0.88
         },
         {
-          "scene": "",
+          "scene": "s033",
           "sentence": "",
           "word": 2,
           "text": "called",
@@ -186,7 +186,7 @@
           "end": 1.32
         },
         {
-          "scene": "",
+          "scene": "s033",
           "sentence": "",
           "word": 3,
           "text": "Bellerophon",
@@ -200,7 +200,7 @@
       "order": 3,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s034",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“Take this letter to King Iobates,” he said.",
@@ -211,7 +211,7 @@
       "offset": 10.16,
       "words": [
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 0,
           "text": "Take",
@@ -219,7 +219,7 @@
           "end": 0.42
         },
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 1,
           "text": "this",
@@ -227,7 +227,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 2,
           "text": "letter",
@@ -235,7 +235,7 @@
           "end": 1.12
         },
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 3,
           "text": "to",
@@ -243,7 +243,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 4,
           "text": "King",
@@ -251,7 +251,7 @@
           "end": 1.58
         },
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 5,
           "text": "Iobates",
@@ -259,7 +259,7 @@
           "end": 2.32
         },
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 6,
           "text": "he",
@@ -267,7 +267,7 @@
           "end": 2.9
         },
         {
-          "scene": "",
+          "scene": "s034",
           "sentence": "",
           "word": 7,
           "text": "said",
@@ -281,7 +281,7 @@
       "order": 4,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s035",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“He lives in a land called Lycia.”",
@@ -292,7 +292,7 @@
       "offset": 13.842,
       "words": [
         {
-          "scene": "",
+          "scene": "s035",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -300,7 +300,7 @@
           "end": 0.42
         },
         {
-          "scene": "",
+          "scene": "s035",
           "sentence": "",
           "word": 1,
           "text": "lives",
@@ -308,7 +308,7 @@
           "end": 0.78
         },
         {
-          "scene": "",
+          "scene": "s035",
           "sentence": "",
           "word": 2,
           "text": "in",
@@ -316,7 +316,7 @@
           "end": 1.08
         },
         {
-          "scene": "",
+          "scene": "s035",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -324,7 +324,7 @@
           "end": 1.18
         },
         {
-          "scene": "",
+          "scene": "s035",
           "sentence": "",
           "word": 4,
           "text": "land",
@@ -332,7 +332,7 @@
           "end": 1.56
         },
         {
-          "scene": "",
+          "scene": "s035",
           "sentence": "",
           "word": 5,
           "text": "called",
@@ -340,7 +340,7 @@
           "end": 2.0
         },
         {
-          "scene": "",
+          "scene": "s035",
           "sentence": "",
           "word": 6,
           "text": "Lycia",
@@ -354,7 +354,7 @@
       "order": 5,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s036",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“Of course,” said Bellerophon.",
@@ -365,7 +365,7 @@
       "offset": 17.29,
       "words": [
         {
-          "scene": "",
+          "scene": "s036",
           "sentence": "",
           "word": 0,
           "text": "Of",
@@ -373,7 +373,7 @@
           "end": 0.42
         },
         {
-          "scene": "",
+          "scene": "s036",
           "sentence": "",
           "word": 1,
           "text": "course",
@@ -381,7 +381,7 @@
           "end": 0.94
         },
         {
-          "scene": "",
+          "scene": "s036",
           "sentence": "",
           "word": 2,
           "text": "said",
@@ -389,7 +389,7 @@
           "end": 1.6
         },
         {
-          "scene": "",
+          "scene": "s036",
           "sentence": "",
           "word": 3,
           "text": "Bellerophon",
@@ -403,7 +403,7 @@
       "order": 6,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s037",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He took the letter and went on a long trip.",
@@ -414,7 +414,7 @@
       "offset": 20.345,
       "words": [
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -422,7 +422,7 @@
           "end": 0.3
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 1,
           "text": "took",
@@ -430,7 +430,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 2,
           "text": "the",
@@ -438,7 +438,7 @@
           "end": 0.78
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 3,
           "text": "letter",
@@ -446,7 +446,7 @@
           "end": 1.06
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 4,
           "text": "and",
@@ -454,7 +454,7 @@
           "end": 1.58
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 5,
           "text": "went",
@@ -462,7 +462,7 @@
           "end": 1.8
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 6,
           "text": "on",
@@ -470,7 +470,7 @@
           "end": 2.08
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 7,
           "text": "a",
@@ -478,7 +478,7 @@
           "end": 2.2
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 8,
           "text": "long",
@@ -486,7 +486,7 @@
           "end": 2.44
         },
         {
-          "scene": "",
+          "scene": "s037",
           "sentence": "",
           "word": 9,
           "text": "trip",
@@ -500,7 +500,7 @@
       "order": 7,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s038",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He passed hills, trees, and small towns.",
@@ -511,7 +511,7 @@
       "offset": 24.08,
       "words": [
         {
-          "scene": "",
+          "scene": "s038",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -519,7 +519,7 @@
           "end": 0.42
         },
         {
-          "scene": "",
+          "scene": "s038",
           "sentence": "",
           "word": 1,
           "text": "passed",
@@ -527,7 +527,7 @@
           "end": 0.94
         },
         {
-          "scene": "",
+          "scene": "s038",
           "sentence": "",
           "word": 2,
           "text": "hills",
@@ -535,7 +535,7 @@
           "end": 1.52
         },
         {
-          "scene": "",
+          "scene": "s038",
           "sentence": "",
           "word": 3,
           "text": "trees",
@@ -543,7 +543,7 @@
           "end": 2.64
         },
         {
-          "scene": "",
+          "scene": "s038",
           "sentence": "",
           "word": 4,
           "text": "and",
@@ -551,7 +551,7 @@
           "end": 2.84
         },
         {
-          "scene": "",
+          "scene": "s038",
           "sentence": "",
           "word": 5,
           "text": "small",
@@ -559,7 +559,7 @@
           "end": 3.2
         },
         {
-          "scene": "",
+          "scene": "s038",
           "sentence": "",
           "word": 6,
           "text": "towns",
@@ -573,7 +573,7 @@
       "order": 8,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s039",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "At last, he came to the home of King Iobates.",
@@ -584,7 +584,7 @@
       "offset": 28.729,
       "words": [
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 0,
           "text": "At",
@@ -592,7 +592,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 1,
           "text": "last",
@@ -600,7 +600,7 @@
           "end": 0.96
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 2,
           "text": "he",
@@ -608,7 +608,7 @@
           "end": 1.32
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 3,
           "text": "came",
@@ -616,7 +616,7 @@
           "end": 1.68
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 4,
           "text": "to",
@@ -624,7 +624,7 @@
           "end": 1.94
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 5,
           "text": "the",
@@ -632,7 +632,7 @@
           "end": 2.08
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 6,
           "text": "home",
@@ -640,7 +640,7 @@
           "end": 2.42
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 7,
           "text": "of",
@@ -648,7 +648,7 @@
           "end": 2.74
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 8,
           "text": "King",
@@ -656,7 +656,7 @@
           "end": 3.14
         },
         {
-          "scene": "",
+          "scene": "s039",
           "sentence": "",
           "word": 9,
           "text": "Iobates",
@@ -670,7 +670,7 @@
       "order": 9,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s040",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "The king welcomed him.",
@@ -681,7 +681,7 @@
       "offset": 33.718,
       "words": [
         {
-          "scene": "",
+          "scene": "s040",
           "sentence": "",
           "word": 0,
           "text": "The",
@@ -689,7 +689,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s040",
           "sentence": "",
           "word": 1,
           "text": "king",
@@ -697,7 +697,7 @@
           "end": 0.66
         },
         {
-          "scene": "",
+          "scene": "s040",
           "sentence": "",
           "word": 2,
           "text": "welcomed",
@@ -705,7 +705,7 @@
           "end": 1.2
         },
         {
-          "scene": "",
+          "scene": "s040",
           "sentence": "",
           "word": 3,
           "text": "him",
@@ -719,7 +719,7 @@
       "order": 10,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s041",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "They ate together and talked for many days.",
@@ -730,7 +730,7 @@
       "offset": 36.173,
       "words": [
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 0,
           "text": "They",
@@ -738,7 +738,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 1,
           "text": "ate",
@@ -746,7 +746,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 2,
           "text": "together",
@@ -754,7 +754,7 @@
           "end": 1.24
         },
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 3,
           "text": "and",
@@ -762,7 +762,7 @@
           "end": 1.8
         },
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 4,
           "text": "talked",
@@ -770,7 +770,7 @@
           "end": 2.36
         },
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 5,
           "text": "for",
@@ -778,7 +778,7 @@
           "end": 2.52
         },
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 6,
           "text": "many",
@@ -786,7 +786,7 @@
           "end": 2.82
         },
         {
-          "scene": "",
+          "scene": "s041",
           "sentence": "",
           "word": 7,
           "text": "days",
@@ -800,7 +800,7 @@
       "order": 11,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s042",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Then the king opened the letter.",
@@ -811,7 +811,7 @@
       "offset": 40.299,
       "words": [
         {
-          "scene": "",
+          "scene": "s042",
           "sentence": "",
           "word": 0,
           "text": "Then",
@@ -819,7 +819,7 @@
           "end": 0.62
         },
         {
-          "scene": "",
+          "scene": "s042",
           "sentence": "",
           "word": 1,
           "text": "the",
@@ -827,7 +827,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s042",
           "sentence": "",
           "word": 2,
           "text": "king",
@@ -835,7 +835,7 @@
           "end": 1.32
         },
         {
-          "scene": "",
+          "scene": "s042",
           "sentence": "",
           "word": 3,
           "text": "opened",
@@ -843,7 +843,7 @@
           "end": 2.0
         },
         {
-          "scene": "",
+          "scene": "s042",
           "sentence": "",
           "word": 4,
           "text": "the",
@@ -851,7 +851,7 @@
           "end": 2.38
         },
         {
-          "scene": "",
+          "scene": "s042",
           "sentence": "",
           "word": 5,
           "text": "letter",
@@ -865,7 +865,7 @@
       "order": 12,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s043",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "There was a terrible message inside.",
@@ -876,7 +876,7 @@
       "offset": 43.669,
       "words": [
         {
-          "scene": "",
+          "scene": "s043",
           "sentence": "",
           "word": 0,
           "text": "There",
@@ -884,7 +884,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s043",
           "sentence": "",
           "word": 1,
           "text": "was",
@@ -892,7 +892,7 @@
           "end": 0.52
         },
         {
-          "scene": "",
+          "scene": "s043",
           "sentence": "",
           "word": 2,
           "text": "a",
@@ -900,7 +900,7 @@
           "end": 0.64
         },
         {
-          "scene": "",
+          "scene": "s043",
           "sentence": "",
           "word": 3,
           "text": "terrible",
@@ -908,7 +908,7 @@
           "end": 1.18
         },
         {
-          "scene": "",
+          "scene": "s043",
           "sentence": "",
           "word": 4,
           "text": "message",
@@ -916,7 +916,7 @@
           "end": 1.64
         },
         {
-          "scene": "",
+          "scene": "s043",
           "sentence": "",
           "word": 5,
           "text": "inside",
@@ -930,7 +930,7 @@
       "order": 13,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s044",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“You must kill this man!”",
@@ -941,7 +941,7 @@
       "offset": 46.698,
       "words": [
         {
-          "scene": "",
+          "scene": "s044",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -949,7 +949,7 @@
           "end": 0.46
         },
         {
-          "scene": "",
+          "scene": "s044",
           "sentence": "",
           "word": 1,
           "text": "must",
@@ -957,7 +957,7 @@
           "end": 0.84
         },
         {
-          "scene": "",
+          "scene": "s044",
           "sentence": "",
           "word": 2,
           "text": "kill",
@@ -965,7 +965,7 @@
           "end": 1.38
         },
         {
-          "scene": "",
+          "scene": "s044",
           "sentence": "",
           "word": 3,
           "text": "this",
@@ -973,7 +973,7 @@
           "end": 1.84
         },
         {
-          "scene": "",
+          "scene": "s044",
           "sentence": "",
           "word": 4,
           "text": "man",
@@ -987,7 +987,7 @@
       "order": 14,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s045",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Bellerophon did not know what was in the letter.",
@@ -998,7 +998,7 @@
       "offset": 49.623,
       "words": [
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 0,
           "text": "Bellerophon",
@@ -1006,7 +1006,7 @@
           "end": 1.26
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 1,
           "text": "did",
@@ -1014,7 +1014,7 @@
           "end": 1.48
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 2,
           "text": "not",
@@ -1022,7 +1022,7 @@
           "end": 1.66
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 3,
           "text": "know",
@@ -1030,7 +1030,7 @@
           "end": 1.94
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 4,
           "text": "what",
@@ -1038,7 +1038,7 @@
           "end": 2.22
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 5,
           "text": "was",
@@ -1046,7 +1046,7 @@
           "end": 2.4
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 6,
           "text": "in",
@@ -1054,7 +1054,7 @@
           "end": 2.52
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 7,
           "text": "the",
@@ -1062,7 +1062,7 @@
           "end": 2.66
         },
         {
-          "scene": "",
+          "scene": "s045",
           "sentence": "",
           "word": 8,
           "text": "letter",
@@ -1076,7 +1076,7 @@
       "order": 15,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s046",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He thought he was just helping King Proetus.",
@@ -1087,7 +1087,7 @@
       "offset": 53.515,
       "words": [
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -1095,7 +1095,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 1,
           "text": "thought",
@@ -1103,7 +1103,7 @@
           "end": 0.78
         },
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 2,
           "text": "he",
@@ -1111,7 +1111,7 @@
           "end": 1.0
         },
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 3,
           "text": "was",
@@ -1119,7 +1119,7 @@
           "end": 1.14
         },
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 4,
           "text": "just",
@@ -1127,7 +1127,7 @@
           "end": 1.36
         },
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 5,
           "text": "helping",
@@ -1135,7 +1135,7 @@
           "end": 1.84
         },
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 6,
           "text": "King",
@@ -1143,7 +1143,7 @@
           "end": 2.22
         },
         {
-          "scene": "",
+          "scene": "s046",
           "sentence": "",
           "word": 7,
           "text": "Proetus",
@@ -1157,7 +1157,7 @@
       "order": 16,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s047",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He had no idea that he was in danger.",
@@ -1168,7 +1168,7 @@
       "offset": 57.302,
       "words": [
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -1176,7 +1176,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 1,
           "text": "had",
@@ -1184,7 +1184,7 @@
           "end": 0.74
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 2,
           "text": "no",
@@ -1192,7 +1192,7 @@
           "end": 0.98
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 3,
           "text": "idea",
@@ -1200,7 +1200,7 @@
           "end": 1.52
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 4,
           "text": "that",
@@ -1208,7 +1208,7 @@
           "end": 1.96
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 5,
           "text": "he",
@@ -1216,7 +1216,7 @@
           "end": 2.16
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 6,
           "text": "was",
@@ -1224,7 +1224,7 @@
           "end": 2.34
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 7,
           "text": "in",
@@ -1232,7 +1232,7 @@
           "end": 2.46
         },
         {
-          "scene": "",
+          "scene": "s047",
           "sentence": "",
           "word": 8,
           "text": "danger",

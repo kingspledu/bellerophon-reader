@@ -13,7 +13,7 @@
       "order": 0,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s001",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Long ago, there was a young man named Bellerophon.",
@@ -24,7 +24,7 @@
       "offset": 0.0,
       "words": [
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 0,
           "text": "Long",
@@ -32,7 +32,7 @@
           "end": 0.48
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 1,
           "text": "ago",
@@ -40,7 +40,7 @@
           "end": 0.86
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 2,
           "text": "there",
@@ -48,7 +48,7 @@
           "end": 1.5
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 3,
           "text": "was",
@@ -56,7 +56,7 @@
           "end": 1.62
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 4,
           "text": "a",
@@ -64,7 +64,7 @@
           "end": 1.76
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 5,
           "text": "young",
@@ -72,7 +72,7 @@
           "end": 1.96
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 6,
           "text": "man",
@@ -80,7 +80,7 @@
           "end": 2.34
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 7,
           "text": "named",
@@ -88,7 +88,7 @@
           "end": 2.84
         },
         {
-          "scene": "",
+          "scene": "s001",
           "sentence": "",
           "word": 8,
           "text": "Bellerophon",
@@ -102,7 +102,7 @@
       "order": 1,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s002",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He lived in a Greek city called Corinth.",
@@ -113,7 +113,7 @@
       "offset": 4.466,
       "words": [
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -121,7 +121,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 1,
           "text": "lived",
@@ -129,7 +129,7 @@
           "end": 0.8
         },
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 2,
           "text": "in",
@@ -137,7 +137,7 @@
           "end": 0.98
         },
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -145,7 +145,7 @@
           "end": 1.12
         },
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 4,
           "text": "Greek",
@@ -153,7 +153,7 @@
           "end": 1.38
         },
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 5,
           "text": "city",
@@ -161,7 +161,7 @@
           "end": 1.92
         },
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 6,
           "text": "called",
@@ -169,7 +169,7 @@
           "end": 2.46
         },
         {
-          "scene": "",
+          "scene": "s002",
           "sentence": "",
           "word": 7,
           "text": "Corinth",
@@ -183,7 +183,7 @@
       "order": 2,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s003",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "It was a beautiful city near the sea.",
@@ -194,7 +194,7 @@
       "offset": 8.436,
       "words": [
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 0,
           "text": "It",
@@ -202,7 +202,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 1,
           "text": "was",
@@ -210,7 +210,7 @@
           "end": 0.56
         },
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 2,
           "text": "a",
@@ -218,7 +218,7 @@
           "end": 0.7
         },
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 3,
           "text": "beautiful",
@@ -226,7 +226,7 @@
           "end": 1.28
         },
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 4,
           "text": "city",
@@ -234,7 +234,7 @@
           "end": 1.9
         },
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 5,
           "text": "near",
@@ -242,7 +242,7 @@
           "end": 2.4
         },
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 6,
           "text": "the",
@@ -250,7 +250,7 @@
           "end": 2.7
         },
         {
-          "scene": "",
+          "scene": "s003",
           "sentence": "",
           "word": 7,
           "text": "sea",
@@ -264,7 +264,7 @@
       "order": 3,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s004",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "His father was a king named Glaucus.",
@@ -275,7 +275,7 @@
       "offset": 12.458,
       "words": [
         {
-          "scene": "",
+          "scene": "s004",
           "sentence": "",
           "word": 0,
           "text": "His",
@@ -283,7 +283,7 @@
           "end": 0.54
         },
         {
-          "scene": "",
+          "scene": "s004",
           "sentence": "",
           "word": 1,
           "text": "father",
@@ -291,7 +291,7 @@
           "end": 0.98
         },
         {
-          "scene": "",
+          "scene": "s004",
           "sentence": "",
           "word": 2,
           "text": "was",
@@ -299,7 +299,7 @@
           "end": 1.3
         },
         {
-          "scene": "",
+          "scene": "s004",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -307,7 +307,7 @@
           "end": 1.44
         },
         {
-          "scene": "",
+          "scene": "s004",
           "sentence": "",
           "word": 4,
           "text": "king",
@@ -315,7 +315,7 @@
           "end": 1.74
         },
         {
-          "scene": "",
+          "scene": "s004",
           "sentence": "",
           "word": 5,
           "text": "named",
@@ -323,7 +323,7 @@
           "end": 2.28
         },
         {
-          "scene": "",
+          "scene": "s004",
           "sentence": "",
           "word": 6,
           "text": "Glaucus",
@@ -337,7 +337,7 @@
       "order": 4,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s005",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "His grandfather was a king named Sisyphus.",
@@ -348,7 +348,7 @@
       "offset": 16.193,
       "words": [
         {
-          "scene": "",
+          "scene": "s005",
           "sentence": "",
           "word": 0,
           "text": "His",
@@ -356,7 +356,7 @@
           "end": 0.36
         },
         {
-          "scene": "",
+          "scene": "s005",
           "sentence": "",
           "word": 1,
           "text": "grandfather",
@@ -364,7 +364,7 @@
           "end": 0.96
         },
         {
-          "scene": "",
+          "scene": "s005",
           "sentence": "",
           "word": 2,
           "text": "was",
@@ -372,7 +372,7 @@
           "end": 1.68
         },
         {
-          "scene": "",
+          "scene": "s005",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -380,7 +380,7 @@
           "end": 1.82
         },
         {
-          "scene": "",
+          "scene": "s005",
           "sentence": "",
           "word": 4,
           "text": "king",
@@ -388,7 +388,7 @@
           "end": 2.04
         },
         {
-          "scene": "",
+          "scene": "s005",
           "sentence": "",
           "word": 5,
           "text": "named",
@@ -396,7 +396,7 @@
           "end": 2.56
         },
         {
-          "scene": "",
+          "scene": "s005",
           "sentence": "",
           "word": 6,
           "text": "Sisyphus",
@@ -410,7 +410,7 @@
       "order": 5,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s006",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Some people said that his real father was Poseidon, the god of the sea.",
@@ -421,7 +421,7 @@
       "offset": 20.372,
       "words": [
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 0,
           "text": "Some",
@@ -429,7 +429,7 @@
           "end": 0.48
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 1,
           "text": "people",
@@ -437,7 +437,7 @@
           "end": 0.82
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 2,
           "text": "said",
@@ -445,7 +445,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 3,
           "text": "that",
@@ -453,7 +453,7 @@
           "end": 1.36
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 4,
           "text": "his",
@@ -461,7 +461,7 @@
           "end": 1.52
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 5,
           "text": "real",
@@ -469,7 +469,7 @@
           "end": 1.84
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 6,
           "text": "father",
@@ -477,7 +477,7 @@
           "end": 2.24
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 7,
           "text": "was",
@@ -485,7 +485,7 @@
           "end": 2.5
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 8,
           "text": "Poseidon",
@@ -493,7 +493,7 @@
           "end": 3.2
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 9,
           "text": "the",
@@ -501,7 +501,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 10,
           "text": "god",
@@ -509,7 +509,7 @@
           "end": 3.94
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 11,
           "text": "of",
@@ -517,7 +517,7 @@
           "end": 4.16
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 12,
           "text": "the",
@@ -525,7 +525,7 @@
           "end": 4.28
         },
         {
-          "scene": "",
+          "scene": "s006",
           "sentence": "",
           "word": 13,
           "text": "sea",
@@ -539,7 +539,7 @@
       "order": 6,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s007",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Bellerophon was strong and brave.",
@@ -550,7 +550,7 @@
       "offset": 25.909,
       "words": [
         {
-          "scene": "",
+          "scene": "s007",
           "sentence": "",
           "word": 0,
           "text": "Bellerophon",
@@ -558,7 +558,7 @@
           "end": 1.1
         },
         {
-          "scene": "",
+          "scene": "s007",
           "sentence": "",
           "word": 1,
           "text": "was",
@@ -566,7 +566,7 @@
           "end": 1.38
         },
         {
-          "scene": "",
+          "scene": "s007",
           "sentence": "",
           "word": 2,
           "text": "strong",
@@ -574,7 +574,7 @@
           "end": 1.9
         },
         {
-          "scene": "",
+          "scene": "s007",
           "sentence": "",
           "word": 3,
           "text": "and",
@@ -582,7 +582,7 @@
           "end": 2.38
         },
         {
-          "scene": "",
+          "scene": "s007",
           "sentence": "",
           "word": 4,
           "text": "brave",
@@ -596,7 +596,7 @@
       "order": 7,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s008",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He loved to ride horses.",
@@ -607,7 +607,7 @@
       "offset": 29.801,
       "words": [
         {
-          "scene": "",
+          "scene": "s008",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -615,7 +615,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s008",
           "sentence": "",
           "word": 1,
           "text": "loved",
@@ -623,7 +623,7 @@
           "end": 0.9
         },
         {
-          "scene": "",
+          "scene": "s008",
           "sentence": "",
           "word": 2,
           "text": "to",
@@ -631,7 +631,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s008",
           "sentence": "",
           "word": 3,
           "text": "ride",
@@ -639,7 +639,7 @@
           "end": 1.56
         },
         {
-          "scene": "",
+          "scene": "s008",
           "sentence": "",
           "word": 4,
           "text": "horses",
@@ -653,7 +653,7 @@
       "order": 8,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s009",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He also loved to go on trips and see new places.",
@@ -664,7 +664,7 @@
       "offset": 32.831,
       "words": [
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -672,7 +672,7 @@
           "end": 0.44
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 1,
           "text": "also",
@@ -680,7 +680,7 @@
           "end": 0.96
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 2,
           "text": "loved",
@@ -688,7 +688,7 @@
           "end": 1.38
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 3,
           "text": "to",
@@ -696,7 +696,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 4,
           "text": "go",
@@ -704,7 +704,7 @@
           "end": 1.96
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 5,
           "text": "on",
@@ -712,7 +712,7 @@
           "end": 2.2
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 6,
           "text": "trips",
@@ -720,7 +720,7 @@
           "end": 2.82
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 7,
           "text": "and",
@@ -728,7 +728,7 @@
           "end": 3.3
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 8,
           "text": "see",
@@ -736,7 +736,7 @@
           "end": 3.64
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 9,
           "text": "new",
@@ -744,7 +744,7 @@
           "end": 4.1
         },
         {
-          "scene": "",
+          "scene": "s009",
           "sentence": "",
           "word": 10,
           "text": "places",
@@ -758,7 +758,7 @@
       "order": 9,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s010",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He wanted to do great things.",
@@ -769,7 +769,7 @@
       "offset": 38.368,
       "words": [
         {
-          "scene": "",
+          "scene": "s010",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -777,7 +777,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s010",
           "sentence": "",
           "word": 1,
           "text": "wanted",
@@ -785,7 +785,7 @@
           "end": 0.68
         },
         {
-          "scene": "",
+          "scene": "s010",
           "sentence": "",
           "word": 2,
           "text": "to",
@@ -793,7 +793,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s010",
           "sentence": "",
           "word": 3,
           "text": "do",
@@ -801,7 +801,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s010",
           "sentence": "",
           "word": 4,
           "text": "great",
@@ -809,7 +809,7 @@
           "end": 1.66
         },
         {
-          "scene": "",
+          "scene": "s010",
           "sentence": "",
           "word": 5,
           "text": "things",
@@ -823,7 +823,7 @@
       "order": 10,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s011",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“One day, I want to be a great hero,” he said.",
@@ -834,7 +834,7 @@
       "offset": 41.815,
       "words": [
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 0,
           "text": "One",
@@ -842,7 +842,7 @@
           "end": 0.52
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 1,
           "text": "day",
@@ -850,7 +850,7 @@
           "end": 0.88
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 2,
           "text": "I",
@@ -858,7 +858,7 @@
           "end": 1.52
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 3,
           "text": "want",
@@ -866,7 +866,7 @@
           "end": 1.82
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 4,
           "text": "to",
@@ -874,7 +874,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 5,
           "text": "be",
@@ -882,7 +882,7 @@
           "end": 2.24
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 6,
           "text": "a",
@@ -890,7 +890,7 @@
           "end": 2.5
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 7,
           "text": "great",
@@ -898,7 +898,7 @@
           "end": 2.9
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 8,
           "text": "hero",
@@ -906,7 +906,7 @@
           "end": 3.44
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 9,
           "text": "he",
@@ -914,7 +914,7 @@
           "end": 4.16
         },
         {
-          "scene": "",
+          "scene": "s011",
           "sentence": "",
           "word": 10,
           "text": "said",
@@ -928,7 +928,7 @@
       "order": 11,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s012",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He wanted to help people and keep them safe.",
@@ -939,7 +939,7 @@
       "offset": 46.856,
       "words": [
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -947,7 +947,7 @@
           "end": 0.36
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 1,
           "text": "wanted",
@@ -955,7 +955,7 @@
           "end": 0.68
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 2,
           "text": "to",
@@ -963,7 +963,7 @@
           "end": 0.9
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 3,
           "text": "help",
@@ -971,7 +971,7 @@
           "end": 1.14
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 4,
           "text": "people",
@@ -979,7 +979,7 @@
           "end": 1.56
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 5,
           "text": "and",
@@ -987,7 +987,7 @@
           "end": 2.0
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 6,
           "text": "keep",
@@ -995,7 +995,7 @@
           "end": 2.3
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 7,
           "text": "them",
@@ -1003,7 +1003,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s012",
           "sentence": "",
           "word": 8,
           "text": "safe",
@@ -1017,7 +1017,7 @@
       "order": 12,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s013",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "But his life was not always easy.",
@@ -1028,7 +1028,7 @@
       "offset": 50.722,
       "words": [
         {
-          "scene": "",
+          "scene": "s013",
           "sentence": "",
           "word": 0,
           "text": "But",
@@ -1036,7 +1036,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s013",
           "sentence": "",
           "word": 1,
           "text": "his",
@@ -1044,7 +1044,7 @@
           "end": 0.64
         },
         {
-          "scene": "",
+          "scene": "s013",
           "sentence": "",
           "word": 2,
           "text": "life",
@@ -1052,7 +1052,7 @@
           "end": 1.04
         },
         {
-          "scene": "",
+          "scene": "s013",
           "sentence": "",
           "word": 3,
           "text": "was",
@@ -1060,7 +1060,7 @@
           "end": 1.36
         },
         {
-          "scene": "",
+          "scene": "s013",
           "sentence": "",
           "word": 4,
           "text": "not",
@@ -1068,7 +1068,7 @@
           "end": 1.62
         },
         {
-          "scene": "",
+          "scene": "s013",
           "sentence": "",
           "word": 5,
           "text": "always",
@@ -1076,7 +1076,7 @@
           "end": 2.06
         },
         {
-          "scene": "",
+          "scene": "s013",
           "sentence": "",
           "word": 6,
           "text": "easy",
@@ -1090,7 +1090,7 @@
       "order": 13,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s014",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Many big problems were waiting for him.",
@@ -1101,7 +1101,7 @@
       "offset": 54.143,
       "words": [
         {
-          "scene": "",
+          "scene": "s014",
           "sentence": "",
           "word": 0,
           "text": "Many",
@@ -1109,7 +1109,7 @@
           "end": 0.56
         },
         {
-          "scene": "",
+          "scene": "s014",
           "sentence": "",
           "word": 1,
           "text": "big",
@@ -1117,7 +1117,7 @@
           "end": 0.92
         },
         {
-          "scene": "",
+          "scene": "s014",
           "sentence": "",
           "word": 2,
           "text": "problems",
@@ -1125,7 +1125,7 @@
           "end": 1.46
         },
         {
-          "scene": "",
+          "scene": "s014",
           "sentence": "",
           "word": 3,
           "text": "were",
@@ -1133,7 +1133,7 @@
           "end": 1.88
         },
         {
-          "scene": "",
+          "scene": "s014",
           "sentence": "",
           "word": 4,
           "text": "waiting",
@@ -1141,7 +1141,7 @@
           "end": 2.28
         },
         {
-          "scene": "",
+          "scene": "s014",
           "sentence": "",
           "word": 5,
           "text": "for",
@@ -1149,7 +1149,7 @@
           "end": 2.62
         },
         {
-          "scene": "",
+          "scene": "s014",
           "sentence": "",
           "word": 6,
           "text": "him",

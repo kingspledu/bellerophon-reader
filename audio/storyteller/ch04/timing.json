@@ -1,0 +1,1376 @@
+{
+  "edition": "storyteller",
+  "voice": "Sadachbia",
+  "chapter": 4,
+  "duration": 69.446,
+  "timing_coverage": 0.9297,
+  "gain_db": -2.838,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0000_C04_S048_STORYTELLER_ade6192f1e2e.mp3",
+      "order": 0,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s048",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "King Iobates had an idea.",
+      "original_duration": 3.421,
+      "trim_start": 0.0,
+      "trim_end": 3.421,
+      "duration": 3.421,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "s048",
+          "sentence": "",
+          "word": 0,
+          "text": "King",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "s048",
+          "sentence": "",
+          "word": 1,
+          "text": "Iobates",
+          "start": 0.58,
+          "end": 1.32
+        },
+        {
+          "scene": "s048",
+          "sentence": "",
+          "word": 2,
+          "text": "had",
+          "start": 1.32,
+          "end": 2.04
+        },
+        {
+          "scene": "s048",
+          "sentence": "",
+          "word": 3,
+          "text": "an",
+          "start": 2.04,
+          "end": 2.26
+        },
+        {
+          "scene": "s048",
+          "sentence": "",
+          "word": 4,
+          "text": "idea",
+          "start": 2.26,
+          "end": 2.62
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0001_C04_S049_STORYTELLER_fe87e808d944.mp3",
+      "order": 1,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s049",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He called Bellerophon.",
+      "original_duration": 2.69,
+      "trim_start": 0.0,
+      "trim_end": 2.69,
+      "duration": 2.69,
+      "offset": 3.421,
+      "words": [
+        {
+          "scene": "s049",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s049",
+          "sentence": "",
+          "word": 1,
+          "text": "called",
+          "start": 0.42,
+          "end": 0.94
+        },
+        {
+          "scene": "s049",
+          "sentence": "",
+          "word": 2,
+          "text": "Bellerophon",
+          "start": 0.94,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0002_C04_S050_STORYTELLER_17fbeee7463f.mp3",
+      "order": 2,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s050",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“I have a special job for you,” said the king.",
+      "original_duration": 4.048,
+      "trim_start": 0.0,
+      "trim_end": 4.048,
+      "duration": 4.048,
+      "offset": 6.111,
+      "words": [
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 1,
+          "text": "have",
+          "start": 0.4,
+          "end": 0.62
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.62,
+          "end": 0.8
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 3,
+          "text": "special",
+          "start": 0.8,
+          "end": 1.28
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 4,
+          "text": "job",
+          "start": 1.28,
+          "end": 1.7
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 5,
+          "text": "for",
+          "start": 1.7,
+          "end": 2.04
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 6,
+          "text": "you",
+          "start": 2.04,
+          "end": 2.3
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 7,
+          "text": "said",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 8,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s050",
+          "sentence": "",
+          "word": 9,
+          "text": "king",
+          "start": 3.26,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0003_C04_S051_STORYTELLER_0454cb4b6f4d.mp3",
+      "order": 3,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s051",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“You must fight the Chimera.”",
+      "original_duration": 2.612,
+      "trim_start": 0.0,
+      "trim_end": 2.612,
+      "duration": 2.612,
+      "offset": 10.16,
+      "words": [
+        {
+          "scene": "s051",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s051",
+          "sentence": "",
+          "word": 1,
+          "text": "must",
+          "start": 0.46,
+          "end": 0.8
+        },
+        {
+          "scene": "s051",
+          "sentence": "",
+          "word": 2,
+          "text": "fight",
+          "start": 0.8,
+          "end": 1.14
+        },
+        {
+          "scene": "s051",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s051",
+          "sentence": "",
+          "word": 4,
+          "text": "Chimera",
+          "start": 1.4,
+          "end": 1.98
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0004_C04_S052_STORYTELLER_a6c4cf3afa47.mp3",
+      "order": 4,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s052",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“The Chimera?”",
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 12.771,
+      "words": [
+        {
+          "scene": "s052",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s052",
+          "sentence": "",
+          "word": 1,
+          "text": "Chimera",
+          "start": 0.4,
+          "end": 0.9
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0005_C04_S052_STORYTELLER_40929fe8a140.mp3",
+      "order": 5,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s052",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "asked Bellerophon.",
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 14.259,
+      "words": [
+        {
+          "scene": "s052",
+          "sentence": "",
+          "word": 0,
+          "text": "asked",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "scene": "s052",
+          "sentence": "",
+          "word": 1,
+          "text": "Bellerophon",
+          "start": 0.64,
+          "end": 1.62
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0006_C04_S053_STORYTELLER_09ca7d81e9d5.mp3",
+      "order": 6,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s053",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The Chimera was a terrible monster.",
+      "original_duration": 4.101,
+      "trim_start": 0.0,
+      "trim_end": 4.101,
+      "duration": 4.101,
+      "offset": 16.636,
+      "words": [
+        {
+          "scene": "s053",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s053",
+          "sentence": "",
+          "word": 1,
+          "text": "Chimera",
+          "start": 0.46,
+          "end": 1.22
+        },
+        {
+          "scene": "s053",
+          "sentence": "",
+          "word": 2,
+          "text": "was",
+          "start": 1.22,
+          "end": 1.58
+        },
+        {
+          "scene": "s053",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.58,
+          "end": 1.78
+        },
+        {
+          "scene": "s053",
+          "sentence": "",
+          "word": 4,
+          "text": "terrible",
+          "start": 1.78,
+          "end": 2.58
+        },
+        {
+          "scene": "s053",
+          "sentence": "",
+          "word": 5,
+          "text": "monster",
+          "start": 2.58,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0007_C04_S054_STORYTELLER_30ee0f132a80.mp3",
+      "order": 7,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s054",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It had the head of a lion, the head of a goat, and a snake for a tail.",
+      "original_duration": 6.269,
+      "trim_start": 0.0,
+      "trim_end": 6.269,
+      "duration": 6.269,
+      "offset": 20.736,
+      "words": [
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.46,
+          "end": 0.74
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 2,
+          "text": "the",
+          "start": 0.74,
+          "end": 1.02
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 3,
+          "text": "head",
+          "start": 1.02,
+          "end": 1.34
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 4,
+          "text": "of",
+          "start": 1.34,
+          "end": 1.52
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 1.52,
+          "end": 1.62
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 6,
+          "text": "lion",
+          "start": 1.62,
+          "end": 1.98
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 7,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 8,
+          "text": "head",
+          "start": 2.7,
+          "end": 2.98
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 9,
+          "text": "of",
+          "start": 2.98,
+          "end": 3.14
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 10,
+          "text": "a",
+          "start": 3.14,
+          "end": 3.28
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 11,
+          "text": "goat",
+          "start": 3.28,
+          "end": 3.48
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 12,
+          "text": "and",
+          "start": 3.76,
+          "end": 4.2
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 13,
+          "text": "a",
+          "start": 4.2,
+          "end": 4.4
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 14,
+          "text": "snake",
+          "start": 4.4,
+          "end": 4.74
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 15,
+          "text": "for",
+          "start": 4.74,
+          "end": 5.12
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 16,
+          "text": "a",
+          "start": 5.12,
+          "end": 5.34
+        },
+        {
+          "scene": "s054",
+          "sentence": "",
+          "word": 17,
+          "text": "tail",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0008_C04_S055_STORYTELLER_792356903d0a.mp3",
+      "order": 8,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s055",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It had sharp teeth and strong legs.",
+      "original_duration": 4.31,
+      "trim_start": 0.0,
+      "trim_end": 4.31,
+      "duration": 4.31,
+      "offset": 27.005,
+      "words": [
+        {
+          "scene": "s055",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s055",
+          "sentence": "",
+          "word": 1,
+          "text": "had",
+          "start": 0.42,
+          "end": 0.62
+        },
+        {
+          "scene": "s055",
+          "sentence": "",
+          "word": 2,
+          "text": "sharp",
+          "start": 0.62,
+          "end": 1.02
+        },
+        {
+          "scene": "s055",
+          "sentence": "",
+          "word": 3,
+          "text": "teeth",
+          "start": 1.02,
+          "end": 1.38
+        },
+        {
+          "scene": "s055",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.38,
+          "end": 2.04
+        },
+        {
+          "scene": "s055",
+          "sentence": "",
+          "word": 5,
+          "text": "strong",
+          "start": 2.04,
+          "end": 2.58
+        },
+        {
+          "scene": "s055",
+          "sentence": "",
+          "word": 6,
+          "text": "legs",
+          "start": 2.58,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0009_C04_S056_STORYTELLER_5a66940d5fa2.mp3",
+      "order": 9,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s056",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Worst of all, it could shoot fire from its mouth!",
+      "original_duration": 4.231,
+      "trim_start": 0.0,
+      "trim_end": 4.231,
+      "duration": 4.231,
+      "offset": 31.315,
+      "words": [
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 0,
+          "text": "Worst",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 1,
+          "text": "of",
+          "start": 0.7,
+          "end": 0.86
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 2,
+          "text": "all",
+          "start": 0.86,
+          "end": 1.08
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 3,
+          "text": "it",
+          "start": 1.46,
+          "end": 1.56
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 4,
+          "text": "could",
+          "start": 1.56,
+          "end": 1.7
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 5,
+          "text": "shoot",
+          "start": 1.7,
+          "end": 2.02
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 6,
+          "text": "fire",
+          "start": 2.02,
+          "end": 2.6
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 7,
+          "text": "from",
+          "start": 2.6,
+          "end": 2.9
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 8,
+          "text": "its",
+          "start": 2.9,
+          "end": 3.1
+        },
+        {
+          "scene": "s056",
+          "sentence": "",
+          "word": 9,
+          "text": "mouth",
+          "start": 3.1,
+          "end": 3.38
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0010_C04_S057_STORYTELLER_c92979ac51a2.mp3",
+      "order": 10,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s057",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "The monster hurt animals and burned the land.",
+      "original_duration": 4.78,
+      "trim_start": 0.0,
+      "trim_end": 4.78,
+      "duration": 4.78,
+      "offset": 35.546,
+      "words": [
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 1,
+          "text": "monster",
+          "start": 0.52,
+          "end": 1.08
+        },
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 2,
+          "text": "hurt",
+          "start": 1.08,
+          "end": 1.64
+        },
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 3,
+          "text": "animals",
+          "start": 1.64,
+          "end": 2.16
+        },
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 2.16,
+          "end": 2.78
+        },
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 5,
+          "text": "burned",
+          "start": 2.78,
+          "end": 3.3
+        },
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 6,
+          "text": "the",
+          "start": 3.3,
+          "end": 3.58
+        },
+        {
+          "scene": "s057",
+          "sentence": "",
+          "word": 7,
+          "text": "land",
+          "start": 3.58,
+          "end": 4.14
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0011_C04_S058_STORYTELLER_598cda8a759a.mp3",
+      "order": 11,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s058",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "People were afraid to leave their homes.",
+      "original_duration": 3.5,
+      "trim_start": 0.0,
+      "trim_end": 3.5,
+      "duration": 3.5,
+      "offset": 40.326,
+      "words": [
+        {
+          "scene": "s058",
+          "sentence": "",
+          "word": 0,
+          "text": "People",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "scene": "s058",
+          "sentence": "",
+          "word": 1,
+          "text": "were",
+          "start": 0.6,
+          "end": 0.86
+        },
+        {
+          "scene": "s058",
+          "sentence": "",
+          "word": 2,
+          "text": "afraid",
+          "start": 0.86,
+          "end": 1.24
+        },
+        {
+          "scene": "s058",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s058",
+          "sentence": "",
+          "word": 4,
+          "text": "leave",
+          "start": 1.54,
+          "end": 1.84
+        },
+        {
+          "scene": "s058",
+          "sentence": "",
+          "word": 5,
+          "text": "their",
+          "start": 1.84,
+          "end": 2.16
+        },
+        {
+          "scene": "s058",
+          "sentence": "",
+          "word": 6,
+          "text": "homes",
+          "start": 2.16,
+          "end": 2.66
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0012_C04_S059_STORYTELLER_d1304f1a1540.mp3",
+      "order": 12,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s059",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Even strong men were afraid of it.",
+      "original_duration": 3.97,
+      "trim_start": 0.0,
+      "trim_end": 3.97,
+      "duration": 3.97,
+      "offset": 43.825,
+      "words": [
+        {
+          "scene": "s059",
+          "sentence": "",
+          "word": 0,
+          "text": "Even",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "s059",
+          "sentence": "",
+          "word": 1,
+          "text": "strong",
+          "start": 0.58,
+          "end": 1.14
+        },
+        {
+          "scene": "s059",
+          "sentence": "",
+          "word": 2,
+          "text": "men",
+          "start": 1.14,
+          "end": 1.72
+        },
+        {
+          "scene": "s059",
+          "sentence": "",
+          "word": 3,
+          "text": "were",
+          "start": 1.72,
+          "end": 2.34
+        },
+        {
+          "scene": "s059",
+          "sentence": "",
+          "word": 4,
+          "text": "afraid",
+          "start": 2.34,
+          "end": 2.76
+        },
+        {
+          "scene": "s059",
+          "sentence": "",
+          "word": 5,
+          "text": "of",
+          "start": 2.76,
+          "end": 3.0
+        },
+        {
+          "scene": "s059",
+          "sentence": "",
+          "word": 6,
+          "text": "it",
+          "start": 3.0,
+          "end": 3.26
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0013_C04_S060_STORYTELLER_5c8e0971e503.mp3",
+      "order": 13,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s060",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "King Iobates thought Bellerophon would never come back.",
+      "original_duration": 5.067,
+      "trim_start": 0.0,
+      "trim_end": 5.067,
+      "duration": 5.067,
+      "offset": 47.795,
+      "words": [
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 0,
+          "text": "King",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 1,
+          "text": "Iobates",
+          "start": 0.52,
+          "end": 1.32
+        },
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 2,
+          "text": "thought",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 3,
+          "text": "Bellerophon",
+          "start": 2.08,
+          "end": 2.96
+        },
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 4,
+          "text": "would",
+          "start": 2.96,
+          "end": 3.22
+        },
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 5,
+          "text": "never",
+          "start": 3.22,
+          "end": 3.62
+        },
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 6,
+          "text": "come",
+          "start": 3.62,
+          "end": 3.92
+        },
+        {
+          "scene": "s060",
+          "sentence": "",
+          "word": 7,
+          "text": "back",
+          "start": 3.92,
+          "end": 4.3
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0014_C04_S061_STORYTELLER_03a95772843e.mp3",
+      "order": 14,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s061",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon was worried, too.",
+      "original_duration": 2.847,
+      "trim_start": 0.0,
+      "trim_end": 2.847,
+      "duration": 2.847,
+      "offset": 52.862,
+      "words": [
+        {
+          "scene": "s061",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.02
+        },
+        {
+          "scene": "s061",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.02,
+          "end": 1.28
+        },
+        {
+          "scene": "s061",
+          "sentence": "",
+          "word": 2,
+          "text": "worried",
+          "start": 1.28,
+          "end": 1.7
+        },
+        {
+          "scene": "s061",
+          "sentence": "",
+          "word": 3,
+          "text": "too",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0015_C04_S062_STORYTELLER_7a1a43731fae.mp3",
+      "order": 15,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s062",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“How can I fight such a big monster?”",
+      "original_duration": 3.683,
+      "trim_start": 0.0,
+      "trim_end": 3.683,
+      "duration": 3.683,
+      "offset": 55.709,
+      "words": [
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 0,
+          "text": "How",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.56,
+          "end": 0.76
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 2,
+          "text": "I",
+          "start": 0.76,
+          "end": 0.94
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 3,
+          "text": "fight",
+          "start": 0.94,
+          "end": 1.38
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 4,
+          "text": "such",
+          "start": 1.38,
+          "end": 1.74
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 1.74,
+          "end": 1.9
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 6,
+          "text": "big",
+          "start": 1.9,
+          "end": 2.4
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 7,
+          "text": "monster",
+          "start": 2.4,
+          "end": 2.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0016_C04_S062_STORYTELLER_f7e16458587b.mp3",
+      "order": 16,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s062",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "he thought.",
+      "original_duration": 1.384,
+      "trim_start": 0.0,
+      "trim_end": 1.384,
+      "duration": 1.384,
+      "offset": 59.392,
+      "words": [
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "scene": "s062",
+          "sentence": "",
+          "word": 1,
+          "text": "thought",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0017_C04_S063_STORYTELLER_6dcfc13bf677.mp3",
+      "order": 17,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s063",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He knew he could not do it alone.",
+      "original_duration": 3.03,
+      "trim_start": 0.0,
+      "trim_end": 3.03,
+      "duration": 3.03,
+      "offset": 60.775,
+      "words": [
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 1,
+          "text": "knew",
+          "start": 0.46,
+          "end": 0.84
+        },
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 2,
+          "text": "he",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 3,
+          "text": "could",
+          "start": 1.06,
+          "end": 1.22
+        },
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 4,
+          "text": "not",
+          "start": 1.22,
+          "end": 1.42
+        },
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 5,
+          "text": "do",
+          "start": 1.42,
+          "end": 1.68
+        },
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 6,
+          "text": "it",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "scene": "s063",
+          "sentence": "",
+          "word": 7,
+          "text": "alone",
+          "start": 1.82,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0018_C04_S064_STORYTELLER_da8c116a99a7.mp3",
+      "order": 18,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s064",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He needed help.",
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 63.805,
+      "words": [
+        {
+          "scene": "s064",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s064",
+          "sentence": "",
+          "word": 1,
+          "text": "needed",
+          "start": 0.4,
+          "end": 0.86
+        },
+        {
+          "scene": "s064",
+          "sentence": "",
+          "word": 2,
+          "text": "help",
+          "start": 0.86,
+          "end": 1.52
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch04/clips/BEL_STORY_C04_V01_0019_C04_S065_STORYTELLER_e2348c11c35f.mp3",
+      "order": 19,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s065",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He needed a special friend.",
+      "original_duration": 3.265,
+      "trim_start": 0.0,
+      "trim_end": 3.265,
+      "duration": 3.265,
+      "offset": 66.181,
+      "words": [
+        {
+          "scene": "s065",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "s065",
+          "sentence": "",
+          "word": 1,
+          "text": "needed",
+          "start": 0.5,
+          "end": 0.96
+        },
+        {
+          "scene": "s065",
+          "sentence": "",
+          "word": 2,
+          "text": "a",
+          "start": 0.96,
+          "end": 1.24
+        },
+        {
+          "scene": "s065",
+          "sentence": "",
+          "word": 3,
+          "text": "special",
+          "start": 1.24,
+          "end": 1.96
+        },
+        {
+          "scene": "s065",
+          "sentence": "",
+          "word": 4,
+          "text": "friend",
+          "start": 1.96,
+          "end": 2.58
+        }
+      ]
+    }
+  ]
+}

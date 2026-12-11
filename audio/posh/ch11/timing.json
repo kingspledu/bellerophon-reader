@@ -13,7 +13,7 @@
       "order": 0,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s214",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Bellerophon was strong, brave, and smart.",
@@ -24,7 +24,7 @@
       "offset": 0.0,
       "words": [
         {
-          "scene": "",
+          "scene": "s214",
           "sentence": "",
           "word": 0,
           "text": "Bellerophon",
@@ -32,7 +32,7 @@
           "end": 1.12
         },
         {
-          "scene": "",
+          "scene": "s214",
           "sentence": "",
           "word": 1,
           "text": "was",
@@ -40,7 +40,7 @@
           "end": 1.4
         },
         {
-          "scene": "",
+          "scene": "s214",
           "sentence": "",
           "word": 2,
           "text": "strong",
@@ -48,7 +48,7 @@
           "end": 1.98
         },
         {
-          "scene": "",
+          "scene": "s214",
           "sentence": "",
           "word": 3,
           "text": "brave",
@@ -56,7 +56,7 @@
           "end": 2.88
         },
         {
-          "scene": "",
+          "scene": "s214",
           "sentence": "",
           "word": 4,
           "text": "and",
@@ -64,7 +64,7 @@
           "end": 3.48
         },
         {
-          "scene": "",
+          "scene": "s214",
           "sentence": "",
           "word": 5,
           "text": "smart",
@@ -78,7 +78,7 @@
       "order": 1,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s215",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He did many great things.",
@@ -89,7 +89,7 @@
       "offset": 4.91,
       "words": [
         {
-          "scene": "",
+          "scene": "s215",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -97,7 +97,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s215",
           "sentence": "",
           "word": 1,
           "text": "did",
@@ -105,7 +105,7 @@
           "end": 0.68
         },
         {
-          "scene": "",
+          "scene": "s215",
           "sentence": "",
           "word": 2,
           "text": "many",
@@ -113,7 +113,7 @@
           "end": 1.06
         },
         {
-          "scene": "",
+          "scene": "s215",
           "sentence": "",
           "word": 3,
           "text": "great",
@@ -121,7 +121,7 @@
           "end": 1.46
         },
         {
-          "scene": "",
+          "scene": "s215",
           "sentence": "",
           "word": 4,
           "text": "things",
@@ -135,7 +135,7 @@
       "order": 2,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s216",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He helped people and fought a terrible monster.",
@@ -146,7 +146,7 @@
       "offset": 7.731,
       "words": [
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -154,7 +154,7 @@
           "end": 0.3
         },
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 1,
           "text": "helped",
@@ -162,7 +162,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 2,
           "text": "people",
@@ -170,7 +170,7 @@
           "end": 1.12
         },
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 3,
           "text": "and",
@@ -178,7 +178,7 @@
           "end": 1.38
         },
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 4,
           "text": "fought",
@@ -186,7 +186,7 @@
           "end": 1.74
         },
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 5,
           "text": "a",
@@ -194,7 +194,7 @@
           "end": 2.0
         },
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 6,
           "text": "terrible",
@@ -202,7 +202,7 @@
           "end": 2.52
         },
         {
-          "scene": "",
+          "scene": "s216",
           "sentence": "",
           "word": 7,
           "text": "monster",
@@ -216,7 +216,7 @@
       "order": 3,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s217",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "But he made one big mistake.",
@@ -227,7 +227,7 @@
       "offset": 11.544,
       "words": [
         {
-          "scene": "",
+          "scene": "s217",
           "sentence": "",
           "word": 0,
           "text": "But",
@@ -235,7 +235,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s217",
           "sentence": "",
           "word": 1,
           "text": "he",
@@ -243,7 +243,7 @@
           "end": 0.7
         },
         {
-          "scene": "",
+          "scene": "s217",
           "sentence": "",
           "word": 2,
           "text": "made",
@@ -251,7 +251,7 @@
           "end": 0.98
         },
         {
-          "scene": "",
+          "scene": "s217",
           "sentence": "",
           "word": 3,
           "text": "one",
@@ -259,7 +259,7 @@
           "end": 1.5
         },
         {
-          "scene": "",
+          "scene": "s217",
           "sentence": "",
           "word": 4,
           "text": "big",
@@ -267,7 +267,7 @@
           "end": 2.04
         },
         {
-          "scene": "",
+          "scene": "s217",
           "sentence": "",
           "word": 5,
           "text": "mistake",
@@ -281,7 +281,7 @@
       "order": 4,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s218",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He forgot about the people and friends who helped him.",
@@ -292,7 +292,7 @@
       "offset": 14.913,
       "words": [
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -300,7 +300,7 @@
           "end": 0.36
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 1,
           "text": "forgot",
@@ -308,7 +308,7 @@
           "end": 0.76
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 2,
           "text": "about",
@@ -316,7 +316,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 3,
           "text": "the",
@@ -324,7 +324,7 @@
           "end": 1.34
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 4,
           "text": "people",
@@ -332,7 +332,7 @@
           "end": 1.68
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 5,
           "text": "and",
@@ -340,7 +340,7 @@
           "end": 1.9
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 6,
           "text": "friends",
@@ -348,7 +348,7 @@
           "end": 2.3
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 7,
           "text": "who",
@@ -356,7 +356,7 @@
           "end": 2.64
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 8,
           "text": "helped",
@@ -364,7 +364,7 @@
           "end": 2.98
         },
         {
-          "scene": "",
+          "scene": "s218",
           "sentence": "",
           "word": 9,
           "text": "him",
@@ -378,7 +378,7 @@
       "order": 5,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s219",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Athena gave him the golden bridle.",
@@ -389,7 +389,7 @@
       "offset": 18.883,
       "words": [
         {
-          "scene": "",
+          "scene": "s219",
           "sentence": "",
           "word": 0,
           "text": "Athena",
@@ -397,7 +397,7 @@
           "end": 0.76
         },
         {
-          "scene": "",
+          "scene": "s219",
           "sentence": "",
           "word": 1,
           "text": "gave",
@@ -405,7 +405,7 @@
           "end": 1.1
         },
         {
-          "scene": "",
+          "scene": "s219",
           "sentence": "",
           "word": 2,
           "text": "him",
@@ -413,7 +413,7 @@
           "end": 1.46
         },
         {
-          "scene": "",
+          "scene": "s219",
           "sentence": "",
           "word": 3,
           "text": "the",
@@ -421,7 +421,7 @@
           "end": 1.62
         },
         {
-          "scene": "",
+          "scene": "s219",
           "sentence": "",
           "word": 4,
           "text": "golden",
@@ -429,7 +429,7 @@
           "end": 2.14
         },
         {
-          "scene": "",
+          "scene": "s219",
           "sentence": "",
           "word": 5,
           "text": "bridle",
@@ -443,7 +443,7 @@
       "order": 6,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s220",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Pegasus helped him fight the Chimera.",
@@ -454,7 +454,7 @@
       "offset": 22.592,
       "words": [
         {
-          "scene": "",
+          "scene": "s220",
           "sentence": "",
           "word": 0,
           "text": "Pegasus",
@@ -462,7 +462,7 @@
           "end": 0.92
         },
         {
-          "scene": "",
+          "scene": "s220",
           "sentence": "",
           "word": 1,
           "text": "helped",
@@ -470,7 +470,7 @@
           "end": 1.34
         },
         {
-          "scene": "",
+          "scene": "s220",
           "sentence": "",
           "word": 2,
           "text": "him",
@@ -478,7 +478,7 @@
           "end": 1.62
         },
         {
-          "scene": "",
+          "scene": "s220",
           "sentence": "",
           "word": 3,
           "text": "fight",
@@ -486,7 +486,7 @@
           "end": 1.96
         },
         {
-          "scene": "",
+          "scene": "s220",
           "sentence": "",
           "word": 4,
           "text": "the",
@@ -494,7 +494,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s220",
           "sentence": "",
           "word": 5,
           "text": "Chimera",
@@ -508,7 +508,7 @@
       "order": 7,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s221",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Bellerophon could not have done everything alone.",
@@ -519,7 +519,7 @@
       "offset": 26.301,
       "words": [
         {
-          "scene": "",
+          "scene": "s221",
           "sentence": "",
           "word": 0,
           "text": "Bellerophon",
@@ -527,7 +527,7 @@
           "end": 1.12
         },
         {
-          "scene": "",
+          "scene": "s221",
           "sentence": "",
           "word": 1,
           "text": "could",
@@ -535,7 +535,7 @@
           "end": 1.56
         },
         {
-          "scene": "",
+          "scene": "s221",
           "sentence": "",
           "word": 2,
           "text": "not",
@@ -543,7 +543,7 @@
           "end": 1.94
         },
         {
-          "scene": "",
+          "scene": "s221",
           "sentence": "",
           "word": 3,
           "text": "have",
@@ -551,7 +551,7 @@
           "end": 2.18
         },
         {
-          "scene": "",
+          "scene": "s221",
           "sentence": "",
           "word": 4,
           "text": "done",
@@ -559,7 +559,7 @@
           "end": 2.38
         },
         {
-          "scene": "",
+          "scene": "s221",
           "sentence": "",
           "word": 5,
           "text": "everything",
@@ -567,7 +567,7 @@
           "end": 3.22
         },
         {
-          "scene": "",
+          "scene": "s221",
           "sentence": "",
           "word": 6,
           "text": "alone",
@@ -581,7 +581,7 @@
       "order": 8,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s222",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Sometimes, we can be a little like Bellerophon.",
@@ -592,7 +592,7 @@
       "offset": 31.002,
       "words": [
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 0,
           "text": "Sometimes",
@@ -600,7 +600,7 @@
           "end": 0.82
         },
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 1,
           "text": "we",
@@ -608,7 +608,7 @@
           "end": 1.44
         },
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 2,
           "text": "can",
@@ -616,7 +616,7 @@
           "end": 1.64
         },
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 3,
           "text": "be",
@@ -624,7 +624,7 @@
           "end": 1.84
         },
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 4,
           "text": "a",
@@ -632,7 +632,7 @@
           "end": 1.98
         },
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 5,
           "text": "little",
@@ -640,7 +640,7 @@
           "end": 2.24
         },
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 6,
           "text": "like",
@@ -648,7 +648,7 @@
           "end": 2.62
         },
         {
-          "scene": "",
+          "scene": "s222",
           "sentence": "",
           "word": 7,
           "text": "Bellerophon",
@@ -662,7 +662,7 @@
       "order": 9,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s223",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Maybe you win a race.",
@@ -673,7 +673,7 @@
       "offset": 35.181,
       "words": [
         {
-          "scene": "",
+          "scene": "s223",
           "sentence": "",
           "word": 0,
           "text": "Maybe",
@@ -681,7 +681,7 @@
           "end": 0.56
         },
         {
-          "scene": "",
+          "scene": "s223",
           "sentence": "",
           "word": 1,
           "text": "you",
@@ -689,7 +689,7 @@
           "end": 0.84
         },
         {
-          "scene": "",
+          "scene": "s223",
           "sentence": "",
           "word": 2,
           "text": "win",
@@ -697,7 +697,7 @@
           "end": 1.08
         },
         {
-          "scene": "",
+          "scene": "s223",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -705,7 +705,7 @@
           "end": 1.22
         },
         {
-          "scene": "",
+          "scene": "s223",
           "sentence": "",
           "word": 4,
           "text": "race",
@@ -719,7 +719,7 @@
       "order": 10,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s224",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Maybe you get a good grade at school.",
@@ -730,7 +730,7 @@
       "offset": 37.688,
       "words": [
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 0,
           "text": "Maybe",
@@ -738,7 +738,7 @@
           "end": 0.64
         },
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 1,
           "text": "you",
@@ -746,7 +746,7 @@
           "end": 1.04
         },
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 2,
           "text": "get",
@@ -754,7 +754,7 @@
           "end": 1.24
         },
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -762,7 +762,7 @@
           "end": 1.4
         },
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 4,
           "text": "good",
@@ -770,7 +770,7 @@
           "end": 1.68
         },
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 5,
           "text": "grade",
@@ -778,7 +778,7 @@
           "end": 2.12
         },
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 6,
           "text": "at",
@@ -786,7 +786,7 @@
           "end": 2.36
         },
         {
-          "scene": "",
+          "scene": "s224",
           "sentence": "",
           "word": 7,
           "text": "school",
@@ -800,7 +800,7 @@
       "order": 11,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s225",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Maybe you learn to swim, ride a bike, or play a new game.",
@@ -811,7 +811,7 @@
       "offset": 41.344,
       "words": [
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 0,
           "text": "Maybe",
@@ -819,7 +819,7 @@
           "end": 0.56
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 1,
           "text": "you",
@@ -827,7 +827,7 @@
           "end": 0.94
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 2,
           "text": "learn",
@@ -835,7 +835,7 @@
           "end": 1.3
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 3,
           "text": "to",
@@ -843,7 +843,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 4,
           "text": "swim",
@@ -851,7 +851,7 @@
           "end": 1.86
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 5,
           "text": "ride",
@@ -859,7 +859,7 @@
           "end": 2.84
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 6,
           "text": "a",
@@ -867,7 +867,7 @@
           "end": 3.02
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 7,
           "text": "bike",
@@ -875,7 +875,7 @@
           "end": 3.32
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 8,
           "text": "or",
@@ -883,7 +883,7 @@
           "end": 4.06
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 9,
           "text": "play",
@@ -891,7 +891,7 @@
           "end": 4.4
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 10,
           "text": "a",
@@ -899,7 +899,7 @@
           "end": 4.56
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 11,
           "text": "new",
@@ -907,7 +907,7 @@
           "end": 4.74
         },
         {
-          "scene": "",
+          "scene": "s225",
           "sentence": "",
           "word": 12,
           "text": "game",
@@ -921,7 +921,7 @@
       "order": 12,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s226",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "You feel happy and proud.",
@@ -932,7 +932,7 @@
       "offset": 47.273,
       "words": [
         {
-          "scene": "",
+          "scene": "s226",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -940,7 +940,7 @@
           "end": 0.34
         },
         {
-          "scene": "",
+          "scene": "s226",
           "sentence": "",
           "word": 1,
           "text": "feel",
@@ -948,7 +948,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s226",
           "sentence": "",
           "word": 2,
           "text": "happy",
@@ -956,7 +956,7 @@
           "end": 1.14
         },
         {
-          "scene": "",
+          "scene": "s226",
           "sentence": "",
           "word": 3,
           "text": "and",
@@ -964,7 +964,7 @@
           "end": 1.46
         },
         {
-          "scene": "",
+          "scene": "s226",
           "sentence": "",
           "word": 4,
           "text": "proud",
@@ -978,7 +978,7 @@
       "order": 13,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s227",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“Look at me!",
@@ -989,7 +989,7 @@
       "offset": 50.225,
       "words": [
         {
-          "scene": "",
+          "scene": "s227",
           "sentence": "",
           "word": 0,
           "text": "Look",
@@ -997,7 +997,7 @@
           "end": 0.68
         },
         {
-          "scene": "",
+          "scene": "s227",
           "sentence": "",
           "word": 1,
           "text": "at",
@@ -1005,7 +1005,7 @@
           "end": 1.02
         },
         {
-          "scene": "",
+          "scene": "s227",
           "sentence": "",
           "word": 2,
           "text": "me",
@@ -1019,7 +1019,7 @@
       "order": 14,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s228",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "I did it!”",
@@ -1030,7 +1030,7 @@
       "offset": 52.601,
       "words": [
         {
-          "scene": "",
+          "scene": "s228",
           "sentence": "",
           "word": 0,
           "text": "I",
@@ -1038,7 +1038,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s228",
           "sentence": "",
           "word": 1,
           "text": "did",
@@ -1046,7 +1046,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s228",
           "sentence": "",
           "word": 2,
           "text": "it",
@@ -1060,7 +1060,7 @@
       "order": 15,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s228",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "you say.",
@@ -1071,7 +1071,7 @@
       "offset": 54.586,
       "words": [
         {
-          "scene": "",
+          "scene": "s228",
           "sentence": "",
           "word": 0,
           "text": "you",
@@ -1079,7 +1079,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s228",
           "sentence": "",
           "word": 1,
           "text": "say",
@@ -1093,7 +1093,7 @@
       "order": 16,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s229",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "And that is OK!",
@@ -1104,7 +1104,7 @@
       "offset": 56.257,
       "words": [
         {
-          "scene": "",
+          "scene": "s229",
           "sentence": "",
           "word": 0,
           "text": "And",
@@ -1112,7 +1112,7 @@
           "end": 0.48
         },
         {
-          "scene": "",
+          "scene": "s229",
           "sentence": "",
           "word": 1,
           "text": "that",
@@ -1120,7 +1120,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s229",
           "sentence": "",
           "word": 2,
           "text": "is",
@@ -1128,7 +1128,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s229",
           "sentence": "",
           "word": 3,
           "text": "OK",
@@ -1142,7 +1142,7 @@
       "order": 17,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s230",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "It is good to be proud of yourself.",
@@ -1153,7 +1153,7 @@
       "offset": 59.077,
       "words": [
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 0,
           "text": "It",
@@ -1161,7 +1161,7 @@
           "end": 0.44
         },
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 1,
           "text": "is",
@@ -1169,7 +1169,7 @@
           "end": 0.64
         },
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 2,
           "text": "good",
@@ -1177,7 +1177,7 @@
           "end": 1.04
         },
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 3,
           "text": "to",
@@ -1185,7 +1185,7 @@
           "end": 1.42
         },
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 4,
           "text": "be",
@@ -1193,7 +1193,7 @@
           "end": 1.56
         },
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 5,
           "text": "proud",
@@ -1201,7 +1201,7 @@
           "end": 1.98
         },
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 6,
           "text": "of",
@@ -1209,7 +1209,7 @@
           "end": 2.22
         },
         {
-          "scene": "",
+          "scene": "s230",
           "sentence": "",
           "word": 7,
           "text": "yourself",
@@ -1223,7 +1223,7 @@
       "order": 18,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s231",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "But think about the people who helped you.",
@@ -1234,7 +1234,7 @@
       "offset": 62.708,
       "words": [
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 0,
           "text": "But",
@@ -1242,7 +1242,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 1,
           "text": "think",
@@ -1250,7 +1250,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 2,
           "text": "about",
@@ -1258,7 +1258,7 @@
           "end": 1.22
         },
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 3,
           "text": "the",
@@ -1266,7 +1266,7 @@
           "end": 1.46
         },
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 4,
           "text": "people",
@@ -1274,7 +1274,7 @@
           "end": 1.82
         },
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 5,
           "text": "who",
@@ -1282,7 +1282,7 @@
           "end": 2.14
         },
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 6,
           "text": "helped",
@@ -1290,7 +1290,7 @@
           "end": 2.52
         },
         {
-          "scene": "",
+          "scene": "s231",
           "sentence": "",
           "word": 7,
           "text": "you",
@@ -1304,7 +1304,7 @@
       "order": 19,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s232",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Did your mom or dad help you?",
@@ -1315,7 +1315,7 @@
       "offset": 66.364,
       "words": [
         {
-          "scene": "",
+          "scene": "s232",
           "sentence": "",
           "word": 0,
           "text": "Did",
@@ -1323,7 +1323,7 @@
           "end": 0.36
         },
         {
-          "scene": "",
+          "scene": "s232",
           "sentence": "",
           "word": 1,
           "text": "your",
@@ -1331,7 +1331,7 @@
           "end": 0.54
         },
         {
-          "scene": "",
+          "scene": "s232",
           "sentence": "",
           "word": 2,
           "text": "mom",
@@ -1339,7 +1339,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s232",
           "sentence": "",
           "word": 3,
           "text": "or",
@@ -1347,7 +1347,7 @@
           "end": 0.9
         },
         {
-          "scene": "",
+          "scene": "s232",
           "sentence": "",
           "word": 4,
           "text": "dad",
@@ -1355,7 +1355,7 @@
           "end": 1.1
         },
         {
-          "scene": "",
+          "scene": "s232",
           "sentence": "",
           "word": 5,
           "text": "help",
@@ -1363,7 +1363,7 @@
           "end": 1.42
         },
         {
-          "scene": "",
+          "scene": "s232",
           "sentence": "",
           "word": 6,
           "text": "you",
@@ -1377,7 +1377,7 @@
       "order": 20,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s233",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Did your teacher show you what to do?",
@@ -1388,7 +1388,7 @@
       "offset": 68.95,
       "words": [
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 0,
           "text": "Did",
@@ -1396,7 +1396,7 @@
           "end": 0.54
         },
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 1,
           "text": "your",
@@ -1404,7 +1404,7 @@
           "end": 0.8
         },
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 2,
           "text": "teacher",
@@ -1412,7 +1412,7 @@
           "end": 1.4
         },
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 3,
           "text": "show",
@@ -1420,7 +1420,7 @@
           "end": 1.78
         },
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 4,
           "text": "you",
@@ -1428,7 +1428,7 @@
           "end": 2.0
         },
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 5,
           "text": "what",
@@ -1436,7 +1436,7 @@
           "end": 2.2
         },
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 6,
           "text": "to",
@@ -1444,7 +1444,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s233",
           "sentence": "",
           "word": 7,
           "text": "do",
@@ -1458,7 +1458,7 @@
       "order": 21,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s234",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Did a friend tell you not to give up?",
@@ -1469,7 +1469,7 @@
       "offset": 72.58,
       "words": [
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 0,
           "text": "Did",
@@ -1477,7 +1477,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 1,
           "text": "a",
@@ -1485,7 +1485,7 @@
           "end": 0.52
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 2,
           "text": "friend",
@@ -1493,7 +1493,7 @@
           "end": 0.84
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 3,
           "text": "tell",
@@ -1501,7 +1501,7 @@
           "end": 1.4
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 4,
           "text": "you",
@@ -1509,7 +1509,7 @@
           "end": 1.54
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 5,
           "text": "not",
@@ -1517,7 +1517,7 @@
           "end": 1.76
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 6,
           "text": "to",
@@ -1525,7 +1525,7 @@
           "end": 2.0
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 7,
           "text": "give",
@@ -1533,7 +1533,7 @@
           "end": 2.1
         },
         {
-          "scene": "",
+          "scene": "s234",
           "sentence": "",
           "word": 8,
           "text": "up",
@@ -1547,7 +1547,7 @@
       "order": 22,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s235",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Remember to say thank you.",
@@ -1558,7 +1558,7 @@
       "offset": 75.766,
       "words": [
         {
-          "scene": "",
+          "scene": "s235",
           "sentence": "",
           "word": 0,
           "text": "Remember",
@@ -1566,7 +1566,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s235",
           "sentence": "",
           "word": 1,
           "text": "to",
@@ -1574,7 +1574,7 @@
           "end": 0.98
         },
         {
-          "scene": "",
+          "scene": "s235",
           "sentence": "",
           "word": 2,
           "text": "say",
@@ -1582,7 +1582,7 @@
           "end": 1.24
         },
         {
-          "scene": "",
+          "scene": "s235",
           "sentence": "",
           "word": 3,
           "text": "thank",
@@ -1590,7 +1590,7 @@
           "end": 1.6
         },
         {
-          "scene": "",
+          "scene": "s235",
           "sentence": "",
           "word": 4,
           "text": "you",
@@ -1604,7 +1604,7 @@
       "order": 23,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s236",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "You do not have to be better than everyone else.",
@@ -1615,7 +1615,7 @@
       "offset": 78.456,
       "words": [
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -1623,7 +1623,7 @@
           "end": 0.42
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 1,
           "text": "do",
@@ -1631,7 +1631,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 2,
           "text": "not",
@@ -1639,7 +1639,7 @@
           "end": 0.84
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 3,
           "text": "have",
@@ -1647,7 +1647,7 @@
           "end": 1.12
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 4,
           "text": "to",
@@ -1655,7 +1655,7 @@
           "end": 1.28
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 5,
           "text": "be",
@@ -1663,7 +1663,7 @@
           "end": 1.4
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 6,
           "text": "better",
@@ -1671,7 +1671,7 @@
           "end": 1.88
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 7,
           "text": "than",
@@ -1679,7 +1679,7 @@
           "end": 2.36
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 8,
           "text": "everyone",
@@ -1687,7 +1687,7 @@
           "end": 3.06
         },
         {
-          "scene": "",
+          "scene": "s236",
           "sentence": "",
           "word": 9,
           "text": "else",
@@ -1701,7 +1701,7 @@
       "order": 24,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s237",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "You can be good at something and still be kind to others.",
@@ -1712,7 +1712,7 @@
       "offset": 82.713,
       "words": [
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -1720,7 +1720,7 @@
           "end": 0.34
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 1,
           "text": "can",
@@ -1728,7 +1728,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 2,
           "text": "be",
@@ -1736,7 +1736,7 @@
           "end": 1.22
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 3,
           "text": "good",
@@ -1744,7 +1744,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 4,
           "text": "at",
@@ -1752,7 +1752,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 5,
           "text": "something",
@@ -1760,7 +1760,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 6,
           "text": "and",
@@ -1768,7 +1768,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 7,
           "text": "still",
@@ -1776,7 +1776,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 8,
           "text": "be",
@@ -1784,7 +1784,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 9,
           "text": "kind",
@@ -1792,7 +1792,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 10,
           "text": "to",
@@ -1800,7 +1800,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s237",
           "sentence": "",
           "word": 11,
           "text": "others",
@@ -1814,7 +1814,7 @@
       "order": 25,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s238",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "You can be strong and still ask for help.",
@@ -1825,7 +1825,7 @@
       "offset": 86.135,
       "words": [
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -1833,7 +1833,7 @@
           "end": 0.5
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 1,
           "text": "can",
@@ -1841,7 +1841,7 @@
           "end": 0.68
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 2,
           "text": "be",
@@ -1849,7 +1849,7 @@
           "end": 0.86
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 3,
           "text": "strong",
@@ -1857,7 +1857,7 @@
           "end": 1.34
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 4,
           "text": "and",
@@ -1865,7 +1865,7 @@
           "end": 2.1
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 5,
           "text": "still",
@@ -1873,7 +1873,7 @@
           "end": 2.48
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 6,
           "text": "ask",
@@ -1881,7 +1881,7 @@
           "end": 3.12
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 7,
           "text": "for",
@@ -1889,7 +1889,7 @@
           "end": 3.38
         },
         {
-          "scene": "",
+          "scene": "s238",
           "sentence": "",
           "word": 8,
           "text": "help",
@@ -1903,7 +1903,7 @@
       "order": 26,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s239",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "You can be a winner and still be a good friend.",
@@ -1914,7 +1914,7 @@
       "offset": 90.862,
       "words": [
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -1922,7 +1922,7 @@
           "end": 0.36
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 1,
           "text": "can",
@@ -1930,7 +1930,7 @@
           "end": 0.52
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 2,
           "text": "be",
@@ -1938,7 +1938,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -1946,7 +1946,7 @@
           "end": 1.0
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 4,
           "text": "winner",
@@ -1954,7 +1954,7 @@
           "end": 1.36
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 5,
           "text": "and",
@@ -1962,7 +1962,7 @@
           "end": 2.04
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 6,
           "text": "still",
@@ -1970,7 +1970,7 @@
           "end": 2.44
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 7,
           "text": "be",
@@ -1978,7 +1978,7 @@
           "end": 2.8
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 8,
           "text": "a",
@@ -1986,7 +1986,7 @@
           "end": 3.1
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 9,
           "text": "good",
@@ -1994,7 +1994,7 @@
           "end": 3.28
         },
         {
-          "scene": "",
+          "scene": "s239",
           "sentence": "",
           "word": 10,
           "text": "friend",
@@ -2008,7 +2008,7 @@
       "order": 27,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s240",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "A true hero does not say, “I am better than you.”",
@@ -2019,7 +2019,7 @@
       "offset": 95.485,
       "words": [
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 0,
           "text": "A",
@@ -2027,7 +2027,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 1,
           "text": "true",
@@ -2035,7 +2035,7 @@
           "end": 0.76
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 2,
           "text": "hero",
@@ -2043,7 +2043,7 @@
           "end": 1.3
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 3,
           "text": "does",
@@ -2051,7 +2051,7 @@
           "end": 1.62
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 4,
           "text": "not",
@@ -2059,7 +2059,7 @@
           "end": 1.9
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 5,
           "text": "say",
@@ -2067,7 +2067,7 @@
           "end": 2.28
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 6,
           "text": "I",
@@ -2075,7 +2075,7 @@
           "end": 3.02
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 7,
           "text": "am",
@@ -2083,7 +2083,7 @@
           "end": 3.24
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 8,
           "text": "better",
@@ -2091,7 +2091,7 @@
           "end": 3.7
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 9,
           "text": "than",
@@ -2099,7 +2099,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s240",
           "sentence": "",
           "word": 10,
           "text": "you",
@@ -2113,7 +2113,7 @@
       "order": 28,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s241",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "A true hero says, “Let's help each other.”",
@@ -2124,7 +2124,7 @@
       "offset": 100.631,
       "words": [
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 0,
           "text": "A",
@@ -2132,7 +2132,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 1,
           "text": "true",
@@ -2140,7 +2140,7 @@
           "end": 0.8
         },
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 2,
           "text": "hero",
@@ -2148,7 +2148,7 @@
           "end": 1.32
         },
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 3,
           "text": "says",
@@ -2156,7 +2156,7 @@
           "end": 1.82
         },
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 4,
           "text": "Let's",
@@ -2164,7 +2164,7 @@
           "end": 2.88
         },
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 5,
           "text": "help",
@@ -2172,7 +2172,7 @@
           "end": 3.14
         },
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 6,
           "text": "each",
@@ -2180,7 +2180,7 @@
           "end": 3.46
         },
         {
-          "scene": "",
+          "scene": "s241",
           "sentence": "",
           "word": 7,
           "text": "other",
@@ -2194,7 +2194,7 @@
       "order": 29,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s242",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Be brave.",
@@ -2205,7 +2205,7 @@
       "offset": 105.019,
       "words": [
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 0,
           "text": "Be",
@@ -2213,7 +2213,7 @@
           "end": 0.68
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 1,
           "text": "brave",
@@ -2227,7 +2227,7 @@
       "order": 30,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s242",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Be kind.",
@@ -2238,7 +2238,7 @@
       "offset": 107.474,
       "words": [
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 0,
           "text": "Be",
@@ -2246,7 +2246,7 @@
           "end": 0.38
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 1,
           "text": "kind",
@@ -2260,7 +2260,7 @@
       "order": 31,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s242",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Believe in yourself.",
@@ -2271,7 +2271,7 @@
       "offset": 109.223,
       "words": [
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 0,
           "text": "Believe",
@@ -2279,7 +2279,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 1,
           "text": "in",
@@ -2287,7 +2287,7 @@
           "end": 1.18
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 2,
           "text": "yourself",
@@ -2301,7 +2301,7 @@
       "order": 32,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s242",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Be thankful.",
@@ -2312,7 +2312,7 @@
       "offset": 111.913,
       "words": [
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 0,
           "text": "Be",
@@ -2320,7 +2320,7 @@
           "end": 0.44
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 1,
           "text": "thankful",
@@ -2334,7 +2334,7 @@
       "order": 33,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s242",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "And never be too proud.",
@@ -2345,7 +2345,7 @@
       "offset": 114.054,
       "words": [
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 0,
           "text": "And",
@@ -2353,7 +2353,7 @@
           "end": 0.48
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 1,
           "text": "never",
@@ -2361,7 +2361,7 @@
           "end": 0.9
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 2,
           "text": "be",
@@ -2369,7 +2369,7 @@
           "end": 1.14
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 3,
           "text": "too",
@@ -2377,7 +2377,7 @@
           "end": 1.52
         },
         {
-          "scene": "",
+          "scene": "s242",
           "sentence": "",
           "word": 4,
           "text": "proud",
@@ -2391,7 +2391,7 @@
       "order": 34,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s243",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "You don't need wings to be a hero.",
@@ -2402,7 +2402,7 @@
       "offset": 116.901,
       "words": [
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -2410,7 +2410,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 1,
           "text": "don't",
@@ -2418,7 +2418,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 2,
           "text": "need",
@@ -2426,7 +2426,7 @@
           "end": 0.92
         },
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 3,
           "text": "wings",
@@ -2434,7 +2434,7 @@
           "end": 1.18
         },
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 4,
           "text": "to",
@@ -2442,7 +2442,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 5,
           "text": "be",
@@ -2450,7 +2450,7 @@
           "end": 1.7
         },
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 6,
           "text": "a",
@@ -2458,7 +2458,7 @@
           "end": 1.82
         },
         {
-          "scene": "",
+          "scene": "s243",
           "sentence": "",
           "word": 7,
           "text": "hero",
@@ -2472,7 +2472,7 @@
       "order": 35,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s244",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "You just need a brave and kind heart.",
@@ -2483,7 +2483,7 @@
       "offset": 119.957,
       "words": [
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 0,
           "text": "You",
@@ -2491,7 +2491,7 @@
           "end": 0.44
         },
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 1,
           "text": "just",
@@ -2499,7 +2499,7 @@
           "end": 0.74
         },
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 2,
           "text": "need",
@@ -2507,7 +2507,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 3,
           "text": "a",
@@ -2515,7 +2515,7 @@
           "end": 1.48
         },
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 4,
           "text": "brave",
@@ -2523,7 +2523,7 @@
           "end": 1.88
         },
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 5,
           "text": "and",
@@ -2531,7 +2531,7 @@
           "end": 2.32
         },
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 6,
           "text": "kind",
@@ -2539,7 +2539,7 @@
           "end": 2.78
         },
         {
-          "scene": "",
+          "scene": "s244",
           "sentence": "",
           "word": 7,
           "text": "heart",

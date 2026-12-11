@@ -13,7 +13,7 @@
       "order": 0,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s186",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Zeus sent a little fly to bite Pegasus.",
@@ -24,7 +24,7 @@
       "offset": 0.0,
       "words": [
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 0,
           "text": "Zeus",
@@ -32,7 +32,7 @@
           "end": 0.76
         },
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 1,
           "text": "sent",
@@ -40,7 +40,7 @@
           "end": 1.26
         },
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 2,
           "text": "a",
@@ -48,7 +48,7 @@
           "end": 1.4
         },
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 3,
           "text": "little",
@@ -56,7 +56,7 @@
           "end": 1.62
         },
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 4,
           "text": "fly",
@@ -64,7 +64,7 @@
           "end": 2.04
         },
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 5,
           "text": "to",
@@ -72,7 +72,7 @@
           "end": 2.4
         },
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 6,
           "text": "bite",
@@ -80,7 +80,7 @@
           "end": 2.82
         },
         {
-          "scene": "",
+          "scene": "s186",
           "sentence": "",
           "word": 7,
           "text": "Pegasus",
@@ -94,7 +94,7 @@
       "order": 1,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s187",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "The little fly found Pegasus high in the sky.",
@@ -105,7 +105,7 @@
       "offset": 4.101,
       "words": [
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 0,
           "text": "The",
@@ -113,7 +113,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 1,
           "text": "little",
@@ -121,7 +121,7 @@
           "end": 0.66
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 2,
           "text": "fly",
@@ -129,7 +129,7 @@
           "end": 1.04
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 3,
           "text": "found",
@@ -137,7 +137,7 @@
           "end": 1.64
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 4,
           "text": "Pegasus",
@@ -145,7 +145,7 @@
           "end": 2.3
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 5,
           "text": "high",
@@ -153,7 +153,7 @@
           "end": 2.64
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 6,
           "text": "in",
@@ -161,7 +161,7 @@
           "end": 2.94
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 7,
           "text": "the",
@@ -169,7 +169,7 @@
           "end": 3.02
         },
         {
-          "scene": "",
+          "scene": "s187",
           "sentence": "",
           "word": 8,
           "text": "sky",
@@ -183,7 +183,7 @@
       "order": 2,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s188",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "BITE!",
@@ -194,7 +194,7 @@
       "offset": 8.41,
       "words": [
         {
-          "scene": "",
+          "scene": "s188",
           "sentence": "",
           "word": 0,
           "text": "BITE",
@@ -208,7 +208,7 @@
       "order": 3,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s189",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Pegasus felt a sharp pain.",
@@ -219,7 +219,7 @@
       "offset": 10.186,
       "words": [
         {
-          "scene": "",
+          "scene": "s189",
           "sentence": "",
           "word": 0,
           "text": "Pegasus",
@@ -227,7 +227,7 @@
           "end": 0.94
         },
         {
-          "scene": "",
+          "scene": "s189",
           "sentence": "",
           "word": 1,
           "text": "felt",
@@ -235,7 +235,7 @@
           "end": 1.2
         },
         {
-          "scene": "",
+          "scene": "s189",
           "sentence": "",
           "word": 2,
           "text": "a",
@@ -243,7 +243,7 @@
           "end": 1.48
         },
         {
-          "scene": "",
+          "scene": "s189",
           "sentence": "",
           "word": 3,
           "text": "sharp",
@@ -251,7 +251,7 @@
           "end": 1.84
         },
         {
-          "scene": "",
+          "scene": "s189",
           "sentence": "",
           "word": 4,
           "text": "pain",
@@ -265,7 +265,7 @@
       "order": 4,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s190",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He jumped and moved his wings.",
@@ -276,7 +276,7 @@
       "offset": 13.398,
       "words": [
         {
-          "scene": "",
+          "scene": "s190",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -284,7 +284,7 @@
           "end": 0.3
         },
         {
-          "scene": "",
+          "scene": "s190",
           "sentence": "",
           "word": 1,
           "text": "jumped",
@@ -292,7 +292,7 @@
           "end": 0.78
         },
         {
-          "scene": "",
+          "scene": "s190",
           "sentence": "",
           "word": 2,
           "text": "and",
@@ -300,7 +300,7 @@
           "end": 1.32
         },
         {
-          "scene": "",
+          "scene": "s190",
           "sentence": "",
           "word": 3,
           "text": "moved",
@@ -308,7 +308,7 @@
           "end": 1.66
         },
         {
-          "scene": "",
+          "scene": "s190",
           "sentence": "",
           "word": 4,
           "text": "his",
@@ -316,7 +316,7 @@
           "end": 2.3
         },
         {
-          "scene": "",
+          "scene": "s190",
           "sentence": "",
           "word": 5,
           "text": "wings",
@@ -330,7 +330,7 @@
       "order": 5,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s191",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Bellerophon tried to hold on.",
@@ -341,7 +341,7 @@
       "offset": 17.42,
       "words": [
         {
-          "scene": "",
+          "scene": "s191",
           "sentence": "",
           "word": 0,
           "text": "Bellerophon",
@@ -349,7 +349,7 @@
           "end": 1.2
         },
         {
-          "scene": "",
+          "scene": "s191",
           "sentence": "",
           "word": 1,
           "text": "tried",
@@ -357,7 +357,7 @@
           "end": 1.68
         },
         {
-          "scene": "",
+          "scene": "s191",
           "sentence": "",
           "word": 2,
           "text": "to",
@@ -365,7 +365,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s191",
           "sentence": "",
           "word": 3,
           "text": "hold",
@@ -373,7 +373,7 @@
           "end": 2.16
         },
         {
-          "scene": "",
+          "scene": "s191",
           "sentence": "",
           "word": 4,
           "text": "on",
@@ -387,7 +387,7 @@
       "order": 6,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s192",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "But it was too late.",
@@ -398,7 +398,7 @@
       "offset": 20.789,
       "words": [
         {
-          "scene": "",
+          "scene": "s192",
           "sentence": "",
           "word": 0,
           "text": "But",
@@ -406,7 +406,7 @@
           "end": 0.44
         },
         {
-          "scene": "",
+          "scene": "s192",
           "sentence": "",
           "word": 1,
           "text": "it",
@@ -414,7 +414,7 @@
           "end": 0.6
         },
         {
-          "scene": "",
+          "scene": "s192",
           "sentence": "",
           "word": 2,
           "text": "was",
@@ -422,7 +422,7 @@
           "end": 0.84
         },
         {
-          "scene": "",
+          "scene": "s192",
           "sentence": "",
           "word": 3,
           "text": "too",
@@ -430,7 +430,7 @@
           "end": 1.14
         },
         {
-          "scene": "",
+          "scene": "s192",
           "sentence": "",
           "word": 4,
           "text": "late",
@@ -444,7 +444,7 @@
       "order": 7,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s193",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“Oh, no!”",
@@ -455,7 +455,7 @@
       "offset": 23.688,
       "words": [
         {
-          "scene": "",
+          "scene": "s193",
           "sentence": "",
           "word": 0,
           "text": "Oh",
@@ -463,7 +463,7 @@
           "end": 0.5
         },
         {
-          "scene": "",
+          "scene": "s193",
           "sentence": "",
           "word": 1,
           "text": "no",
@@ -477,7 +477,7 @@
       "order": 8,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s193",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "he cried.",
@@ -488,7 +488,7 @@
       "offset": 25.568,
       "words": [
         {
-          "scene": "",
+          "scene": "s193",
           "sentence": "",
           "word": 0,
           "text": "he",
@@ -496,7 +496,7 @@
           "end": 0.42
         },
         {
-          "scene": "",
+          "scene": "s193",
           "sentence": "",
           "word": 1,
           "text": "cried",
@@ -510,7 +510,7 @@
       "order": 9,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s194",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Down, down, down he fell.",
@@ -521,7 +521,7 @@
       "offset": 27.658,
       "words": [
         {
-          "scene": "",
+          "scene": "s194",
           "sentence": "",
           "word": 0,
           "text": "Down",
@@ -529,7 +529,7 @@
           "end": 0.66
         },
         {
-          "scene": "",
+          "scene": "s194",
           "sentence": "",
           "word": 1,
           "text": "down",
@@ -537,7 +537,7 @@
           "end": 1.66
         },
         {
-          "scene": "",
+          "scene": "s194",
           "sentence": "",
           "word": 2,
           "text": "down",
@@ -545,7 +545,7 @@
           "end": 2.72
         },
         {
-          "scene": "",
+          "scene": "s194",
           "sentence": "",
           "word": 3,
           "text": "he",
@@ -553,7 +553,7 @@
           "end": 3.3
         },
         {
-          "scene": "",
+          "scene": "s194",
           "sentence": "",
           "word": 4,
           "text": "fell",
@@ -567,7 +567,7 @@
       "order": 10,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s195",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He fell past the clouds and the mountains.",
@@ -578,7 +578,7 @@
       "offset": 32.202,
       "words": [
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -586,7 +586,7 @@
           "end": 0.32
         },
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 1,
           "text": "fell",
@@ -594,7 +594,7 @@
           "end": 0.78
         },
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 2,
           "text": "past",
@@ -602,7 +602,7 @@
           "end": 1.64
         },
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 3,
           "text": "the",
@@ -610,7 +610,7 @@
           "end": 1.84
         },
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 4,
           "text": "clouds",
@@ -618,7 +618,7 @@
           "end": 2.36
         },
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 5,
           "text": "and",
@@ -626,7 +626,7 @@
           "end": 3.5
         },
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 6,
           "text": "the",
@@ -634,7 +634,7 @@
           "end": null
         },
         {
-          "scene": "",
+          "scene": "s195",
           "sentence": "",
           "word": 7,
           "text": "mountains",
@@ -648,7 +648,7 @@
       "order": 11,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s196",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "At last, he hit the ground.",
@@ -659,7 +659,7 @@
       "offset": 37.53,
       "words": [
         {
-          "scene": "",
+          "scene": "s196",
           "sentence": "",
           "word": 0,
           "text": "At",
@@ -667,7 +667,7 @@
           "end": 0.46
         },
         {
-          "scene": "",
+          "scene": "s196",
           "sentence": "",
           "word": 1,
           "text": "last",
@@ -675,7 +675,7 @@
           "end": 1.08
         },
         {
-          "scene": "",
+          "scene": "s196",
           "sentence": "",
           "word": 2,
           "text": "he",
@@ -683,7 +683,7 @@
           "end": 1.66
         },
         {
-          "scene": "",
+          "scene": "s196",
           "sentence": "",
           "word": 3,
           "text": "hit",
@@ -691,7 +691,7 @@
           "end": 2.16
         },
         {
-          "scene": "",
+          "scene": "s196",
           "sentence": "",
           "word": 4,
           "text": "the",
@@ -699,7 +699,7 @@
           "end": 2.46
         },
         {
-          "scene": "",
+          "scene": "s196",
           "sentence": "",
           "word": 5,
           "text": "ground",
@@ -713,7 +713,7 @@
       "order": 12,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s197",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Bellerophon was badly hurt, but he was still alive.",
@@ -724,7 +724,7 @@
       "offset": 41.344,
       "words": [
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 0,
           "text": "Bellerophon",
@@ -732,7 +732,7 @@
           "end": 1.06
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 1,
           "text": "was",
@@ -740,7 +740,7 @@
           "end": 1.34
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 2,
           "text": "badly",
@@ -748,7 +748,7 @@
           "end": 1.9
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 3,
           "text": "hurt",
@@ -756,7 +756,7 @@
           "end": 2.36
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 4,
           "text": "but",
@@ -764,7 +764,7 @@
           "end": 3.08
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 5,
           "text": "he",
@@ -772,7 +772,7 @@
           "end": 3.44
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 6,
           "text": "was",
@@ -780,7 +780,7 @@
           "end": 3.62
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 7,
           "text": "still",
@@ -788,7 +788,7 @@
           "end": 3.96
         },
         {
-          "scene": "",
+          "scene": "s197",
           "sentence": "",
           "word": 8,
           "text": "alive",
@@ -802,7 +802,7 @@
       "order": 13,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s198",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "“Pegasus!",
@@ -813,7 +813,7 @@
       "offset": 46.75,
       "words": [
         {
-          "scene": "",
+          "scene": "s198",
           "sentence": "",
           "word": 0,
           "text": "Pegasus",
@@ -827,7 +827,7 @@
       "order": 14,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s199",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Pegasus!”",
@@ -838,7 +838,7 @@
       "offset": 48.317,
       "words": [
         {
-          "scene": "",
+          "scene": "s199",
           "sentence": "",
           "word": 0,
           "text": "Pegasus",
@@ -852,7 +852,7 @@
       "order": 15,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s199",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "he called.",
@@ -863,7 +863,7 @@
       "offset": 50.067,
       "words": [
         {
-          "scene": "",
+          "scene": "s199",
           "sentence": "",
           "word": 0,
           "text": "he",
@@ -871,7 +871,7 @@
           "end": 0.34
         },
         {
-          "scene": "",
+          "scene": "s199",
           "sentence": "",
           "word": 1,
           "text": "called",
@@ -885,7 +885,7 @@
       "order": 16,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s200",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "But his flying horse was gone.",
@@ -896,7 +896,7 @@
       "offset": 51.894,
       "words": [
         {
-          "scene": "",
+          "scene": "s200",
           "sentence": "",
           "word": 0,
           "text": "But",
@@ -904,7 +904,7 @@
           "end": 0.52
         },
         {
-          "scene": "",
+          "scene": "s200",
           "sentence": "",
           "word": 1,
           "text": "his",
@@ -912,7 +912,7 @@
           "end": 0.84
         },
         {
-          "scene": "",
+          "scene": "s200",
           "sentence": "",
           "word": 2,
           "text": "flying",
@@ -920,7 +920,7 @@
           "end": 1.4
         },
         {
-          "scene": "",
+          "scene": "s200",
           "sentence": "",
           "word": 3,
           "text": "horse",
@@ -928,7 +928,7 @@
           "end": 1.94
         },
         {
-          "scene": "",
+          "scene": "s200",
           "sentence": "",
           "word": 4,
           "text": "was",
@@ -936,7 +936,7 @@
           "end": 2.28
         },
         {
-          "scene": "",
+          "scene": "s200",
           "sentence": "",
           "word": 5,
           "text": "gone",
@@ -950,7 +950,7 @@
       "order": 17,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s201",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Pegasus flew on to Mount Olympus.",
@@ -961,7 +961,7 @@
       "offset": 55.603,
       "words": [
         {
-          "scene": "",
+          "scene": "s201",
           "sentence": "",
           "word": 0,
           "text": "Pegasus",
@@ -969,7 +969,7 @@
           "end": 0.98
         },
         {
-          "scene": "",
+          "scene": "s201",
           "sentence": "",
           "word": 1,
           "text": "flew",
@@ -977,7 +977,7 @@
           "end": 1.26
         },
         {
-          "scene": "",
+          "scene": "s201",
           "sentence": "",
           "word": 2,
           "text": "on",
@@ -985,7 +985,7 @@
           "end": 1.6
         },
         {
-          "scene": "",
+          "scene": "s201",
           "sentence": "",
           "word": 3,
           "text": "to",
@@ -993,7 +993,7 @@
           "end": 1.86
         },
         {
-          "scene": "",
+          "scene": "s201",
           "sentence": "",
           "word": 4,
           "text": "Mount",
@@ -1001,7 +1001,7 @@
           "end": 2.2
         },
         {
-          "scene": "",
+          "scene": "s201",
           "sentence": "",
           "word": 5,
           "text": "Olympus",
@@ -1015,7 +1015,7 @@
       "order": 18,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s202",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He stayed there with the gods.",
@@ -1026,7 +1026,7 @@
       "offset": 59.338,
       "words": [
         {
-          "scene": "",
+          "scene": "s202",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -1034,7 +1034,7 @@
           "end": 0.4
         },
         {
-          "scene": "",
+          "scene": "s202",
           "sentence": "",
           "word": 1,
           "text": "stayed",
@@ -1042,7 +1042,7 @@
           "end": 0.8
         },
         {
-          "scene": "",
+          "scene": "s202",
           "sentence": "",
           "word": 2,
           "text": "there",
@@ -1050,7 +1050,7 @@
           "end": 1.26
         },
         {
-          "scene": "",
+          "scene": "s202",
           "sentence": "",
           "word": 3,
           "text": "with",
@@ -1058,7 +1058,7 @@
           "end": 1.6
         },
         {
-          "scene": "",
+          "scene": "s202",
           "sentence": "",
           "word": 4,
           "text": "the",
@@ -1066,7 +1066,7 @@
           "end": 1.78
         },
         {
-          "scene": "",
+          "scene": "s202",
           "sentence": "",
           "word": 5,
           "text": "gods",
@@ -1080,7 +1080,7 @@
       "order": 19,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s203",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Bellerophon could not ride his wonderful horse again.",
@@ -1091,7 +1091,7 @@
       "offset": 62.55,
       "words": [
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 0,
           "text": "Bellerophon",
@@ -1099,7 +1099,7 @@
           "end": 1.22
         },
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 1,
           "text": "could",
@@ -1107,7 +1107,7 @@
           "end": 1.6
         },
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 2,
           "text": "not",
@@ -1115,7 +1115,7 @@
           "end": 1.92
         },
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 3,
           "text": "ride",
@@ -1123,7 +1123,7 @@
           "end": 2.44
         },
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 4,
           "text": "his",
@@ -1131,7 +1131,7 @@
           "end": 2.76
         },
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 5,
           "text": "wonderful",
@@ -1139,7 +1139,7 @@
           "end": 3.42
         },
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 6,
           "text": "horse",
@@ -1147,7 +1147,7 @@
           "end": 3.96
         },
         {
-          "scene": "",
+          "scene": "s203",
           "sentence": "",
           "word": 7,
           "text": "again",
@@ -1161,7 +1161,7 @@
       "order": 20,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s204",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He could not go on great adventures as he did before.",
@@ -1172,7 +1172,7 @@
       "offset": 67.853,
       "words": [
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -1180,7 +1180,7 @@
           "end": 0.36
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 1,
           "text": "could",
@@ -1188,7 +1188,7 @@
           "end": 0.6
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 2,
           "text": "not",
@@ -1196,7 +1196,7 @@
           "end": 0.96
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 3,
           "text": "go",
@@ -1204,7 +1204,7 @@
           "end": 1.3
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 4,
           "text": "on",
@@ -1212,7 +1212,7 @@
           "end": 1.52
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 5,
           "text": "great",
@@ -1220,7 +1220,7 @@
           "end": 1.82
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 6,
           "text": "adventures",
@@ -1228,7 +1228,7 @@
           "end": 2.42
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 7,
           "text": "as",
@@ -1236,7 +1236,7 @@
           "end": 2.82
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 8,
           "text": "he",
@@ -1244,7 +1244,7 @@
           "end": 3.04
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 9,
           "text": "did",
@@ -1252,7 +1252,7 @@
           "end": 3.24
         },
         {
-          "scene": "",
+          "scene": "s204",
           "sentence": "",
           "word": 10,
           "text": "before",
@@ -1266,7 +1266,7 @@
       "order": 21,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s205",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He spent the rest of his life walking from place to place.",
@@ -1277,7 +1277,7 @@
       "offset": 72.476,
       "words": [
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -1285,7 +1285,7 @@
           "end": 0.32
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 1,
           "text": "spent",
@@ -1293,7 +1293,7 @@
           "end": 0.7
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 2,
           "text": "the",
@@ -1301,7 +1301,7 @@
           "end": 1.0
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 3,
           "text": "rest",
@@ -1309,7 +1309,7 @@
           "end": 1.34
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 4,
           "text": "of",
@@ -1317,7 +1317,7 @@
           "end": 1.6
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 5,
           "text": "his",
@@ -1325,7 +1325,7 @@
           "end": 1.78
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 6,
           "text": "life",
@@ -1333,7 +1333,7 @@
           "end": 2.24
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 7,
           "text": "walking",
@@ -1341,7 +1341,7 @@
           "end": 3.02
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 8,
           "text": "from",
@@ -1349,7 +1349,7 @@
           "end": 3.5
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 9,
           "text": "place",
@@ -1357,7 +1357,7 @@
           "end": 3.9
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 10,
           "text": "to",
@@ -1365,7 +1365,7 @@
           "end": 4.24
         },
         {
-          "scene": "",
+          "scene": "s205",
           "sentence": "",
           "word": 11,
           "text": "place",
@@ -1379,7 +1379,7 @@
       "order": 22,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s206",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He was sad and alone.",
@@ -1390,7 +1390,7 @@
       "offset": 77.856,
       "words": [
         {
-          "scene": "",
+          "scene": "s206",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -1398,7 +1398,7 @@
           "end": 0.46
         },
         {
-          "scene": "",
+          "scene": "s206",
           "sentence": "",
           "word": 1,
           "text": "was",
@@ -1406,7 +1406,7 @@
           "end": 0.66
         },
         {
-          "scene": "",
+          "scene": "s206",
           "sentence": "",
           "word": 2,
           "text": "sad",
@@ -1414,7 +1414,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s206",
           "sentence": "",
           "word": 3,
           "text": "and",
@@ -1422,7 +1422,7 @@
           "end": 1.9
         },
         {
-          "scene": "",
+          "scene": "s206",
           "sentence": "",
           "word": 4,
           "text": "alone",
@@ -1436,7 +1436,7 @@
       "order": 23,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s207",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "He had once been a great hero.",
@@ -1447,7 +1447,7 @@
       "offset": 81.277,
       "words": [
         {
-          "scene": "",
+          "scene": "s207",
           "sentence": "",
           "word": 0,
           "text": "He",
@@ -1455,7 +1455,7 @@
           "end": 0.46
         },
         {
-          "scene": "",
+          "scene": "s207",
           "sentence": "",
           "word": 1,
           "text": "had",
@@ -1463,7 +1463,7 @@
           "end": 0.84
         },
         {
-          "scene": "",
+          "scene": "s207",
           "sentence": "",
           "word": 2,
           "text": "once",
@@ -1471,7 +1471,7 @@
           "end": 1.24
         },
         {
-          "scene": "",
+          "scene": "s207",
           "sentence": "",
           "word": 3,
           "text": "been",
@@ -1479,7 +1479,7 @@
           "end": 1.54
         },
         {
-          "scene": "",
+          "scene": "s207",
           "sentence": "",
           "word": 4,
           "text": "a",
@@ -1487,7 +1487,7 @@
           "end": 2.0
         },
         {
-          "scene": "",
+          "scene": "s207",
           "sentence": "",
           "word": 5,
           "text": "great",
@@ -1495,7 +1495,7 @@
           "end": 2.42
         },
         {
-          "scene": "",
+          "scene": "s207",
           "sentence": "",
           "word": 6,
           "text": "hero",
@@ -1509,7 +1509,7 @@
       "order": 24,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s208",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "But he had lost so much because he was too proud.",
@@ -1520,7 +1520,7 @@
       "offset": 85.065,
       "words": [
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 0,
           "text": "But",
@@ -1528,7 +1528,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 1,
           "text": "he",
@@ -1536,7 +1536,7 @@
           "end": 1.08
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 2,
           "text": "had",
@@ -1544,7 +1544,7 @@
           "end": 1.38
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 3,
           "text": "lost",
@@ -1552,7 +1552,7 @@
           "end": 1.7
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 4,
           "text": "so",
@@ -1560,7 +1560,7 @@
           "end": 2.34
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 5,
           "text": "much",
@@ -1568,7 +1568,7 @@
           "end": 3.02
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 6,
           "text": "because",
@@ -1576,7 +1576,7 @@
           "end": 3.82
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 7,
           "text": "he",
@@ -1584,7 +1584,7 @@
           "end": 4.32
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 8,
           "text": "was",
@@ -1592,7 +1592,7 @@
           "end": 4.56
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 9,
           "text": "too",
@@ -1600,7 +1600,7 @@
           "end": 5.02
         },
         {
-          "scene": "",
+          "scene": "s208",
           "sentence": "",
           "word": 10,
           "text": "proud",
@@ -1614,7 +1614,7 @@
       "order": 25,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s209",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Today, we can still see Pegasus in the night sky.",
@@ -1625,7 +1625,7 @@
       "offset": 91.882,
       "words": [
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 0,
           "text": "Today",
@@ -1633,7 +1633,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 1,
           "text": "we",
@@ -1641,7 +1641,7 @@
           "end": 1.14
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 2,
           "text": "can",
@@ -1649,7 +1649,7 @@
           "end": 1.32
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 3,
           "text": "still",
@@ -1657,7 +1657,7 @@
           "end": 1.6
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 4,
           "text": "see",
@@ -1665,7 +1665,7 @@
           "end": 2.14
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 5,
           "text": "Pegasus",
@@ -1673,7 +1673,7 @@
           "end": 3.04
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 6,
           "text": "in",
@@ -1681,7 +1681,7 @@
           "end": 3.32
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 7,
           "text": "the",
@@ -1689,7 +1689,7 @@
           "end": 3.44
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 8,
           "text": "night",
@@ -1697,7 +1697,7 @@
           "end": 3.68
         },
         {
-          "scene": "",
+          "scene": "s209",
           "sentence": "",
           "word": 9,
           "text": "sky",
@@ -1711,7 +1711,7 @@
       "order": 26,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s210",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "A group of stars is named after the famous flying horse.",
@@ -1722,7 +1722,7 @@
       "offset": 97.027,
       "words": [
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 0,
           "text": "A",
@@ -1730,7 +1730,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 1,
           "text": "group",
@@ -1738,7 +1738,7 @@
           "end": 0.9
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 2,
           "text": "of",
@@ -1746,7 +1746,7 @@
           "end": 1.16
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 3,
           "text": "stars",
@@ -1754,7 +1754,7 @@
           "end": 1.66
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 4,
           "text": "is",
@@ -1762,7 +1762,7 @@
           "end": 1.96
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 5,
           "text": "named",
@@ -1770,7 +1770,7 @@
           "end": 2.26
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 6,
           "text": "after",
@@ -1778,7 +1778,7 @@
           "end": 2.76
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 7,
           "text": "the",
@@ -1786,7 +1786,7 @@
           "end": 2.9
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 8,
           "text": "famous",
@@ -1794,7 +1794,7 @@
           "end": 3.42
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 9,
           "text": "flying",
@@ -1802,7 +1802,7 @@
           "end": 3.86
         },
         {
-          "scene": "",
+          "scene": "s210",
           "sentence": "",
           "word": 10,
           "text": "horse",
@@ -1816,7 +1816,7 @@
       "order": 27,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s211",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "On a clear night, look up at the stars.",
@@ -1827,7 +1827,7 @@
       "offset": 102.277,
       "words": [
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 0,
           "text": "On",
@@ -1835,7 +1835,7 @@
           "end": 0.46
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 1,
           "text": "a",
@@ -1843,7 +1843,7 @@
           "end": 0.58
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 2,
           "text": "clear",
@@ -1851,7 +1851,7 @@
           "end": 0.98
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 3,
           "text": "night",
@@ -1859,7 +1859,7 @@
           "end": 1.54
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 4,
           "text": "look",
@@ -1867,7 +1867,7 @@
           "end": 2.32
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 5,
           "text": "up",
@@ -1875,7 +1875,7 @@
           "end": 2.58
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 6,
           "text": "at",
@@ -1883,7 +1883,7 @@
           "end": 2.78
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 7,
           "text": "the",
@@ -1891,7 +1891,7 @@
           "end": 2.92
         },
         {
-          "scene": "",
+          "scene": "s211",
           "sentence": "",
           "word": 8,
           "text": "stars",
@@ -1905,7 +1905,7 @@
       "order": 28,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s212",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Can you find Pegasus?",
@@ -1916,7 +1916,7 @@
       "offset": 106.613,
       "words": [
         {
-          "scene": "",
+          "scene": "s212",
           "sentence": "",
           "word": 0,
           "text": "Can",
@@ -1924,7 +1924,7 @@
           "end": 0.42
         },
         {
-          "scene": "",
+          "scene": "s212",
           "sentence": "",
           "word": 1,
           "text": "you",
@@ -1932,7 +1932,7 @@
           "end": 0.6
         },
         {
-          "scene": "",
+          "scene": "s212",
           "sentence": "",
           "word": 2,
           "text": "find",
@@ -1940,7 +1940,7 @@
           "end": 1.14
         },
         {
-          "scene": "",
+          "scene": "s212",
           "sentence": "",
           "word": 3,
           "text": "Pegasus",
@@ -1954,7 +1954,7 @@
       "order": 29,
       "speaker": "Posh British Narrator (Charon)",
       "voice": "Charon",
-      "scene_id": "",
+      "scene_id": "s213",
       "paragraph_id": null,
       "sentence_id": "",
       "text": "Can you see him flying across the sky?",
@@ -1965,7 +1965,7 @@
       "offset": 109.512,
       "words": [
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 0,
           "text": "Can",
@@ -1973,7 +1973,7 @@
           "end": 0.44
         },
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 1,
           "text": "you",
@@ -1981,7 +1981,7 @@
           "end": 0.72
         },
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 2,
           "text": "see",
@@ -1989,7 +1989,7 @@
           "end": 1.06
         },
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 3,
           "text": "him",
@@ -1997,7 +1997,7 @@
           "end": 1.42
         },
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 4,
           "text": "flying",
@@ -2005,7 +2005,7 @@
           "end": 1.98
         },
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 5,
           "text": "across",
@@ -2013,7 +2013,7 @@
           "end": 2.52
         },
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 6,
           "text": "the",
@@ -2021,7 +2021,7 @@
           "end": 2.82
         },
         {
-          "scene": "",
+          "scene": "s213",
           "sentence": "",
           "word": 7,
           "text": "sky",

@@ -252,9 +252,9 @@ def process_zip(zip_path: Path, prefix: str, ch_num: int):
                 pub_path = clips_dir / pub_name
                 pub_path.write_bytes(mp3_bytes)
 
-                # Extract reader scene id (e.g. C01_S001 -> s001)
-                sc_raw = seg.get("scene_id", "")
-                sc_m = re.search(r"(s\d{3})", sc_raw, re.IGNORECASE)
+                # Extract reader scene id (e.g. C01_S001 or filename ..._C01_S001_... -> s001)
+                sc_raw = seg.get("scene_id", "") or seg.get("filename", "")
+                sc_m = re.search(r"(?:^|_)(s\d{3})(?:_|$)", sc_raw, re.IGNORECASE)
                 reader_scene = sc_m.group(1).lower() if sc_m else ""
 
                 # Whisper forced alignment on leveled clip

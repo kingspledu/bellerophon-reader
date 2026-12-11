@@ -143,12 +143,19 @@
     return null;
   }
 
+  function getSegSceneId(seg) {
+    if (!seg) return '';
+    if (seg.scene_id) return seg.scene_id.toLowerCase();
+    const m = (seg.src || '').match(/_(s\d{3})_/i);
+    return m ? m[1].toLowerCase() : '';
+  }
+
   function computeWordOffsetForSegment(seg, timing) {
-    // If multiple segments share the same scene_id (e.g. Flap! Flap! Flap!), offset word index cleanly
+    const mySc = getSegSceneId(seg);
     let off = 0;
     for (const s of timing.segments) {
       if (s.order === seg.order) break;
-      if (s.scene_id === seg.scene_id) off += (s.words ? s.words.length : 0);
+      if (getSegSceneId(s) === mySc) off += (s.words ? s.words.length : 0);
     }
     return off;
   }
@@ -174,12 +181,13 @@
     if (timeEl) timeEl.textContent = `${fmtTime(chTime)} / ${fmtTime(currentTiming.duration)}`;
 
     // Always keep Landscape Spread Mode synced to the currently spoken scene!
-    if (isPlaying && seg.scene_id) {
-      syncLandscapeScene(seg.scene_id);
+    const segScId = getSegSceneId(seg);
+    if (isPlaying && segScId) {
+      syncLandscapeScene(segScId);
     }
 
     // Highlight active word (grounded-only; null falls back to scene highlight)
-    const container = findSceneContainer(seg.scene_id);
+    const container = findSceneContainer(segScId);
     clearHighlights();
     if (container) {
       prepareRubySafeWordSpans(container);
@@ -231,7 +239,7 @@
     }
     segIdx = idx;
     const seg = currentTiming.segments[segIdx];
-    syncLandscapeScene(seg.scene_id);
+    syncLandscapeScene(getSegSceneId(seg));
     audio.src = seg.src;
     audio.playbackRate = speed;
     audio.currentTime = seg.trim_start || 0;
@@ -265,7 +273,7 @@
       currentTiming = nextTiming;
       const spreadStage = document.getElementById('spreadStage');
       if (spreadStage && !spreadStage.classList.contains('hidden')) {
-        syncLandscapeScene(nextTiming.segments[0].scene_id);
+        syncLandscapeScene(getSegSceneId(nextTiming.segments[0]));
       } else if (typeof window.READER_GO_TO_PAGE === 'function') {
         window.READER_GO_TO_PAGE(nextCh);
       }
@@ -377,7 +385,7 @@
       const spreadInput = document.getElementById('spreadInput');
       if (spreadStage && !spreadStage.classList.contains('hidden') && spreadInput) {
         const curSceneId = `s${String(Number(spreadInput.value) || 1).padStart(3, '0')}`;
-        const matchIdx = currentTiming.segments.findIndex(s => s.scene_id === curSceneId);
+        const matchIdx = currentTiming.segments.findIndex(s => getSegSceneId(s) === curSceneId);
         if (matchIdx >= 0) segIdx = matchIdx;
       }
       playSegment(segIdx);
@@ -507,7 +515,7 @@
 
       const timing = await loadTiming(currentEdition, targetChapter);
       if (!timing || !timing.segments) return;
-      const matchIdx = timing.segments.findIndex(s => s.scene_id === targetSceneId);
+      const matchIdx = timing.segments.findIndex(s => getSegSceneId(s) === targetSceneId);
       if (matchIdx < 0) return;
 
       currentChapter = targetChapter;

@@ -1,0 +1,639 @@
+{
+  "scenes": [
+    {
+      "scene_id": "s001",
+      "page": 1,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "corinth_coast",
+      "panel_prompt": "Wide establishing shot of Bellerophon standing proudly on a sunlit limestone terrace overlooking the sparkling coastal city of Corinth and the turquoise Aegean Sea. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.",
+      "text_preview": "1. A Young Hero Long ago, there was a young man named Bellerophon. He lived in a Greek city called Corinth. It was a beautiful city near the"
+    },
+    {
+      "scene_id": "s002",
+      "page": 1,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "corinth_coast",
+      "panel_prompt": "Bellerophon smiling joyfully as he rides a lively brown horse along a scenic sunlit coastal meadow path near Corinth, sea breeze in his hair. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.",
+      "text_preview": "Bellerophon was strong and brave. He loved to ride horses. He also loved to go on trips and see new places."
+    },
+    {
+      "scene_id": "s003",
+      "page": 1,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "corinth_coast",
+      "panel_prompt": "Medium shot of young Bellerophon looking out toward the distant mountains with hopeful determination, speaking aloud his dream of becoming a great hero who helps people. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.",
+      "text_preview": "He wanted to do great things. “One day, I want to be a great hero,” he said. He wanted to help people and keep them safe."
+    },
+    {
+      "scene_id": "s004",
+      "page": 1,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "corinth_coast",
+      "panel_prompt": "Bellerophon walking down a dusty olive-lined road away from Corinth toward the horizon as soft dramatic clouds gather in the distance, hinting at coming challenges. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.",
+      "text_preview": "But his life was not always easy. Many big problems were waiting for him."
+    },
+    {
+      "scene_id": "s005",
+      "page": 2,
+      "characters": [
+        "bellerophon",
+        "king_proetus"
+      ],
+      "background": "proetus_palace",
+      "panel_prompt": "Warm sunlit palace courtyard where King Proetus welcomes Bellerophon with open arms beside a modest wooden table set with bread, olives, and fruit. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.",
+      "text_preview": "2. A Big Lie One day, Bellerophon left his home. He went to see a king named Proetus. The king welcomed him into his home. Bellerophon had f"
+    },
+    {
+      "scene_id": "s006",
+      "page": 2,
+      "characters": [
+        "bellerophon",
+        "queen_proetus"
+      ],
+      "background": "proetus_palace",
+      "panel_prompt": "In a columned stone corridor of the palace, the Queen of Proetus looks fondly toward Bellerophon, while Bellerophon politely turns away with a respectful, uncomfortable expression. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Queen of Proetus, an elegant 35-year-old ancient Mediterranean Greek queen (166cm, slender regal posture), dark wavy hair styled in an ornate braided Greek updo with golden pins, sharp expressive dark eyes, wearing a flowing royal plum-purple pleated ancient Greek peplos gown with gold trim and golden sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.",
+      "text_preview": "But the queen liked Bellerophon very much. She wanted him to love her. Bellerophon did not feel the same way."
+    },
+    {
+      "scene_id": "s007",
+      "page": 2,
+      "characters": [
+        "queen_proetus",
+        "king_proetus"
+      ],
+      "background": "proetus_palace",
+      "panel_prompt": "Inside the palace hall, the angry Queen of Proetus leans forward dramatically telling a false accusation to King Proetus, who listens with a shocked, darkening brow. Characters: Queen of Proetus, an elegant 35-year-old ancient Mediterranean Greek queen (166cm, slender regal posture), dark wavy hair styled in an ornate braided Greek updo with golden pins, sharp expressive dark eyes, wearing a flowing royal plum-purple pleated ancient Greek peplos gown with gold trim and golden sandals; King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.",
+      "text_preview": "The queen got very mad. She wanted to get him in trouble. She went to the king and told him a big lie. “He did a very bad thing!” she said."
+    },
+    {
+      "scene_id": "s008",
+      "page": 2,
+      "characters": [
+        "bellerophon",
+        "king_proetus"
+      ],
+      "background": "proetus_palace",
+      "panel_prompt": "King Proetus glares angrily from his stone throne while Bellerophon stands quietly across the sunlit hall looking confused and hurt by the unfair accusation. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.",
+      "text_preview": "The king believed her. He was very angry with Bellerophon. But Bellerophon did not do anything wrong. It was not fair. Sometimes, people get"
+    },
+    {
+      "scene_id": "s009",
+      "page": 3,
+      "characters": [
+        "king_proetus"
+      ],
+      "background": "proetus_palace",
+      "panel_prompt": "Close-medium shot of King Proetus alone at a wooden palace desk, writing a secret message on folded parchment and sealing it with red wax. Characters: King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.",
+      "text_preview": "3. A Secret Letter King Proetus had a secret plan. He wrote a letter and closed it. Then he called Bellerophon."
+    },
+    {
+      "scene_id": "s010",
+      "page": 3,
+      "characters": [
+        "king_proetus",
+        "bellerophon"
+      ],
+      "background": "proetus_palace",
+      "panel_prompt": "King Proetus hands the wax-sealed folded letter to trusting Bellerophon in the columned hall; Bellerophon accepts it politely with a helpful nod. Characters: King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.",
+      "text_preview": "“Take this letter to King Iobates,” he said. “He lives in a land called Lycia.” “Of course,” said Bellerophon. He took the letter and went o"
+    },
+    {
+      "scene_id": "s011",
+      "page": 3,
+      "characters": [
+        "bellerophon",
+        "king_iobates"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "Bellerophon journeys across green hills and arrives at the grand stone palace of Lycia, where elderly King Iobates warmly welcomes him to a friendly feast. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "At last, he came to the home of King Iobates. The king welcomed him. They ate together and talked for many days. Then the king opened the le"
+    },
+    {
+      "scene_id": "s012",
+      "page": 3,
+      "characters": [
+        "king_iobates",
+        "bellerophon"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "King Iobates breaks the wax seal and reads the shocking letter with wide, alarmed eyes in the foreground, while innocent Bellerophon chats peacefully in the sunlit background. Characters: King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "There was a terrible message inside. “You must kill this man!” Bellerophon did not know what was in the letter. He thought he was just helpi"
+    },
+    {
+      "scene_id": "s013",
+      "page": 4,
+      "characters": [
+        "king_iobates",
+        "bellerophon"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "On the mountain-view terrace of the Lycian palace, King Iobates points toward distant smoky hills as he assigns Bellerophon the dangerous mission to fight the Chimera. Characters: King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "4. A Scary Monster King Iobates had an idea. He called Bellerophon. “I have a special job for you,” said the king. “You must fight the Chime"
+    },
+    {
+      "scene_id": "s014",
+      "page": 4,
+      "characters": [
+        "chimera"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "Dramatic PG live-action wide shot of the Chimera standing on a rocky crag—lion head, mountain goat head on its back, serpent tail—breathing a bright arc of golden fire into the sky. Characters: The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "The Chimera was a terrible monster. It had the head of a lion, the head of a goat, and a snake for a tail. It had sharp teeth and strong leg"
+    },
+    {
+      "scene_id": "s015",
+      "page": 4,
+      "characters": [
+        "chimera"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "Frightened ancient Greek villagers and strong men watching nervously from their stone doorways as a distant glow and smoke rise from the hills beyond their village. Characters: The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "The monster hurt animals and burned the land. People were afraid to leave their homes. Even strong men were afraid of it."
+    },
+    {
+      "scene_id": "s016",
+      "page": 4,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "Bellerophon sitting thoughtfully on a stone wall at dusk, chin resting in his hand, looking worried yet determined as he realizes he needs a special friend to help him. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "King Iobates thought Bellerophon would never come back. Bellerophon was worried, too. “How can I fight such a big monster?” he thought. He k"
+    },
+    {
+      "scene_id": "s017",
+      "page": 5,
+      "characters": [
+        "pegasus"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Breathtaking sunlit shot of pure-white Pegasus galloping across a sunlit Greek meadow and lifting effortlessly into the bright blue sky with his grand white feathered wings. Characters: Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "5. A Horse with Wings Bellerophon heard about a very special horse. Its name was Pegasus. Pegasus was not like other horses. He had two big,"
+    },
+    {
+      "scene_id": "s018",
+      "page": 5,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Bellerophon hiding gently behind an olive tree near a sunlit clearing, gazing in pure awe and wonder as magnificent winged Pegasus stands peacefully nearby. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "Many people wanted to ride Pegasus. But no one could catch him. Bellerophon wanted to ride him, too. One day, he saw Pegasus. “What a beauti"
+    },
+    {
+      "scene_id": "s019",
+      "page": 5,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Bellerophon reaches out a gentle hand walking slowly toward Pegasus, but the startled white winged horse spreads his wide wings and soars up into the sky. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "He tried to walk up to him. But Pegasus opened his wings and flew away. Bellerophon tried again and again. Each time, Pegasus flew away."
+    },
+    {
+      "scene_id": "s020",
+      "page": 5,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Bellerophon sitting on a mossy rock beside the quiet clearing looking sad yet resilient, gazing up at the bright empty sky with quiet determination not to give up. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "Bellerophon felt sad, but he did not give up. “There must be a way,” he said."
+    },
+    {
+      "scene_id": "s021",
+      "page": 6,
+      "characters": [
+        "bellerophon",
+        "athena"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Soft dreamlike golden-lit scene: Bellerophon sleeps peacefully beneath an olive tree while luminous goddess Athena appears gently in his dream, offering a gleaming golden bridle. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Athena, the serene Greek goddess of wisdom (175cm, graceful noble stature), calm luminous gray-blue eyes, long dark wavy hair flowing beneath a pushed-back Corinthian bronze-and-gold helmet, wearing a flowing ivory pleated ancient Greek chiton with a softly gleaming golden breastplate mantle and leather sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "6. A Gift from Athena Bellerophon asked Athena for help. Athena was the goddess of wisdom. She was very wise. That night, Bellerophon fell a"
+    },
+    {
+      "scene_id": "s022",
+      "page": 6,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Morning sunlight: Bellerophon wakes up with a joyful, amazed expression, holding the real gleaming braided golden bridle resting in his hands. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "When Bellerophon woke up, the golden bridle was there! “Thank you, Athena!” he cried. He ran to find Pegasus."
+    },
+    {
+      "scene_id": "s023",
+      "page": 6,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "At the crystal-clear Spring of Peirene shaded by olive trees, Bellerophon approaches calmly in a soft posture as Pegasus drinks cool water, gently slipping the golden bridle over Pegasus. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "He found the horse near a spring called Peirene. Pegasus was drinking cool water. Bellerophon walked up to him very slowly. “Don't be afraid"
+    },
+    {
+      "scene_id": "s024",
+      "page": 6,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Pegasus stands calm and trusting as Bellerophon climbs onto his back; Pegasus spreads his enormous white feathered wings and launches upward with a mighty flap. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "This time, Pegasus did not fly away. Bellerophon climbed onto his back. Pegasus opened his big wings. Flap! Flap! Flap! Up, up, up they went"
+    },
+    {
+      "scene_id": "s025",
+      "page": 6,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "corinth_coast",
+      "panel_prompt": "Exhilarating aerial shot: Bellerophon laughing with joy in the wind atop flying Pegasus high above tiny green trees, hills, and sunlit coastal houses far below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.",
+      "text_preview": "The trees and houses looked very small below them. The wind blew in Bellerophon's face. “Wow!” he cried. “I can fly!” Bellerophon was happy."
+    },
+    {
+      "scene_id": "s026",
+      "page": 7,
+      "characters": [
+        "bellerophon",
+        "pegasus",
+        "chimera"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "Bellerophon riding Pegasus high over rugged Lycian hills and rivers, spotting the giant Chimera prowling in the rocky valley far below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "7. Fire in the Sky Bellerophon and Pegasus flew across the land. They flew over hills and rivers. They looked everywhere for the Chimera. At"
+    },
+    {
+      "scene_id": "s027",
+      "page": 7,
+      "characters": [
+        "bellerophon",
+        "pegasus",
+        "chimera"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "Dynamic PG action shot: the Chimera roars and shoots a bright plume of golden fire skyward while agile Pegasus banks swiftly upward, keeping Bellerophon safely above the flames. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "ROAR! The Chimera opened its mouth and shot fire into the air. “Watch out, Pegasus!” cried Bellerophon. Pegasus flew up high. The fire could"
+    },
+    {
+      "scene_id": "s028",
+      "page": 7,
+      "characters": [
+        "bellerophon",
+        "pegasus",
+        "chimera"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "Bellerophon grips tightly with his wooden-shafted bronze spear as Pegasus swoops bravely downward from the bright sun toward the tiring Chimera below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "Bellerophon held on tight. “Let's try again!” he said. Pegasus flew down toward the monster. Bellerophon attacked it with his spear. Then Pe"
+    },
+    {
+      "scene_id": "s029",
+      "page": 7,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "Heroic teamwork: Bellerophon and Pegasus soar triumphantly above the clearing smoke as the defeated Chimera retreats and collapses in the distant dusty valley (child-safe, no gore). Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "The monster grew tired. Bellerophon was brave, and Pegasus was fast. They worked together. At last, they defeated the Chimera!"
+    },
+    {
+      "scene_id": "s030",
+      "page": 7,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "Joyful sunlit celebration outside a Greek village: smiling villagers cheer and wave from their homes while Bellerophon warmly pats Pegasus's neck with gratitude. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "The people were safe again. They came out of their homes. “Hooray!” they cried. “The monster is gone!” Bellerophon smiled and patted Pegasus"
+    },
+    {
+      "scene_id": "s031",
+      "page": 8,
+      "characters": [
+        "bellerophon",
+        "king_iobates"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "Bellerophon returns safely to the Lycian palace courtyard; King Iobates stands up in total astonishment, eyes wide in disbelief that Bellerophon survived. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "8. A Great Hero Bellerophon went back to King Iobates. The king could not believe his eyes. “You are still alive!” he cried. But the king wa"
+    },
+    {
+      "scene_id": "s032",
+      "page": 8,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "Montage-like epic wide shot of Bellerophon and Pegasus soaring swiftly over rocky mountain passes and sunlit plains, outmaneuvering distant ancient warriors below (PG non-violent adventure tone). Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "First, Bellerophon had to fight a group of strong people called the Solymi. Then he had to fight the Amazons. They were brave women who were"
+    },
+    {
+      "scene_id": "s033",
+      "page": 8,
+      "characters": [
+        "king_iobates",
+        "bellerophon"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "In the sunlit palace hall of Lycia, humble King Iobates places a respectful hand on Bellerophon's shoulder, gesturing warmly toward his smiling daughter and the sunlit kingdom beyond. Characters: King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "At last, King Iobates saw that Bellerophon was a true hero. “I was wrong about you,” said the king. The king let Bellerophon marry his daugh"
+    },
+    {
+      "scene_id": "s034",
+      "page": 8,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "Peaceful golden-hour scene at a lovely Greek stone villa garden: Bellerophon smiling warmly beside his family with loyal Pegasus standing affectionately near the olive trees. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "Bellerophon had a lovely home and a family. People knew his name. They told stories about his great adventures. And he still had his wonderf"
+    },
+    {
+      "scene_id": "s035",
+      "page": 9,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "Years later, slightly more mature Bellerophon in finer gold-trimmed cloak walks through a cheering Greek plaza where admiring townspeople applaud him; a proud smirk begins to form on his face. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "9. Too Proud to Stop Many years passed. Bellerophon became more and more famous. People called him a great hero. At first, their kind words "
+    },
+    {
+      "scene_id": "s036",
+      "page": 9,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "lycia_palace",
+      "panel_prompt": "Bellerophon stands boastfully on a high marble balcony with hands on his hips and chin raised arrogantly, ignoring the distant temple of Athena and Pegasus waiting quietly below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.",
+      "text_preview": "“I am the greatest hero in the world!” he said. “No one is as strong or as brave as I am!” He forgot how Athena had helped him. He forgot ho"
+    },
+    {
+      "scene_id": "s037",
+      "page": 9,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "mount_olympus_clouds",
+      "panel_prompt": "Bellerophon points ambitiously up toward the distant cloud-wreathed summit of Mount Olympus and climbs onto hesitant Pegasus, urging the winged horse skyward. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere.",
+      "text_preview": "One day, Bellerophon looked up at Mount Olympus. It was the home of the Greek gods. “Why can't I live up there?” he asked. “I can fly. I can"
+    },
+    {
+      "scene_id": "s038",
+      "page": 9,
+      "characters": [
+        "bellerophon",
+        "pegasus",
+        "zeus"
+      ],
+      "background": "mount_olympus_clouds",
+      "panel_prompt": "High above a vast sea of clouds near Mount Olympus, Bellerophon and Pegasus fly higher and higher while majestic bearded Zeus looks down from the sunlit cloud peaks with a stern, displeased gaze. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; Zeus, the towering king of the Greek gods (192cm, powerful regal physique), thick wavy silver-white hair and majestic full silver beard, piercing sky-blue eyes, wearing a grand draped pure-white ancient Greek mantle with woven gold borders over one shoulder and classic leather sandals. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere.",
+      "text_preview": "Pegasus opened his wings. They flew past the trees. They flew past the tops of the mountains. Soon, they were high above the clouds. They fl"
+    },
+    {
+      "scene_id": "s039",
+      "page": 10,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "mount_olympus_clouds",
+      "panel_prompt": "High among bright sunlit clouds, a tiny glowing golden gadfly darts near Pegasus's flank; startled Pegasus bucks sharply and spreads his wings in surprise as Bellerophon loses his grip. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere.",
+      "text_preview": "10. A Long Fall Zeus sent a little fly to bite Pegasus. The little fly found Pegasus high in the sky. BITE! Pegasus felt a sharp pain. He ju"
+    },
+    {
+      "scene_id": "s040",
+      "page": 10,
+      "characters": [
+        "bellerophon",
+        "pegasus"
+      ],
+      "background": "mount_olympus_clouds",
+      "panel_prompt": "Dramatic child-safe wide shot: Bellerophon tumbles downward through soft white clouds above green mountains while Pegasus flies upward away into the distant golden sky. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere.",
+      "text_preview": "Bellerophon tried to hold on. But it was too late. “Oh, no!” he cried. Down, down, down he fell. He fell past the clouds and the mountains. "
+    },
+    {
+      "scene_id": "s041",
+      "page": 10,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "chimera_badlands",
+      "panel_prompt": "On a quiet grassy meadow below the mountains, bruised and dusty Bellerophon sits up weakly on the ground, reaching one hand toward the empty sky where Pegasus has vanished. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.",
+      "text_preview": "Bellerophon was badly hurt, but he was still alive. “Pegasus! Pegasus!” he called. But his flying horse was gone. Pegasus flew on to Mount O"
+    },
+    {
+      "scene_id": "s042",
+      "page": 10,
+      "characters": [
+        "bellerophon"
+      ],
+      "background": "corinth_coast",
+      "panel_prompt": "Somber golden-hour wide shot: older, humble Bellerophon walking slowly and alone with a wooden walking staff along a quiet dusty country road, reflecting sadly on his lost pride. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.",
+      "text_preview": "He could not go on great adventures as he did before. He spent the rest of his life walking from place to place. He was sad and alone. He ha"
+    },
+    {
+      "scene_id": "s043",
+      "page": 10,
+      "characters": [
+        "pegasus"
+      ],
+      "background": "night_sky_pegasus",
+      "panel_prompt": "Magical serene Mediterranean night sky above dark olive hills: thousands of crisp stars twinkle brightly, forming a delicate glowing constellation outline of winged Pegasus soaring across the cosmos. Characters: Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: crystal-clear deep indigo Mediterranean night sky brimming with crisp glowing stars and the faint Milky Way above dark olive-tree hills, serene stargazing atmosphere.",
+      "text_preview": "Today, we can still see Pegasus in the night sky. A group of stars is named after the famous flying horse. On a clear night, look up at the "
+    },
+    {
+      "scene_id": "s044",
+      "page": 11,
+      "characters": [
+        "bellerophon",
+        "pegasus",
+        "athena"
+      ],
+      "background": "peirene_spring",
+      "panel_prompt": "Warm sunlit mythic reflection scene: Bellerophon standing humbly beside Pegasus with the golden bridle gleaming gently, remembering the kindness of Athena and his loyal friend. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; Athena, the serene Greek goddess of wisdom (175cm, graceful noble stature), calm luminous gray-blue eyes, long dark wavy hair flowing beneath a pushed-back Corinthian bronze-and-gold helmet, wearing a flowing ivory pleated ancient Greek chiton with a softly gleaming golden breastplate mantle and leather sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.",
+      "text_preview": "11. What Can We Learn? Bellerophon was strong, brave, and smart. He did many great things. He helped people and fought a terrible monster. B"
+    },
+    {
+      "scene_id": "s045",
+      "page": 11,
+      "characters": [
+        "modern_kid"
+      ],
+      "background": "modern_school_park",
+      "panel_prompt": "Joyful modern 35mm sunlit photograph: Mia (9yo girl in yellow-navy striped t-shirt and denim shorts) beaming proudly as she crosses a grassy elementary school finish line and rides a bicycle along a sunny park path. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light.",
+      "text_preview": "Sometimes, we can be a little like Bellerophon. Maybe you win a race. Maybe you get a good grade at school. Maybe you learn to swim, ride a "
+    },
+    {
+      "scene_id": "s046",
+      "page": 11,
+      "characters": [
+        "modern_kid"
+      ],
+      "background": "modern_school_park",
+      "panel_prompt": "Heartwarming modern sunlit photograph: Mia smiling gratefully and saying thank you while her smiling parents, a kind elementary teacher, and a cheering school friend encourage her at a sunny park picnic bench. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light.",
+      "text_preview": "But think about the people who helped you. Did your mom or dad help you? Did your teacher show you what to do? Did a friend tell you not to "
+    },
+    {
+      "scene_id": "s047",
+      "page": 11,
+      "characters": [
+        "modern_kid"
+      ],
+      "background": "modern_school_park",
+      "panel_prompt": "Warm candid modern photograph on a sunny school playground: Mia offering a helping hand to pull up a classmate and sharing a friendly high-five with classmates, showing kindness and teamwork. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light.",
+      "text_preview": "You do not have to be better than everyone else. You can be good at something and still be kind to others. You can be strong and still ask f"
+    },
+    {
+      "scene_id": "s048",
+      "page": 11,
+      "characters": [
+        "modern_kid"
+      ],
+      "background": "modern_school_park",
+      "panel_prompt": "Inspiring golden-hour portrait in a sunny neighborhood park: Mia looking happily up toward soft glowing afternoon clouds with a brave, kind smile, subtle winged cloud shape drifting in the warm blue sky. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light.",
+      "text_preview": "Be brave. Be kind. Believe in yourself. Be thankful. And never be too proud. You don't need wings to be a hero. You just need a brave and ki"
+    }
+  ],
+  "sheets_2x2": [
+    {
+      "sheet_id": "sheet_01",
+      "scene_ids": [
+        "s001",
+        "s002",
+        "s003",
+        "s004"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Wide establishing shot of Bellerophon standing proudly on a sunlit limestone terrace overlooking the sparkling coastal city of Corinth and the turquoise Aegean Sea. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.\n- Panel 2 (Top-Right): Bellerophon smiling joyfully as he rides a lively brown horse along a scenic sunlit coastal meadow path near Corinth, sea breeze in his hair. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.\n- Panel 3 (Bottom-Left): Medium shot of young Bellerophon looking out toward the distant mountains with hopeful determination, speaking aloud his dream of becoming a great hero who helps people. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.\n- Panel 4 (Bottom-Right): Bellerophon walking down a dusty olive-lined road away from Corinth toward the horizon as soft dramatic clouds gather in the distance, hinting at coming challenges. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight."
+    },
+    {
+      "sheet_id": "sheet_02",
+      "scene_ids": [
+        "s005",
+        "s006",
+        "s007",
+        "s008"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Warm sunlit palace courtyard where King Proetus welcomes Bellerophon with open arms beside a modest wooden table set with bread, olives, and fruit. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.\n- Panel 2 (Top-Right): In a columned stone corridor of the palace, the Queen of Proetus looks fondly toward Bellerophon, while Bellerophon politely turns away with a respectful, uncomfortable expression. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Queen of Proetus, an elegant 35-year-old ancient Mediterranean Greek queen (166cm, slender regal posture), dark wavy hair styled in an ornate braided Greek updo with golden pins, sharp expressive dark eyes, wearing a flowing royal plum-purple pleated ancient Greek peplos gown with gold trim and golden sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.\n- Panel 3 (Bottom-Left): Inside the palace hall, the angry Queen of Proetus leans forward dramatically telling a false accusation to King Proetus, who listens with a shocked, darkening brow. Characters: Queen of Proetus, an elegant 35-year-old ancient Mediterranean Greek queen (166cm, slender regal posture), dark wavy hair styled in an ornate braided Greek updo with golden pins, sharp expressive dark eyes, wearing a flowing royal plum-purple pleated ancient Greek peplos gown with gold trim and golden sandals; King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.\n- Panel 4 (Bottom-Right): King Proetus glares angrily from his stone throne while Bellerophon stands quietly across the sunlit hall looking confused and hurt by the unfair accusation. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor."
+    },
+    {
+      "sheet_id": "sheet_03",
+      "scene_ids": [
+        "s009",
+        "s010",
+        "s011",
+        "s012"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Close-medium shot of King Proetus alone at a wooden palace desk, writing a secret message on folded parchment and sealing it with red wax. Characters: King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.\n- Panel 2 (Top-Right): King Proetus hands the wax-sealed folded letter to trusting Bellerophon in the columned hall; Bellerophon accepts it politely with a helpful nod. Characters: King Proetus, a dignified 45-year-old Mediterranean ancient Greek king (182cm, broad-shouldered build), neat dark graying hair and short trimmed beard, stern furrowed brow, wearing an ivory linen tunic draped with a deep crimson-and-gold-trimmed wool himation mantle, a hammered bronze-gold royal diadem, and brown leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Greek stone palace courtyard and columned hall of King Proetus, warm ochre limestone walls, terracotta fresco borders, draped linen curtains, sunlit marble floor.\n- Panel 3 (Bottom-Left): Bellerophon journeys across green hills and arrives at the grand stone palace of Lycia, where elderly King Iobates warmly welcomes him to a friendly feast. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.\n- Panel 4 (Bottom-Right): King Iobates breaks the wax seal and reads the shocking letter with wide, alarmed eyes in the foreground, while innocent Bellerophon chats peacefully in the sunlit background. Characters: King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight."
+    },
+    {
+      "sheet_id": "sheet_04",
+      "scene_ids": [
+        "s013",
+        "s014",
+        "s015",
+        "s016"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): On the mountain-view terrace of the Lycian palace, King Iobates points toward distant smoky hills as he assigns Bellerophon the dangerous mission to fight the Chimera. Characters: King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.\n- Panel 2 (Top-Right): Dramatic PG live-action wide shot of the Chimera standing on a rocky crag—lion head, mountain goat head on its back, serpent tail—breathing a bright arc of golden fire into the sky. Characters: The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.\n- Panel 3 (Bottom-Left): Frightened ancient Greek villagers and strong men watching nervously from their stone doorways as a distant glow and smoke rise from the hills beyond their village. Characters: The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.\n- Panel 4 (Bottom-Right): Bellerophon sitting thoughtfully on a stone wall at dusk, chin resting in his hand, looking worried yet determined as he realizes he needs a special friend to help him. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight."
+    },
+    {
+      "sheet_id": "sheet_05",
+      "scene_ids": [
+        "s017",
+        "s018",
+        "s019",
+        "s020"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Breathtaking sunlit shot of pure-white Pegasus galloping across a sunlit Greek meadow and lifting effortlessly into the bright blue sky with his grand white feathered wings. Characters: Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.\n- Panel 2 (Top-Right): Bellerophon hiding gently behind an olive tree near a sunlit clearing, gazing in pure awe and wonder as magnificent winged Pegasus stands peacefully nearby. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.\n- Panel 3 (Bottom-Left): Bellerophon reaches out a gentle hand walking slowly toward Pegasus, but the startled white winged horse spreads his wide wings and soars up into the sky. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.\n- Panel 4 (Bottom-Right): Bellerophon sitting on a mossy rock beside the quiet clearing looking sad yet resilient, gazing up at the bright empty sky with quiet determination not to give up. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight."
+    },
+    {
+      "sheet_id": "sheet_06",
+      "scene_ids": [
+        "s021",
+        "s022",
+        "s023",
+        "s024"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Soft dreamlike golden-lit scene: Bellerophon sleeps peacefully beneath an olive tree while luminous goddess Athena appears gently in his dream, offering a gleaming golden bridle. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Athena, the serene Greek goddess of wisdom (175cm, graceful noble stature), calm luminous gray-blue eyes, long dark wavy hair flowing beneath a pushed-back Corinthian bronze-and-gold helmet, wearing a flowing ivory pleated ancient Greek chiton with a softly gleaming golden breastplate mantle and leather sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.\n- Panel 2 (Top-Right): Morning sunlight: Bellerophon wakes up with a joyful, amazed expression, holding the real gleaming braided golden bridle resting in his hands. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.\n- Panel 3 (Bottom-Left): At the crystal-clear Spring of Peirene shaded by olive trees, Bellerophon approaches calmly in a soft posture as Pegasus drinks cool water, gently slipping the golden bridle over Pegasus. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight.\n- Panel 4 (Bottom-Right): Pegasus stands calm and trusting as Bellerophon climbs onto his back; Pegasus spreads his enormous white feathered wings and launches upward with a mighty flap. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight."
+    },
+    {
+      "sheet_id": "sheet_07",
+      "scene_ids": [
+        "s025",
+        "s026",
+        "s027",
+        "s028"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Exhilarating aerial shot: Bellerophon laughing with joy in the wind atop flying Pegasus high above tiny green trees, hills, and sunlit coastal houses far below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.\n- Panel 2 (Top-Right): Bellerophon riding Pegasus high over rugged Lycian hills and rivers, spotting the giant Chimera prowling in the rocky valley far below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.\n- Panel 3 (Bottom-Left): Dynamic PG action shot: the Chimera roars and shoots a bright plume of golden fire skyward while agile Pegasus banks swiftly upward, keeping Bellerophon safely above the flames. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.\n- Panel 4 (Bottom-Right): Bellerophon grips tightly with his wooden-shafted bronze spear as Pegasus swoops bravely downward from the bright sun toward the tiring Chimera below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; The Chimera, an imposing PG family-friendly live-action mythological beast (Narnia fantasy film style, dramatic not gory, 210cm tall), muscular tawny lion body with a fierce golden-brown maned lion head, a curved-horn mountain goat head rising cleanly from its upper back, and a thick bronze-green scaled serpent tail, warm amber fire glow inside its lion mouth. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon."
+    },
+    {
+      "sheet_id": "sheet_08",
+      "scene_ids": [
+        "s029",
+        "s030",
+        "s031",
+        "s032"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Heroic teamwork: Bellerophon and Pegasus soar triumphantly above the clearing smoke as the defeated Chimera retreats and collapses in the distant dusty valley (child-safe, no gore). Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.\n- Panel 2 (Top-Right): Joyful sunlit celebration outside a Greek village: smiling villagers cheer and wave from their homes while Bellerophon warmly pats Pegasus's neck with gratitude. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.\n- Panel 3 (Bottom-Left): Bellerophon returns safely to the Lycian palace courtyard; King Iobates stands up in total astonishment, eyes wide in disbelief that Bellerophon survived. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.\n- Panel 4 (Bottom-Right): Montage-like epic wide shot of Bellerophon and Pegasus soaring swiftly over rocky mountain passes and sunlit plains, outmaneuvering distant ancient warriors below (PG non-violent adventure tone). Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon."
+    },
+    {
+      "sheet_id": "sheet_09",
+      "scene_ids": [
+        "s033",
+        "s034",
+        "s035",
+        "s036"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): In the sunlit palace hall of Lycia, humble King Iobates places a respectful hand on Bellerophon's shoulder, gesturing warmly toward his smiling daughter and the sunlit kingdom beyond. Characters: King Iobates of Lycia, a wise 58-year-old weathered Mediterranean elder king (176cm), silver-white receding hair and full neatly groomed silver-gray beard, deep thoughtful eyes, wearing a rich ochre-gold and forest-green ancient Lycian royal robe with geometric woven trim, a modest hammered gold circlet, and leather sandals; Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.\n- Panel 2 (Top-Right): Peaceful golden-hour scene at a lovely Greek stone villa garden: Bellerophon smiling warmly beside his family with loyal Pegasus standing affectionately near the olive trees. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.\n- Panel 3 (Bottom-Left): Years later, slightly more mature Bellerophon in finer gold-trimmed cloak walks through a cheering Greek plaza where admiring townspeople applaud him; a proud smirk begins to form on his face. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight.\n- Panel 4 (Bottom-Right): Bellerophon stands boastfully on a high marble balcony with hands on his hips and chin raised arrogantly, ignoring the distant temple of Athena and Pegasus waiting quietly below. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: ancient Anatolian-Greek stone palace of King Iobates in Lycia with open mountain-view terrace, cedar beams, carved limestone arches, cypress trees, warm golden sunlight."
+    },
+    {
+      "sheet_id": "sheet_10",
+      "scene_ids": [
+        "s037",
+        "s038",
+        "s039",
+        "s040"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Bellerophon points ambitiously up toward the distant cloud-wreathed summit of Mount Olympus and climbs onto hesitant Pegasus, urging the winged horse skyward. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere.\n- Panel 2 (Top-Right): High above a vast sea of clouds near Mount Olympus, Bellerophon and Pegasus fly higher and higher while majestic bearded Zeus looks down from the sunlit cloud peaks with a stern, displeased gaze. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; Zeus, the towering king of the Greek gods (192cm, powerful regal physique), thick wavy silver-white hair and majestic full silver beard, piercing sky-blue eyes, wearing a grand draped pure-white ancient Greek mantle with woven gold borders over one shoulder and classic leather sandals. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere.\n- Panel 3 (Bottom-Left): High among bright sunlit clouds, a tiny glowing golden gadfly darts near Pegasus's flank; startled Pegasus bucks sharply and spreads his wings in surprise as Bellerophon loses his grip. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere.\n- Panel 4 (Bottom-Right): Dramatic child-safe wide shot: Bellerophon tumbles downward through soft white clouds above green mountains while Pegasus flies upward away into the distant golden sky. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: towering snow-dusted peaks of Mount Olympus rising above a vast sunlit sea of billowing white clouds, golden sunbeams piercing deep azure sky, awe-inspiring celestial atmosphere."
+    },
+    {
+      "sheet_id": "sheet_11",
+      "scene_ids": [
+        "s041",
+        "s042",
+        "s043",
+        "s044"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): On a quiet grassy meadow below the mountains, bruised and dusty Bellerophon sits up weakly on the ground, reaching one hand toward the empty sky where Pegasus has vanished. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: dramatic rocky Lycian valley and scorched dry hills beneath a vast sunlit sky with wispy smoke plumes, rugged limestone crags, golden dry grass, epic Mediterranean mountain horizon.\n- Panel 2 (Top-Right): Somber golden-hour wide shot: older, humble Bellerophon walking slowly and alone with a wooden walking staff along a quiet dusty country road, reflecting sadly on his lost pride. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals. Setting: sunlit ancient Greek coastal city of Corinth overlooking the sparkling turquoise Aegean Sea, limestone columns, olive groves, terracotta roofs, warm Mediterranean sunlight.\n- Panel 3 (Bottom-Left): Magical serene Mediterranean night sky above dark olive hills: thousands of crisp stars twinkle brightly, forming a delicate glowing constellation outline of winged Pegasus soaring across the cosmos. Characters: Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings. Setting: crystal-clear deep indigo Mediterranean night sky brimming with crisp glowing stars and the faint Milky Way above dark olive-tree hills, serene stargazing atmosphere.\n- Panel 4 (Bottom-Right): Warm sunlit mythic reflection scene: Bellerophon standing humbly beside Pegasus with the golden bridle gleaming gently, remembering the kindness of Athena and his loyal friend. Characters: Bellerophon, a 20-year-old Mediterranean Greek young man (178cm, athletic slender build), warm olive skin, shoulder-length wavy dark chestnut hair, earnest hazel-brown eyes, wearing a woven cream linen ancient Greek chiton tunic with terracotta geometric trim, a worn brown leather belt and leather bracers, a deep indigo travel cloak clasped with bronze, and laced brown leather Greek sandals; Pegasus, a majestic pure-white Arabian-Andalusian winged stallion (165cm at shoulder, 460cm wingspan), luminous silky white coat, flowing silver-white mane and tail, gentle intelligent dark eyes, two grand anatomically believable pure-white feathered eagle-like wings; Athena, the serene Greek goddess of wisdom (175cm, graceful noble stature), calm luminous gray-blue eyes, long dark wavy hair flowing beneath a pushed-back Corinthian bronze-and-gold helmet, wearing a flowing ivory pleated ancient Greek chiton with a softly gleaming golden breastplate mantle and leather sandals. Setting: serene ancient Greek natural limestone spring of Peirene shaded by olive and laurel trees, crystal-clear turquoise pool rippling over pale stones, dappled morning sunlight."
+    },
+    {
+      "sheet_id": "sheet_12",
+      "scene_ids": [
+        "s045",
+        "s046",
+        "s047",
+        "s048"
+      ],
+      "prompt": "A 16:9 widescreen 2x2 four-panel storyboard sheet on a pure solid white (#FFFFFF) canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid ONLY in the left 86% of the 16:9 image, separated by crisp thin white dividing lines. Leave the entire rightmost 14% of the 16:9 image as completely empty solid pure white (#FFFFFF) blank margin space with nothing drawn in it. Style for all 4 panels: Photorealistic 35mm Kodak film photography, epic family-friendly live-action mythological film still (PG Narnia and Harry Potter tone, natural daylight, authentic ancient Mediterranean textures, real skin and woven linen fabrics, cinematic yet child-safe). NO text, NO letters, NO captions, NO speech bubbles, NO borders, NO panel numbers.\n- Panel 1 (Top-Left): Joyful modern 35mm sunlit photograph: Mia (9yo girl in yellow-navy striped t-shirt and denim shorts) beaming proudly as she crosses a grassy elementary school finish line and rides a bicycle along a sunny park path. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light.\n- Panel 2 (Top-Right): Heartwarming modern sunlit photograph: Mia smiling gratefully and saying thank you while her smiling parents, a kind elementary teacher, and a cheering school friend encourage her at a sunny park picnic bench. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light.\n- Panel 3 (Bottom-Left): Warm candid modern photograph on a sunny school playground: Mia offering a helping hand to pull up a classmate and sharing a friendly high-five with classmates, showing kindness and teamwork. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light.\n- Panel 4 (Bottom-Right): Inspiring golden-hour portrait in a sunny neighborhood park: Mia looking happily up toward soft glowing afternoon clouds with a brave, kind smile, subtle winged cloud shape drifting in the warm blue sky. Characters: Mia, a cheerful 9-year-old elementary school child (135cm, slender active build), warm friendly smile, dark brown hair in a neat casual ponytail, wearing a bright sunny-yellow and navy striped cotton t-shirt, comfortable denim shorts, and worn white canvas sneakers. Setting: bright sunny modern neighborhood park, elementary school running track, cheerful sunlit classroom, and leafy bike path in warm natural afternoon light."
+    }
+  ]
+}

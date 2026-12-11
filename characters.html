@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>캐릭터·크리처 일관성 시트 — Bellerophon and the Flying Horse</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+  
+  :root {
+    --font-serif: 'Cormorant Garamond', 'EB Garamond', Georgia, serif;
+    --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+    --bg: #F3EFE6; --card: #FCF9F2; --top: rgba(252,249,242,0.94);
+    --text: #221E18; --muted: #6D6559; --accent: #B68A1E; --accent-soft: rgba(182,138,30,0.14);
+    --border: rgba(45,38,28,0.12); --shadow: 0 10px 28px rgba(34,28,18,0.07);
+  }
+  [data-theme="sepia"] {
+    --bg: #E8DCC5; --card: #F3E9D6; --top: rgba(243,233,214,0.94);
+    --text: #2F2417; --muted: #6C5840; --accent: #9E6E1E; --border: rgba(65,45,22,0.15);
+  }
+  [data-theme="night"] {
+    --bg: #121417; --card: #1A1D21; --top: rgba(24,27,32,0.94);
+    --text: #E7E1D6; --muted: #A39D92; --accent: #E2B94D; --accent-soft: rgba(226,185,77,0.16);
+    --border: rgba(255,250,240,0.11); --shadow: 0 12px 34px rgba(0,0,0,0.45);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-ui); line-height: 1.55; }
+  .sub-top {
+    position: sticky; top: 0; z-index: 50; background: var(--top); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border); padding: 10px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .sub-nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .nav-pill {
+    text-decoration: none; color: var(--text); font-size: 0.86rem; font-weight: 500;
+    padding: 6px 12px; border-radius: 999px; border: 1px solid transparent; transition: all 0.16s ease;
+  }
+  .nav-pill:hover { background: var(--accent-soft); }
+  .nav-pill.active { background: var(--accent); color: #fff; font-weight: 600; }
+  .theme-switch { display: flex; gap: 4px; }
+  .theme-btn {
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    padding: 5px 10px; border-radius: 8px; cursor: pointer; font-size: 0.8rem;
+  }
+  .theme-btn.active { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 26px 20px 64px; }
+  .hero { margin-bottom: 22px; }
+  .hero h1 { font-family: var(--font-serif); font-size: clamp(1.75rem, 3vw, 2.4rem); margin: 0 0 6px; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0; }
+  .tab-btn {
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    padding: 8px 16px; border-radius: 999px; cursor: pointer; font-size: 0.88rem; font-weight: 500;
+  }
+  .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+  }
+  .card-img-wrap { aspect-ratio: 16 / 9; background: #202327; overflow: hidden; cursor: zoom-in; }
+  .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
+  .card-img-wrap:hover img { transform: scale(1.02); }
+  .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card-title { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .card-title h3 { margin: 0; font-size: 1.12rem; }
+  .badge { font-size: 0.76rem; padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .meta-line { font-size: 0.86rem; color: var(--muted); }
+  .evidence { font-size: 0.82rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: 10px; }
+  .page-links { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+  .page-chip {
+    text-decoration: none; font-size: 0.76rem; padding: 3px 8px; border-radius: 6px;
+    border: 1px solid var(--border); color: var(--text); background: var(--bg);
+  }
+  .page-chip:hover { border-color: var(--accent); color: var(--accent); }
+  .copy-btn {
+    margin-top: auto; align-self: flex-start; border: 1px solid var(--border); background: var(--bg);
+    color: var(--text); padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; font-weight: 500;
+  }
+  .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .lightbox {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 200;
+    display: none; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); }
+  .toast {
+    position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px);
+    background: #221E18; color: #fff; padding: 9px 18px; border-radius: 999px; font-size: 0.86rem;
+    opacity: 0; pointer-events: none; transition: all 0.2s ease; z-index: 300;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .scale-chart { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-top: 22px; box-shadow: var(--shadow); }
+  .scale-row { display: grid; grid-template-columns: 160px 1fr 70px; align-items: center; gap: 12px; margin: 10px 0; font-size: 0.88rem; }
+  .bar-track { height: 14px; background: var(--bg); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent), #D8A73B); border-radius: 999px; }
+  .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  
+  <header class="sub-top">
+    <nav class="sub-nav"><a class="nav-pill" href="index.html">📖 본문 리더</a>
+<a class="nav-pill active" href="characters.html">캐릭터 (9)</a>
+<a class="nav-pill" href="backgrounds.html">배경 (8)</a>
+<a class="nav-pill" href="vocabulary.html">단어장 (82)</a>
+<a class="nav-pill" href="activities.html">말하기 활동</a></nav>
+    <div class="theme-switch">
+      <button class="theme-btn" data-t="paper">페이퍼</button>
+      <button class="theme-btn" data-t="sepia">세피아</button>
+      <button class="theme-btn" data-t="night">다크</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>캐릭터 · 크리처 일관성 시트 (실사 고정)</h1>
+      <p>35mm Kodak 가족용 판타지 실사 톤(PG)으로 고정된 9개체 단독 턴어라운드 시트 및 2종 신장·체격 비교 라인업입니다. 이미지를 클릭하면 고해상도로 확대됩니다.</p>
+    </section>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="viewIndividual">인물·크리처 시트 (9)</button>
+      <button class="tab-btn" id="viewHeight">키 · 체격 비교 시트 (2)</button>
+    </div>
+
+    <div id="individualSection">
+      <div class="tabs" id="groupFilters"></div>
+      <div class="grid" id="charGrid"></div>
+    </div>
+
+    <div id="heightSection" class="hidden">
+      <div class="grid" id="heightGrid" style="grid-template-columns: repeat(auto-fill, minmax(480px, 1fr));"></div>
+      <div class="scale-chart" id="scaleChart"></div>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox"><img id="lbImg" alt="확대 보기" /></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="data/characters_data.js"></script>
+  <script>
+  
+  const STORAGE_KEY = 'bellerophon_reader_v1';
+  function getSavedState() { try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch { return {}; } }
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    document.querySelectorAll('.theme-btn').forEach(b => b.classList.toggle('active', b.dataset.t === t));
+    const s = getSavedState(); s.theme = t;
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); } catch {}
+  }
+  applyTheme(getSavedState().theme || 'paper');
+  document.querySelectorAll('.theme-btn').forEach(b => b.addEventListener('click', () => applyTheme(b.dataset.t)));
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2200);
+  }
+  function openLightbox(src) {
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lbImg').src = src;
+    lb.classList.add('open');
+  }
+  const lb = document.getElementById('lightbox');
+  if (lb) lb.addEventListener('click', () => lb.classList.remove('open'));
+
+  const DATA = window.CHARACTERS_DATA;
+  let currentGroup = 'all';
+
+  const groups = [
+    { id: 'all', label: '전체 (' + DATA.characters.length + ')' },
+    { id: 'hero', label: '주인공 & 동료' },
+    { id: 'royalty', label: '왕실 인물' },
+    { id: 'gods', label: '올림포스의 신들' },
+    { id: 'monster', label: '신화 속 괴물' },
+    { id: 'modern', label: 'Ch 11 현대 일상' }
+  ];
+
+  function renderFilters() {
+    const wrap = document.getElementById('groupFilters');
+    wrap.innerHTML = groups.map(g =>
+      `<button class="tab-btn ${currentGroup === g.id ? 'active' : ''}" data-g="${g.id}">${g.label}</button>`
+    ).join('');
+    wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      currentGroup = b.dataset.g;
+      renderFilters();
+      renderChars();
+    }));
+  }
+
+  function renderChars() {
+    const list = currentGroup === 'all' ? DATA.characters : DATA.characters.filter(c => c.group === currentGroup);
+    document.getElementById('charGrid').innerHTML = list.map(c => `
+      <article class="card">
+        <div class="card-img-wrap" onclick="openLightbox('${c.sheet}')">
+          <img src="${c.sheet}" alt="${c.name} turnaround sheet" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <div class="card-title">
+            <h3>${c.name} <span style="font-weight:400;color:var(--muted);font-size:0.9rem;">${c.koreanName}</span></h3>
+            <span class="badge">${c.isCreature ? '어깨 ' + c.heightCm + 'cm' : c.heightCm + 'cm'}</span>
+          </div>
+          <div class="meta-line"><strong>${c.role}</strong> · ${c.groupLabel}</div>
+          <div class="meta-line">${c.visual}</div>
+          <div class="evidence">${c.evidence}</div>
+          <div class="page-links">
+            ${c.pages.map(p => `<a class="page-chip" href="index.html#page=${p}">Ch.${p}</a>`).join('')}
+          </div>
+          <button class="copy-btn" data-prompt="${encodeURIComponent(c.prompt)}">영문 일관성 프롬프트 복사</button>
+        </div>
+      </article>
+    `).join('');
+    document.querySelectorAll('.copy-btn').forEach(btn => btn.addEventListener('click', () => {
+      navigator.clipboard.writeText(decodeURIComponent(btn.dataset.prompt));
+      showToast('영문 일관성 토큰이 복사되었습니다.');
+    }));
+  }
+
+  function renderHeights() {
+    document.getElementById('heightGrid').innerHTML = DATA.heightSheets.map(h => `
+      <article class="card">
+        <div class="card-img-wrap" onclick="openLightbox('${h.path}')">
+          <img src="${h.path}" alt="${h.title}" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3 style="margin:0;">${h.title}</h3>
+          <div class="meta-line">${h.lineup}</div>
+        </div>
+      </article>
+    `).join('');
+
+    const sorted = [...DATA.characters].sort((a, b) => b.heightCm - a.heightCm);
+    const maxCm = sorted[0].heightCm;
+    document.getElementById('scaleChart').innerHTML =
+      '<h3 style="margin:0 0 12px;">신장 · 어깨높이 비교 스케일 (cm)</h3>' +
+      sorted.map(c => `
+        <div class="scale-row">
+          <div><strong>${c.name}</strong> <span style="color:var(--muted);font-size:0.78rem;">${c.isCreature ? '(어깨)' : ''}</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.round(c.heightCm / maxCm * 100)}%"></div></div>
+          <div style="text-align:right;font-weight:600;">${c.heightCm} cm</div>
+        </div>
+      `).join('');
+  }
+
+  document.getElementById('viewIndividual').addEventListener('click', () => {
+    document.getElementById('viewIndividual').classList.add('active');
+    document.getElementById('viewHeight').classList.remove('active');
+    document.getElementById('individualSection').classList.remove('hidden');
+    document.getElementById('heightSection').classList.add('hidden');
+  });
+  document.getElementById('viewHeight').addEventListener('click', () => {
+    document.getElementById('viewHeight').classList.add('active');
+    document.getElementById('viewIndividual').classList.remove('active');
+    document.getElementById('heightSection').classList.remove('hidden');
+    document.getElementById('individualSection').classList.add('hidden');
+  });
+
+  renderFilters();
+  renderChars();
+  renderHeights();
+  </script>
+</body>
+</html>

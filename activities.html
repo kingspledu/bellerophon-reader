@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>말하기 활동 — Let's Talk! &amp; Remember the Lesson</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=EB+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+  
+  :root {
+    --font-serif: 'Cormorant Garamond', 'EB Garamond', Georgia, serif;
+    --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+    --bg: #F3EFE6; --card: #FCF9F2; --top: rgba(252,249,242,0.94);
+    --text: #221E18; --muted: #6D6559; --accent: #B68A1E; --accent-soft: rgba(182,138,30,0.14);
+    --border: rgba(45,38,28,0.12); --shadow: 0 10px 28px rgba(34,28,18,0.07);
+  }
+  [data-theme="sepia"] {
+    --bg: #E8DCC5; --card: #F3E9D6; --top: rgba(243,233,214,0.94);
+    --text: #2F2417; --muted: #6C5840; --accent: #9E6E1E; --border: rgba(65,45,22,0.15);
+  }
+  [data-theme="night"] {
+    --bg: #121417; --card: #1A1D21; --top: rgba(24,27,32,0.94);
+    --text: #E7E1D6; --muted: #A39D92; --accent: #E2B94D; --accent-soft: rgba(226,185,77,0.16);
+    --border: rgba(255,250,240,0.11); --shadow: 0 12px 34px rgba(0,0,0,0.45);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-ui); line-height: 1.55; }
+  .sub-top {
+    position: sticky; top: 0; z-index: 50; background: var(--top); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border); padding: 10px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .sub-nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .nav-pill {
+    text-decoration: none; color: var(--text); font-size: 0.86rem; font-weight: 500;
+    padding: 6px 12px; border-radius: 999px; border: 1px solid transparent; transition: all 0.16s ease;
+  }
+  .nav-pill:hover { background: var(--accent-soft); }
+  .nav-pill.active { background: var(--accent); color: #fff; font-weight: 600; }
+  .theme-switch { display: flex; gap: 4px; }
+  .theme-btn {
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    padding: 5px 10px; border-radius: 8px; cursor: pointer; font-size: 0.8rem;
+  }
+  .theme-btn.active { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 26px 20px 64px; }
+  .hero { margin-bottom: 22px; }
+  .hero h1 { font-family: var(--font-serif); font-size: clamp(1.75rem, 3vw, 2.4rem); margin: 0 0 6px; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0; }
+  .tab-btn {
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    padding: 8px 16px; border-radius: 999px; cursor: pointer; font-size: 0.88rem; font-weight: 500;
+  }
+  .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+  }
+  .card-img-wrap { aspect-ratio: 16 / 9; background: #202327; overflow: hidden; cursor: zoom-in; }
+  .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
+  .card-img-wrap:hover img { transform: scale(1.02); }
+  .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card-title { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .card-title h3 { margin: 0; font-size: 1.12rem; }
+  .badge { font-size: 0.76rem; padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .meta-line { font-size: 0.86rem; color: var(--muted); }
+  .evidence { font-size: 0.82rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: 10px; }
+  .page-links { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+  .page-chip {
+    text-decoration: none; font-size: 0.76rem; padding: 3px 8px; border-radius: 6px;
+    border: 1px solid var(--border); color: var(--text); background: var(--bg);
+  }
+  .page-chip:hover { border-color: var(--accent); color: var(--accent); }
+  .copy-btn {
+    margin-top: auto; align-self: flex-start; border: 1px solid var(--border); background: var(--bg);
+    color: var(--text); padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; font-weight: 500;
+  }
+  .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .lightbox {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 200;
+    display: none; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); }
+  .toast {
+    position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px);
+    background: #221E18; color: #fff; padding: 9px 18px; border-radius: 999px; font-size: 0.86rem;
+    opacity: 0; pointer-events: none; transition: all 0.2s ease; z-index: 300;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .lesson-banner {
+    background: var(--card); border: 1px solid var(--accent); border-radius: 18px;
+    padding: 22px 24px; margin-bottom: 28px; box-shadow: var(--shadow);
+  }
+  .lesson-banner h2 { font-family: var(--font-serif); margin: 0 0 14px; font-size: 1.55rem; color: var(--accent); }
+  .lesson-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .lesson-item {
+    background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px 14px; font-family: 'EB Garamond', Georgia, serif; font-size: 1.12rem; font-weight: 600;
+  }
+  .talk-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .qa-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .qa-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 16px 18px; box-shadow: var(--shadow); cursor: pointer; transition: border-color 0.16s ease, transform 0.16s ease;
+  }
+  .qa-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .qa-num { font-size: 0.76rem; font-weight: 700; color: var(--accent); letter-spacing: 0.04em; }
+  .qa-q { font-family: 'EB Garamond', Georgia, serif; font-size: 1.24rem; font-weight: 600; margin: 6px 0 10px; }
+  .qa-hint { font-size: 0.8rem; color: var(--muted); }
+  .qa-a {
+    margin-top: 10px; padding: 10px 12px; border-radius: 10px;
+    background: var(--accent-soft); font-family: 'EB Garamond', Georgia, serif; font-size: 1.12rem;
+    display: none;
+  }
+  .qa-card.open .qa-a { display: block; }
+  .qa-card.open .qa-hint { display: none; }
+  </style>
+</head>
+<body>
+  
+  <header class="sub-top">
+    <nav class="sub-nav"><a class="nav-pill" href="index.html">📖 본문 리더</a>
+<a class="nav-pill" href="characters.html">캐릭터 (9)</a>
+<a class="nav-pill" href="backgrounds.html">배경 (8)</a>
+<a class="nav-pill" href="vocabulary.html">단어장 (82)</a>
+<a class="nav-pill active" href="activities.html">말하기 활동</a></nav>
+    <div class="theme-switch">
+      <button class="theme-btn" data-t="paper">페이퍼</button>
+      <button class="theme-btn" data-t="sepia">세피아</button>
+      <button class="theme-btn" data-t="night">다크</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Let's Talk! &amp; Remember the Lesson</h1>
+      <p>교사와 어린이가 함께 이야기 나누는 15개의 스몰토크 질문 카드와 이야기의 5가지 핵심 교훈입니다. 질문 카드를 클릭하면 모범 답안(Sample Answer)이 열립니다.</p>
+    </section>
+
+    <section class="lesson-banner">
+      <h2>Remember the Lesson</h2>
+      <div class="lesson-list" id="lessonList"></div>
+    </section>
+
+    <div class="talk-controls">
+      <h2 style="font-family:var(--font-serif);margin:0;font-size:1.55rem;">Small Talk Questions (15)</h2>
+      <div style="display:flex;gap:8px;">
+        <button class="tab-btn" id="btnShowAll">모범답안 전체 보기</button>
+        <button class="tab-btn" id="btnHideAll">모범답안 전체 숨기기</button>
+      </div>
+    </div>
+    <div class="qa-grid" id="qaGrid"></div>
+  </main>
+  <div class="toast" id="toast"></div>
+
+  <script src="data/activities_data.js"></script>
+  <script>
+  
+  const STORAGE_KEY = 'bellerophon_reader_v1';
+  function getSavedState() { try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch { return {}; } }
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    document.querySelectorAll('.theme-btn').forEach(b => b.classList.toggle('active', b.dataset.t === t));
+    const s = getSavedState(); s.theme = t;
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); } catch {}
+  }
+  applyTheme(getSavedState().theme || 'paper');
+  document.querySelectorAll('.theme-btn').forEach(b => b.addEventListener('click', () => applyTheme(b.dataset.t)));
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2200);
+  }
+  function openLightbox(src) {
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lbImg').src = src;
+    lb.classList.add('open');
+  }
+  const lb = document.getElementById('lightbox');
+  if (lb) lb.addEventListener('click', () => lb.classList.remove('open'));
+
+  const ACT = window.ACTIVITIES_DATA;
+  document.getElementById('lessonList').innerHTML = ACT.lessons.map((l, i) =>
+    `<div class="lesson-item">${i + 1}. ${l}</div>`
+  ).join('');
+
+  document.getElementById('qaGrid').innerHTML = ACT.talkQuestions.map(q => `
+    <article class="qa-card" onclick="this.classList.toggle('open')">
+      <div class="qa-num">QUESTION ${String(q.no).padStart(2, '0')}</div>
+      <div class="qa-q">${q.question}</div>
+      <div class="qa-hint">클릭해서 Sample Answer 보기 ▾</div>
+      <div class="qa-a"><strong>Sample Answer:</strong> ${q.sample_answer}</div>
+    </article>
+  `).join('');
+
+  document.getElementById('btnShowAll').addEventListener('click', () =>
+    document.querySelectorAll('.qa-card').forEach(c => c.classList.add('open'))
+  );
+  document.getElementById('btnHideAll').addEventListener('click', () =>
+    document.querySelectorAll('.qa-card').forEach(c => c.classList.remove('open'))
+  );
+  </script>
+</body>
+</html>

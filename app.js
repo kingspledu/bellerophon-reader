@@ -551,8 +551,12 @@
 
   function goToScene(oneBasedNum, direction = 0) {
     const idx = Math.max(0, Math.min(TOTAL_SCENES - 1, (Number(oneBasedNum) || 1) - 1));
-    renderSpreadScene(direction || (idx > state.currentScene ? 1 : (idx < state.currentScene ? -1 : 0)));
+    const prev = state.currentScene;
+    state.currentScene = idx;
+    renderSpreadScene(direction || (idx > prev ? 1 : (idx < prev ? -1 : 0)));
   }
+  window.READER_GO_TO_SCENE = (n) => goToScene(n, 1);
+  window.READER_GO_TO_PAGE = (p) => { if (typeof goToPage === 'function') goToPage(p); };
 
   // Switch reading mode
   function setMode(mode) {

@@ -1,0 +1,2552 @@
+{
+  "edition": "storyteller",
+  "voice": "Sadachbia",
+  "chapter": 11,
+  "duration": 114.862,
+  "timing_coverage": 0.917,
+  "gain_db": -2.838,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment; independent leveled 192k MP3; browser-only paragraph cuts",
+  "segments": [
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0000_C11_S214_STORYTELLER_50798527c4fa.mp3",
+      "order": 0,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s214",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon was strong, brave, and smart.",
+      "original_duration": 4.858,
+      "trim_start": 0.0,
+      "trim_end": 4.858,
+      "duration": 4.858,
+      "offset": 0.0,
+      "words": [
+        {
+          "scene": "s214",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.14
+        },
+        {
+          "scene": "s214",
+          "sentence": "",
+          "word": 1,
+          "text": "was",
+          "start": 1.14,
+          "end": 1.32
+        },
+        {
+          "scene": "s214",
+          "sentence": "",
+          "word": 2,
+          "text": "strong",
+          "start": 1.32,
+          "end": 1.88
+        },
+        {
+          "scene": "s214",
+          "sentence": "",
+          "word": 3,
+          "text": "brave",
+          "start": 2.38,
+          "end": 2.84
+        },
+        {
+          "scene": "s214",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 3.26,
+          "end": 3.56
+        },
+        {
+          "scene": "s214",
+          "sentence": "",
+          "word": 5,
+          "text": "smart",
+          "start": 3.56,
+          "end": 4.0
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0001_C11_S215_STORYTELLER_42f74b9662c7.mp3",
+      "order": 1,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s215",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He did many great things.",
+      "original_duration": 2.664,
+      "trim_start": 0.0,
+      "trim_end": 2.664,
+      "duration": 2.664,
+      "offset": 4.858,
+      "words": [
+        {
+          "scene": "s215",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s215",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": 0.4,
+          "end": 0.68
+        },
+        {
+          "scene": "s215",
+          "sentence": "",
+          "word": 2,
+          "text": "many",
+          "start": 0.68,
+          "end": 1.08
+        },
+        {
+          "scene": "s215",
+          "sentence": "",
+          "word": 3,
+          "text": "great",
+          "start": 1.08,
+          "end": 1.42
+        },
+        {
+          "scene": "s215",
+          "sentence": "",
+          "word": 4,
+          "text": "things",
+          "start": 1.42,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0002_C11_S216_STORYTELLER_a3fcb4921168.mp3",
+      "order": 2,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s216",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He helped people and fought a terrible monster.",
+      "original_duration": 3.944,
+      "trim_start": 0.0,
+      "trim_end": 3.944,
+      "duration": 3.944,
+      "offset": 7.522,
+      "words": [
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 1,
+          "text": "helped",
+          "start": 0.24,
+          "end": 0.56
+        },
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 2,
+          "text": "people",
+          "start": 0.56,
+          "end": 1.02
+        },
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.02,
+          "end": 1.42
+        },
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 4,
+          "text": "fought",
+          "start": 1.42,
+          "end": 1.8
+        },
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 5,
+          "text": "a",
+          "start": 1.8,
+          "end": 2.02
+        },
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 6,
+          "text": "terrible",
+          "start": 2.02,
+          "end": 2.7
+        },
+        {
+          "scene": "s216",
+          "sentence": "",
+          "word": 7,
+          "text": "monster",
+          "start": 2.7,
+          "end": 3.22
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0003_C11_S217_STORYTELLER_e04adac2b7ee.mp3",
+      "order": 3,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s217",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But he made one big mistake.",
+      "original_duration": 3.369,
+      "trim_start": 0.0,
+      "trim_end": 3.369,
+      "duration": 3.369,
+      "offset": 11.466,
+      "words": [
+        {
+          "scene": "s217",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s217",
+          "sentence": "",
+          "word": 1,
+          "text": "he",
+          "start": 0.38,
+          "end": 0.56
+        },
+        {
+          "scene": "s217",
+          "sentence": "",
+          "word": 2,
+          "text": "made",
+          "start": 0.56,
+          "end": 0.94
+        },
+        {
+          "scene": "s217",
+          "sentence": "",
+          "word": 3,
+          "text": "one",
+          "start": 0.94,
+          "end": 1.58
+        },
+        {
+          "scene": "s217",
+          "sentence": "",
+          "word": 4,
+          "text": "big",
+          "start": 1.58,
+          "end": 2.0
+        },
+        {
+          "scene": "s217",
+          "sentence": "",
+          "word": 5,
+          "text": "mistake",
+          "start": 2.0,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0004_C11_S218_STORYTELLER_efe3596b4790.mp3",
+      "order": 4,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s218",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "He forgot about the people and friends who helped him.",
+      "original_duration": 4.048,
+      "trim_start": 0.0,
+      "trim_end": 4.048,
+      "duration": 4.048,
+      "offset": 14.835,
+      "words": [
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 1,
+          "text": "forgot",
+          "start": 0.38,
+          "end": 0.96
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 2,
+          "text": "about",
+          "start": 0.96,
+          "end": 1.54
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.54,
+          "end": 1.74
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 4,
+          "text": "people",
+          "start": 1.74,
+          "end": 2.1
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 2.1,
+          "end": 2.42
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 6,
+          "text": "friends",
+          "start": 2.42,
+          "end": 2.8
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 7,
+          "text": "who",
+          "start": 2.8,
+          "end": 3.0
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 8,
+          "text": "helped",
+          "start": 3.0,
+          "end": 3.26
+        },
+        {
+          "scene": "s218",
+          "sentence": "",
+          "word": 9,
+          "text": "him",
+          "start": 3.26,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0005_C11_S219_STORYTELLER_a0bdf29041ef.mp3",
+      "order": 5,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s219",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Athena gave him the golden bridle.",
+      "original_duration": 3.97,
+      "trim_start": 0.0,
+      "trim_end": 3.97,
+      "duration": 3.97,
+      "offset": 18.883,
+      "words": [
+        {
+          "scene": "s219",
+          "sentence": "",
+          "word": 0,
+          "text": "Athena",
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "scene": "s219",
+          "sentence": "",
+          "word": 1,
+          "text": "gave",
+          "start": 0.84,
+          "end": 1.38
+        },
+        {
+          "scene": "s219",
+          "sentence": "",
+          "word": 2,
+          "text": "him",
+          "start": 1.38,
+          "end": 1.76
+        },
+        {
+          "scene": "s219",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 1.76,
+          "end": 1.92
+        },
+        {
+          "scene": "s219",
+          "sentence": "",
+          "word": 4,
+          "text": "golden",
+          "start": 1.92,
+          "end": 2.44
+        },
+        {
+          "scene": "s219",
+          "sentence": "",
+          "word": 5,
+          "text": "bridle",
+          "start": 2.44,
+          "end": 3.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0006_C11_S220_STORYTELLER_ccc80ce2e4ed.mp3",
+      "order": 6,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s220",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Pegasus helped him fight the Chimera.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 22.853,
+      "words": [
+        {
+          "scene": "s220",
+          "sentence": "",
+          "word": 0,
+          "text": "Pegasus",
+          "start": 0.0,
+          "end": 1.0
+        },
+        {
+          "scene": "s220",
+          "sentence": "",
+          "word": 1,
+          "text": "helped",
+          "start": 1.0,
+          "end": 1.44
+        },
+        {
+          "scene": "s220",
+          "sentence": "",
+          "word": 2,
+          "text": "him",
+          "start": 1.44,
+          "end": 1.88
+        },
+        {
+          "scene": "s220",
+          "sentence": "",
+          "word": 3,
+          "text": "fight",
+          "start": 1.88,
+          "end": 2.32
+        },
+        {
+          "scene": "s220",
+          "sentence": "",
+          "word": 4,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s220",
+          "sentence": "",
+          "word": 5,
+          "text": "Chimera",
+          "start": 2.58,
+          "end": 3.26
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0007_C11_S221_STORYTELLER_8c6d57b9eec1.mp3",
+      "order": 7,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s221",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Bellerophon could not have done everything alone.",
+      "original_duration": 4.414,
+      "trim_start": 0.0,
+      "trim_end": 4.414,
+      "duration": 4.414,
+      "offset": 26.875,
+      "words": [
+        {
+          "scene": "s221",
+          "sentence": "",
+          "word": 0,
+          "text": "Bellerophon",
+          "start": 0.0,
+          "end": 1.18
+        },
+        {
+          "scene": "s221",
+          "sentence": "",
+          "word": 1,
+          "text": "could",
+          "start": 1.18,
+          "end": 1.64
+        },
+        {
+          "scene": "s221",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 1.64,
+          "end": 1.98
+        },
+        {
+          "scene": "s221",
+          "sentence": "",
+          "word": 3,
+          "text": "have",
+          "start": 1.98,
+          "end": 2.18
+        },
+        {
+          "scene": "s221",
+          "sentence": "",
+          "word": 4,
+          "text": "done",
+          "start": 2.18,
+          "end": 2.34
+        },
+        {
+          "scene": "s221",
+          "sentence": "",
+          "word": 5,
+          "text": "everything",
+          "start": 2.34,
+          "end": 3.0
+        },
+        {
+          "scene": "s221",
+          "sentence": "",
+          "word": 6,
+          "text": "alone",
+          "start": 3.0,
+          "end": 3.42
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0008_C11_S222_STORYTELLER_c1c087f0c74a.mp3",
+      "order": 8,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s222",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Sometimes, we can be a little like Bellerophon.",
+      "original_duration": 4.022,
+      "trim_start": 0.0,
+      "trim_end": 4.022,
+      "duration": 4.022,
+      "offset": 31.289,
+      "words": [
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 0.86
+        },
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 1,
+          "text": "we",
+          "start": 1.32,
+          "end": 1.5
+        },
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 2,
+          "text": "can",
+          "start": 1.5,
+          "end": 1.66
+        },
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 3,
+          "text": "be",
+          "start": 1.66,
+          "end": 1.84
+        },
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 4,
+          "text": "a",
+          "start": 1.84,
+          "end": 1.98
+        },
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 5,
+          "text": "little",
+          "start": 1.98,
+          "end": 2.24
+        },
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 6,
+          "text": "like",
+          "start": 2.24,
+          "end": 2.56
+        },
+        {
+          "scene": "s222",
+          "sentence": "",
+          "word": 7,
+          "text": "Bellerophon",
+          "start": 2.56,
+          "end": 3.34
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0009_C11_S223_STORYTELLER_50b10923f0a4.mp3",
+      "order": 9,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s223",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Maybe you win a race.",
+      "original_duration": 2.612,
+      "trim_start": 0.0,
+      "trim_end": 2.612,
+      "duration": 2.612,
+      "offset": 35.311,
+      "words": [
+        {
+          "scene": "s223",
+          "sentence": "",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "scene": "s223",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.64,
+          "end": 1.0
+        },
+        {
+          "scene": "s223",
+          "sentence": "",
+          "word": 2,
+          "text": "win",
+          "start": 1.0,
+          "end": 1.26
+        },
+        {
+          "scene": "s223",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.26,
+          "end": 1.4
+        },
+        {
+          "scene": "s223",
+          "sentence": "",
+          "word": 4,
+          "text": "race",
+          "start": 1.4,
+          "end": 1.78
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0010_C11_S224_STORYTELLER_c6f75cf22ac5.mp3",
+      "order": 10,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s224",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Maybe you get a good grade at school.",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 37.923,
+      "words": [
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.58,
+          "end": 1.04
+        },
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 2,
+          "text": "get",
+          "start": 1.04,
+          "end": 1.22
+        },
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.22,
+          "end": 1.34
+        },
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 4,
+          "text": "good",
+          "start": 1.34,
+          "end": 1.54
+        },
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 5,
+          "text": "grade",
+          "start": 1.54,
+          "end": 1.9
+        },
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 6,
+          "text": "at",
+          "start": 1.9,
+          "end": 2.12
+        },
+        {
+          "scene": "s224",
+          "sentence": "",
+          "word": 7,
+          "text": "school",
+          "start": 2.12,
+          "end": 2.46
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0011_C11_S225_STORYTELLER_b62efebe00c8.mp3",
+      "order": 11,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s225",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Maybe you learn to swim, ride a bike, or play a new game.",
+      "original_duration": 3.03,
+      "trim_start": 0.0,
+      "trim_end": 3.03,
+      "duration": 3.03,
+      "offset": 41.475,
+      "words": [
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 1,
+          "text": "you",
+          "start": 0.48,
+          "end": 0.88
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 2,
+          "text": "learn",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 4,
+          "text": "swim",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 5,
+          "text": "ride",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 1.1,
+          "end": 1.22
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 7,
+          "text": "bike",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 8,
+          "text": "or",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 9,
+          "text": "play",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 10,
+          "text": "a",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 11,
+          "text": "new",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s225",
+          "sentence": "",
+          "word": 12,
+          "text": "game",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0012_C11_S226_STORYTELLER_af1fcf6eca68.mp3",
+      "order": 12,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s226",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You feel happy and proud.",
+      "original_duration": 3.186,
+      "trim_start": 0.0,
+      "trim_end": 3.186,
+      "duration": 3.186,
+      "offset": 44.504,
+      "words": [
+        {
+          "scene": "s226",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "s226",
+          "sentence": "",
+          "word": 1,
+          "text": "feel",
+          "start": 0.36,
+          "end": 0.64
+        },
+        {
+          "scene": "s226",
+          "sentence": "",
+          "word": 2,
+          "text": "happy",
+          "start": 0.64,
+          "end": 1.24
+        },
+        {
+          "scene": "s226",
+          "sentence": "",
+          "word": 3,
+          "text": "and",
+          "start": 1.24,
+          "end": 1.78
+        },
+        {
+          "scene": "s226",
+          "sentence": "",
+          "word": 4,
+          "text": "proud",
+          "start": 1.78,
+          "end": 2.3
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0013_C11_S227_STORYTELLER_a6cc05ef6fd9.mp3",
+      "order": 13,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s227",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "“Look at me!",
+      "original_duration": 1.854,
+      "trim_start": 0.0,
+      "trim_end": 1.854,
+      "duration": 1.854,
+      "offset": 47.691,
+      "words": [
+        {
+          "scene": "s227",
+          "sentence": "",
+          "word": 0,
+          "text": "Look",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "s227",
+          "sentence": "",
+          "word": 1,
+          "text": "at",
+          "start": 0.56,
+          "end": 0.82
+        },
+        {
+          "scene": "s227",
+          "sentence": "",
+          "word": 2,
+          "text": "me",
+          "start": 0.82,
+          "end": 1.12
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0014_C11_S228_STORYTELLER_36a8e6aa0dee.mp3",
+      "order": 14,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s228",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "I did it!”",
+      "original_duration": 1.671,
+      "trim_start": 0.0,
+      "trim_end": 1.671,
+      "duration": 1.671,
+      "offset": 49.545,
+      "words": [
+        {
+          "scene": "s228",
+          "sentence": "",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "scene": "s228",
+          "sentence": "",
+          "word": 1,
+          "text": "did",
+          "start": 0.5,
+          "end": 0.82
+        },
+        {
+          "scene": "s228",
+          "sentence": "",
+          "word": 2,
+          "text": "it",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0015_C11_S228_STORYTELLER_45e195612b03.mp3",
+      "order": 15,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s228",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "you say.",
+      "original_duration": 1.305,
+      "trim_start": 0.0,
+      "trim_end": 1.305,
+      "duration": 1.305,
+      "offset": 51.216,
+      "words": [
+        {
+          "scene": "s228",
+          "sentence": "",
+          "word": 0,
+          "text": "you",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "s228",
+          "sentence": "",
+          "word": 1,
+          "text": "say",
+          "start": 0.34,
+          "end": 0.66
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0016_C11_S229_STORYTELLER_bb889b3687a2.mp3",
+      "order": 16,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s229",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "And that is OK!",
+      "original_duration": 1.985,
+      "trim_start": 0.0,
+      "trim_end": 1.985,
+      "duration": 1.985,
+      "offset": 52.521,
+      "words": [
+        {
+          "scene": "s229",
+          "sentence": "",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "scene": "s229",
+          "sentence": "",
+          "word": 1,
+          "text": "that",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "scene": "s229",
+          "sentence": "",
+          "word": 2,
+          "text": "is",
+          "start": 0.48,
+          "end": 0.9
+        },
+        {
+          "scene": "s229",
+          "sentence": "",
+          "word": 3,
+          "text": "OK",
+          "start": 0.9,
+          "end": 1.28
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0017_C11_S230_STORYTELLER_f3ff83d32a6c.mp3",
+      "order": 17,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s230",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "It is good to be proud of yourself.",
+      "original_duration": 2.951,
+      "trim_start": 0.0,
+      "trim_end": 2.951,
+      "duration": 2.951,
+      "offset": 54.506,
+      "words": [
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 1,
+          "text": "is",
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 2,
+          "text": "good",
+          "start": 0.56,
+          "end": 0.88
+        },
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 3,
+          "text": "to",
+          "start": 0.88,
+          "end": 1.14
+        },
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 4,
+          "text": "be",
+          "start": 1.14,
+          "end": 1.28
+        },
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 5,
+          "text": "proud",
+          "start": 1.28,
+          "end": 1.58
+        },
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 6,
+          "text": "of",
+          "start": 1.58,
+          "end": 1.74
+        },
+        {
+          "scene": "s230",
+          "sentence": "",
+          "word": 7,
+          "text": "yourself",
+          "start": 1.74,
+          "end": 2.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0018_C11_S231_STORYTELLER_2351d7aba29a.mp3",
+      "order": 18,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s231",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "But think about the people who helped you.",
+      "original_duration": 2.899,
+      "trim_start": 0.0,
+      "trim_end": 2.899,
+      "duration": 2.899,
+      "offset": 57.457,
+      "words": [
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 1,
+          "text": "think",
+          "start": 0.34,
+          "end": 0.62
+        },
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 2,
+          "text": "about",
+          "start": 0.62,
+          "end": 0.88
+        },
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 3,
+          "text": "the",
+          "start": 0.88,
+          "end": 1.06
+        },
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 4,
+          "text": "people",
+          "start": 1.06,
+          "end": 1.36
+        },
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 5,
+          "text": "who",
+          "start": 1.36,
+          "end": 1.54
+        },
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 6,
+          "text": "helped",
+          "start": 1.54,
+          "end": 1.84
+        },
+        {
+          "scene": "s231",
+          "sentence": "",
+          "word": 7,
+          "text": "you",
+          "start": 1.84,
+          "end": 2.08
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0019_C11_S232_STORYTELLER_3e5a48fab88d.mp3",
+      "order": 19,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s232",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Did your mom or dad help you?",
+      "original_duration": 2.533,
+      "trim_start": 0.0,
+      "trim_end": 2.533,
+      "duration": 2.533,
+      "offset": 60.356,
+      "words": [
+        {
+          "scene": "s232",
+          "sentence": "",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "s232",
+          "sentence": "",
+          "word": 1,
+          "text": "your",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "scene": "s232",
+          "sentence": "",
+          "word": 2,
+          "text": "mom",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "scene": "s232",
+          "sentence": "",
+          "word": 3,
+          "text": "or",
+          "start": 0.92,
+          "end": 1.18
+        },
+        {
+          "scene": "s232",
+          "sentence": "",
+          "word": 4,
+          "text": "dad",
+          "start": 1.18,
+          "end": 1.38
+        },
+        {
+          "scene": "s232",
+          "sentence": "",
+          "word": 5,
+          "text": "help",
+          "start": 1.38,
+          "end": 1.66
+        },
+        {
+          "scene": "s232",
+          "sentence": "",
+          "word": 6,
+          "text": "you",
+          "start": 1.66,
+          "end": 1.82
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0020_C11_S233_STORYTELLER_edc300044537.mp3",
+      "order": 20,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s233",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Did your teacher show you what to do?",
+      "original_duration": 2.847,
+      "trim_start": 0.0,
+      "trim_end": 2.847,
+      "duration": 2.847,
+      "offset": 62.889,
+      "words": [
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 1,
+          "text": "your",
+          "start": 0.44,
+          "end": 0.66
+        },
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 2,
+          "text": "teacher",
+          "start": 0.66,
+          "end": 1.18
+        },
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 3,
+          "text": "show",
+          "start": 1.18,
+          "end": 1.44
+        },
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 4,
+          "text": "you",
+          "start": 1.44,
+          "end": 1.6
+        },
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 5,
+          "text": "what",
+          "start": 1.6,
+          "end": 1.76
+        },
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 6,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s233",
+          "sentence": "",
+          "word": 7,
+          "text": "do",
+          "start": 1.86,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0021_C11_S234_STORYTELLER_e1ffab427d9f.mp3",
+      "order": 21,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s234",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Did a friend tell you not to give up?",
+      "original_duration": 2.455,
+      "trim_start": 0.0,
+      "trim_end": 2.455,
+      "duration": 2.455,
+      "offset": 65.736,
+      "words": [
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 1,
+          "text": "a",
+          "start": 0.3,
+          "end": 0.44
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 2,
+          "text": "friend",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 3,
+          "text": "tell",
+          "start": 0.68,
+          "end": 1.04
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 4,
+          "text": "you",
+          "start": 1.04,
+          "end": 1.18
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 5,
+          "text": "not",
+          "start": 1.18,
+          "end": 1.36
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 6,
+          "text": "to",
+          "start": 1.36,
+          "end": 1.54
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 7,
+          "text": "give",
+          "start": 1.54,
+          "end": 1.68
+        },
+        {
+          "scene": "s234",
+          "sentence": "",
+          "word": 8,
+          "text": "up",
+          "start": 1.68,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0022_C11_S235_STORYTELLER_84f4efbdb3e5.mp3",
+      "order": 22,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s235",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Remember to say thank you.",
+      "original_duration": 2.585,
+      "trim_start": 0.0,
+      "trim_end": 2.585,
+      "duration": 2.585,
+      "offset": 68.191,
+      "words": [
+        {
+          "scene": "s235",
+          "sentence": "",
+          "word": 0,
+          "text": "Remember",
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "scene": "s235",
+          "sentence": "",
+          "word": 1,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s235",
+          "sentence": "",
+          "word": 2,
+          "text": "say",
+          "start": 1.06,
+          "end": 1.26
+        },
+        {
+          "scene": "s235",
+          "sentence": "",
+          "word": 3,
+          "text": "thank",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s235",
+          "sentence": "",
+          "word": 4,
+          "text": "you",
+          "start": 1.56,
+          "end": 1.86
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0023_C11_S236_STORYTELLER_7b735d3acc11.mp3",
+      "order": 23,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s236",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You do not have to be better than everyone else.",
+      "original_duration": 3.656,
+      "trim_start": 0.0,
+      "trim_end": 3.656,
+      "duration": 3.656,
+      "offset": 70.776,
+      "words": [
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 1,
+          "text": "do",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 2,
+          "text": "not",
+          "start": 0.52,
+          "end": 0.78
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 3,
+          "text": "have",
+          "start": 0.78,
+          "end": 1.02
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": 1.02,
+          "end": 1.2
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 5,
+          "text": "be",
+          "start": 1.2,
+          "end": 1.34
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 6,
+          "text": "better",
+          "start": 1.34,
+          "end": 1.72
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 7,
+          "text": "than",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 8,
+          "text": "everyone",
+          "start": 1.94,
+          "end": 2.48
+        },
+        {
+          "scene": "s236",
+          "sentence": "",
+          "word": 9,
+          "text": "else",
+          "start": 2.48,
+          "end": 2.82
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0024_C11_S237_STORYTELLER_a521dc47f666.mp3",
+      "order": 24,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s237",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You can be good at something and still be kind to others.",
+      "original_duration": 5.929,
+      "trim_start": 0.0,
+      "trim_end": 5.929,
+      "duration": 5.929,
+      "offset": 74.433,
+      "words": [
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 1.82,
+          "end": 1.96
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 3,
+          "text": "good",
+          "start": 1.96,
+          "end": 2.22
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 4,
+          "text": "at",
+          "start": 2.22,
+          "end": 2.38
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 5,
+          "text": "something",
+          "start": 2.38,
+          "end": 2.8
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 6,
+          "text": "and",
+          "start": 2.8,
+          "end": 3.36
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 7,
+          "text": "still",
+          "start": 3.36,
+          "end": 3.74
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 8,
+          "text": "be",
+          "start": 3.74,
+          "end": 4.02
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 9,
+          "text": "kind",
+          "start": 4.02,
+          "end": 4.46
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 10,
+          "text": "to",
+          "start": 4.46,
+          "end": 4.74
+        },
+        {
+          "scene": "s237",
+          "sentence": "",
+          "word": 11,
+          "text": "others",
+          "start": 4.74,
+          "end": 5.04
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0025_C11_S238_STORYTELLER_01bfa684e80e.mp3",
+      "order": 25,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s238",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You can be strong and still ask for help.",
+      "original_duration": 3.97,
+      "trim_start": 0.0,
+      "trim_end": 3.97,
+      "duration": 3.97,
+      "offset": 80.362,
+      "words": [
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.54,
+          "end": 0.72
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 0.72,
+          "end": 0.92
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 3,
+          "text": "strong",
+          "start": 0.92,
+          "end": 1.34
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 4,
+          "text": "and",
+          "start": 1.34,
+          "end": 1.98
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 5,
+          "text": "still",
+          "start": 1.98,
+          "end": 2.42
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 6,
+          "text": "ask",
+          "start": 2.42,
+          "end": 2.7
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 7,
+          "text": "for",
+          "start": 2.7,
+          "end": 3.0
+        },
+        {
+          "scene": "s238",
+          "sentence": "",
+          "word": 8,
+          "text": "help",
+          "start": 3.0,
+          "end": 3.26
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0026_C11_S239_STORYTELLER_89844fbd594a.mp3",
+      "order": 26,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s239",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You can be a winner and still be a good friend.",
+      "original_duration": 4.179,
+      "trim_start": 0.0,
+      "trim_end": 4.179,
+      "duration": 4.179,
+      "offset": 84.332,
+      "words": [
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 1,
+          "text": "can",
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 0.62,
+          "end": 0.78
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 0.78,
+          "end": 0.9
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 4,
+          "text": "winner",
+          "start": 0.9,
+          "end": 1.22
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 1.22,
+          "end": 1.9
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 6,
+          "text": "still",
+          "start": 1.9,
+          "end": 2.24
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 7,
+          "text": "be",
+          "start": 2.24,
+          "end": 2.5
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 8,
+          "text": "a",
+          "start": 2.5,
+          "end": 2.66
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 9,
+          "text": "good",
+          "start": 2.66,
+          "end": 2.82
+        },
+        {
+          "scene": "s239",
+          "sentence": "",
+          "word": 10,
+          "text": "friend",
+          "start": 2.82,
+          "end": 3.3
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0027_C11_S240_STORYTELLER_1377cdb81074.mp3",
+      "order": 27,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s240",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "A true hero does not say, “I am better than you.”",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.571,
+      "duration": 4.571,
+      "offset": 88.511,
+      "words": [
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 1,
+          "text": "true",
+          "start": 0.36,
+          "end": 0.72
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 2,
+          "text": "hero",
+          "start": 0.72,
+          "end": 1.18
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 3,
+          "text": "does",
+          "start": 1.18,
+          "end": 1.66
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 4,
+          "text": "not",
+          "start": 1.66,
+          "end": 1.94
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 5,
+          "text": "say",
+          "start": 1.94,
+          "end": 2.3
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 6,
+          "text": "I",
+          "start": 2.68,
+          "end": 2.86
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 7,
+          "text": "am",
+          "start": 2.86,
+          "end": 3.08
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 8,
+          "text": "better",
+          "start": 3.08,
+          "end": 3.48
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 9,
+          "text": "than",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s240",
+          "sentence": "",
+          "word": 10,
+          "text": "you",
+          "start": 3.72,
+          "end": 3.92
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0028_C11_S241_STORYTELLER_fb24dea6a3e6.mp3",
+      "order": 28,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s241",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "A true hero says, “Let's help each other.”",
+      "original_duration": 3.892,
+      "trim_start": 0.0,
+      "trim_end": 3.892,
+      "duration": 3.892,
+      "offset": 93.081,
+      "words": [
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 1,
+          "text": "true",
+          "start": 0.42,
+          "end": 0.78
+        },
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 2,
+          "text": "hero",
+          "start": 0.78,
+          "end": 1.12
+        },
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 3,
+          "text": "says",
+          "start": 1.12,
+          "end": 1.54
+        },
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 4,
+          "text": "Let's",
+          "start": 2.0,
+          "end": 2.38
+        },
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 5,
+          "text": "help",
+          "start": 2.38,
+          "end": 2.54
+        },
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 6,
+          "text": "each",
+          "start": 2.54,
+          "end": 2.82
+        },
+        {
+          "scene": "s241",
+          "sentence": "",
+          "word": 7,
+          "text": "other",
+          "start": 2.82,
+          "end": 3.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0029_C11_S242_STORYTELLER_34046af7d70e.mp3",
+      "order": 29,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s242",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Be brave.",
+      "original_duration": 1.776,
+      "trim_start": 0.0,
+      "trim_end": 1.776,
+      "duration": 1.776,
+      "offset": 96.973,
+      "words": [
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 0,
+          "text": "Be",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 1,
+          "text": "brave",
+          "start": 0.36,
+          "end": 0.88
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0030_C11_S242_STORYTELLER_92072f0c69ac.mp3",
+      "order": 30,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s242",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Be kind.",
+      "original_duration": 2.167,
+      "trim_start": 0.0,
+      "trim_end": 2.167,
+      "duration": 2.167,
+      "offset": 98.749,
+      "words": [
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 0,
+          "text": "Be",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 1,
+          "text": "kind",
+          "start": 0.56,
+          "end": 1.1
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0031_C11_S242_STORYTELLER_690e62ed81fc.mp3",
+      "order": 31,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s242",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Believe in yourself.",
+      "original_duration": 2.35,
+      "trim_start": 0.0,
+      "trim_end": 2.35,
+      "duration": 2.35,
+      "offset": 100.916,
+      "words": [
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 0,
+          "text": "Believe",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 1,
+          "text": "in",
+          "start": 0.58,
+          "end": 0.96
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 2,
+          "text": "yourself",
+          "start": 0.96,
+          "end": 1.4
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0032_C11_S242_STORYTELLER_621b0a031829.mp3",
+      "order": 32,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s242",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "Be thankful.",
+      "original_duration": 1.854,
+      "trim_start": 0.0,
+      "trim_end": 1.854,
+      "duration": 1.854,
+      "offset": 103.266,
+      "words": [
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 0,
+          "text": "Be",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 1,
+          "text": "thankful",
+          "start": 0.52,
+          "end": 1.08
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0033_C11_S242_STORYTELLER_6f991ae3e442.mp3",
+      "order": 33,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s242",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "And never be too proud.",
+      "original_duration": 2.951,
+      "trim_start": 0.0,
+      "trim_end": 2.951,
+      "duration": 2.951,
+      "offset": 105.12,
+      "words": [
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 1,
+          "text": "never",
+          "start": 0.46,
+          "end": 0.84
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 2,
+          "text": "be",
+          "start": 0.84,
+          "end": 1.1
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 3,
+          "text": "too",
+          "start": 1.1,
+          "end": 1.4
+        },
+        {
+          "scene": "s242",
+          "sentence": "",
+          "word": 4,
+          "text": "proud",
+          "start": 1.4,
+          "end": 1.9
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0034_C11_S243_STORYTELLER_f455695feef7.mp3",
+      "order": 34,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s243",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You don't need wings to be a hero.",
+      "original_duration": 3.421,
+      "trim_start": 0.0,
+      "trim_end": 3.421,
+      "duration": 3.421,
+      "offset": 108.072,
+      "words": [
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 1,
+          "text": "don't",
+          "start": 0.34,
+          "end": 0.6
+        },
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 2,
+          "text": "need",
+          "start": 0.6,
+          "end": 0.86
+        },
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 3,
+          "text": "wings",
+          "start": 0.86,
+          "end": 1.2
+        },
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 4,
+          "text": "to",
+          "start": null,
+          "end": null
+        },
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 5,
+          "text": "be",
+          "start": 1.8,
+          "end": 2.02
+        },
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 6,
+          "text": "a",
+          "start": 2.02,
+          "end": 2.18
+        },
+        {
+          "scene": "s243",
+          "sentence": "",
+          "word": 7,
+          "text": "hero",
+          "start": 2.18,
+          "end": 2.54
+        }
+      ]
+    },
+    {
+      "src": "audio/storyteller/ch11/clips/BEL_STORY_C11_V01_0035_C11_S244_STORYTELLER_ee02a8ca2754.mp3",
+      "order": 35,
+      "speaker": "African American Storyteller (Sadachbia)",
+      "voice": "Sadachbia",
+      "scene_id": "s244",
+      "paragraph_id": null,
+      "sentence_id": "",
+      "text": "You just need a brave and kind heart.",
+      "original_duration": 3.369,
+      "trim_start": 0.0,
+      "trim_end": 3.369,
+      "duration": 3.369,
+      "offset": 111.493,
+      "words": [
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 1,
+          "text": "just",
+          "start": 0.44,
+          "end": 0.74
+        },
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 2,
+          "text": "need",
+          "start": 0.74,
+          "end": 1.04
+        },
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 3,
+          "text": "a",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 4,
+          "text": "brave",
+          "start": 1.24,
+          "end": 1.66
+        },
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 5,
+          "text": "and",
+          "start": 1.66,
+          "end": 2.0
+        },
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 6,
+          "text": "kind",
+          "start": 2.0,
+          "end": 2.28
+        },
+        {
+          "scene": "s244",
+          "sentence": "",
+          "word": 7,
+          "text": "heart",
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  ]
+}
